@@ -6,6 +6,7 @@ We're meeting every Monday and Saturday, 9:30 AM—12:00 PM, at the Chelmsford l
 We've worked through the IBM Big Insights tutorial.
 
 We're using Git.
+* Git tutorial video [part 1](https://www.youtube.com/watch?v=mYjZtU1-u9Y) Git Overview, [part 2](https://www.youtube.com/watch?v=8r_IErxmoUc) GitHub, and [part 3](https://www.youtube.com/watch?v=STJBFXskfCc) Branching, Cloning, Pulling, and Merging. If you have a GitHub account, on part 2 skip forward to 11:30.
 * Here's a [[Git cheat sheet|git-cheat-sheet]]
 
 We're using Python.
