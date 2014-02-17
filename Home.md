@@ -2,6 +2,13 @@ We're a group of professionals in the Chelmsford area learning Big Data and Hado
 
 We're meeting every Monday and Saturday, 9:30 AM—12:00 PM, at the Chelmsford library. (As of Feb, 2014.)
 
+## Agenda for Monday Feb 17
+Make sure everyone has the pre-requisites:
+* Python 3 with numpy, scipy, matplotlib
+* Git and a clone of our project
+
+And... 
+
 ## Things We've Learned
 We've worked through the IBM Big Insights tutorial.
 
@@ -11,3 +18,5 @@ We're using Git.
 
 We're using Python.
 * Here's a [[Python style guide|python-style-guide]]
+
+
