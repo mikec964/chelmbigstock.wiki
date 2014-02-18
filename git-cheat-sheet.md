@@ -3,11 +3,11 @@
 
 `git config --global user.email "mike@75design.com"`
 
-You don't have to use SSH to access your projects; you can use HTTPS. But here's the SSH setup. I suggest you add a comment to the key that is your github username, and use a pass phrase that isn't your Github (or other) password.
+You don't have to use SSH to access your projects; you can use HTTPS. But here's the SSH setup. I suggest you add a comment to the key that is your Github username, and use a pass phrase that isn't your Github (or other) password.
 
 `cd ~/.ssh`
 
-`ssh-keygen -t rsa -C "mikec964-github"  # -t type of key -C comment`
+`ssh-keygen -t rsa -C "mikec964-github"  # -t is type of key,  -C is comment`
 
 `ssh-add mikec964-github`
 
@@ -17,25 +17,41 @@ If you don't have pbcopy, you can use a text editor to open the public key and c
 
 `ssh -T git@github.com   # tries to ssh to github`
 
+## CONCEPTUAL NOTE
+
+The take away is to keep in mind that there will be at least two and probably four copies of a project when you get set up:
+
+* Your *working* directory where you are editing and building.
+
+* The *local* git repository with your own commit history. 
+
+* The *remote* repository, probably on Github
+
+* The local *cached* copy of the remote repository
+
 ## Start project repository
+These instructions apply if you already have a project on disk and you want to start managing it in Git.
+
 `cd <projectdir>`
 
 `git init`
 
 Edit .gitignore to set which files to ignore, like *.pyc files.
 
-Stage files to be committed
-`git status  #Shows which branch, which files are staged, which have changed`
+## Stage and commit files
+After you've done some work, or immediately after you've created a new repository, you need to copy your *working* files into your *local* repository. This is called commit. Before you commit, you select which files will be part of the commit using the add command.
+
+`git status  #Shows which branch you're on, which files are staged, which have changed`
 
 `git status -s # shortened status`
 
 `git add .  # adds all files in this folder`
 
-`git add <file specificer>`
+`git add <files>`
 
-`git rm --cached <file> # removes file from staging`
+`git rm --cached <files> # removes files from staging`
 
-Commit moves the files from your working directory to your local repository.
+Commit moves the files from your *working* directory to your *local* repository.
 
 `git commit -m "descriptive message"  # commits staged files`
 
@@ -43,48 +59,54 @@ Commit moves the files from your working directory to your local repository.
 
 `git commit -a -m "message" # commits all files, like git add .`
 
-git log # shows history of commits to repository
-git log --oneline
+`git log # shows history of commits to repository`
+
+`git log --oneline`
 
 Look at changes
-git diff --cached # compares file to staged file
 
-Remote repository
-cd <projectfolder>
-git remote add <name, usually origin> <SSH url of project, from github project page>
-git remote add origin git@github.com:mcombs964/chelmbigby.git
-origin should be a different name for each repository!
+`git diff --cached # compares file to staged file`
 
-edit .git/config to change the remote
+## Remote repository
+If this is your project, go to Github and create the repository. Get the HTTPS or SSH URL.
 
-git push origin master
-git push <name> <branch>
+If this is someone else's project, get the HTTPS or SSH URL of the project. Then clone the project to your computer:
+`cd <parent of the project folder the next step will create>`
 
-## CONCEPTUAL NOTE
+`git clone <remoteURL>`
 
-The take away is to keep in mind that there are often at least three copies of a project on your workstation. One copy is your own local repository with your own commit history. The second copy is your working copy where you are editing and building. The third copy is your local "cached" copy of a remote repository; the remote repository cache.
+Now, configure your local git to link to the project on Github. Name this link "origin".
 
-##Branching
-If you have the code, you branch for a new feature set
-If you're new, you clone, then branch, for a new feature set
+`cd <project>`
 
-The master branch is the shipping version
+`git remote add origin git@github.com:mikec964/chelmbigby.git # git remote add <name, usually origin> <remoteURL>`
 
-git branch <branchname>
-git checkout <branchname>   # now we're working in the new branch
-git checkout master
+`git remote add origin mikec964@github.com/mikec964/chelmbigpy.git # same thing, using https with my username`
 
-##Cloning and branching
-# If this is someone else's code, you clone, then branch, and add your new features
+`git remote -v # list the remotes, see if you got it right`
 
-cd <projectfolder parent>
-git clone <SSH url of project from the github project page>
+`git remote rm origin # remove it so you can change it, or edit .git/config`
 
-new users need to add their ssh code to the repository on github
+To push into someone else's repository, they must first add your Github username to the project's list of collaborators.
 
-cd <projectfolder>
-git branch <branchname2>
-git checkout <branchname2>
+Test by pushing your code, even if you haven't made any changes.
+
+`git push origin master # git push [name] [branch]`
+
+`git push`
+
+## Branching
+The master branch is the shipping version. You branch to add new features which will be merged back into master.
+
+cd <project>
+
+git branch <branch>  # create the branch
+
+git checkout <branch>   # now we're working in the new branch
+
+git checkout master  # switch back to the master branch
+
+You can see which branch you are on with git branch or git status.
 
 git remote add <projectname> <branchname2>  # connect to remote repository
 
