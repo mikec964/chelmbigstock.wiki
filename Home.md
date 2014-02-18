@@ -10,7 +10,7 @@ Make sure everyone has the pre-requisites:
 And... 
 
 ## Things We've Learned
-We've worked through the IBM Big Insights tutorial.
+We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/infocenter/bigins/v2r1/index.jsp?topic=%2Fcom.ibm.swg.im.infosphere.biginsights.tut.doc%2Fdoc%2Ftut_Introduction.html). We have the data files and virtual machines available.
 
 We're using Git.
 * Git tutorial video [part 1](https://www.youtube.com/watch?v=mYjZtU1-u9Y) Git Overview, [part 2](https://www.youtube.com/watch?v=8r_IErxmoUc) GitHub, and [part 3](https://www.youtube.com/watch?v=STJBFXskfCc) Branching, Cloning, Pulling, and Merging. If you have a GitHub account, on part 2 skip forward to 11:30.
@@ -18,5 +18,4 @@ We're using Git.
 
 We're using Python.
 * Here's a [[Python style guide|python-style-guide]]
-
-
+* The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
