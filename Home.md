@@ -4,7 +4,7 @@ We're meeting every Monday and Saturday, 9:30 AM—12:00 PM, at the Chelmsford l
 
 ## Agenda for Monday Feb 17
 Make sure everyone has the pre-requisites:
-* Python 3 with numpy, scipy, matplotlib
+* Python with numpy, scipy, matplotlib, sklearn
 * Git and a clone of our project
 
 And... 
