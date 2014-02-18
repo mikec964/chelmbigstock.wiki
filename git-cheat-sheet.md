@@ -95,61 +95,57 @@ Test by pushing your code, even if you haven't made any changes.
 
 `git push`
 
-## Branching
-The master branch is the shipping version. You branch to add new features which will be merged back into master.
+## Merging changes back into the Remote repository (Github)
+Make your changes and commit them (into *local*). Before you push those changes back to the remote, fetch+merge (or pull) before you push. This avoids conflicts from being pushed up to the remote.
 
-cd <project>
+`git checkout master  # switch back to the master branch`
 
-git branch <branch>  # create the branch
+`git fetch  # copies remote repository (probably origin) to *remote* repository cache`
 
-git checkout <branch>   # now we're working in the new branch
+`git merge   # merges *remote* into your *working* copy (probably master)`
 
-git checkout master  # switch back to the master branch
+At this point you should test the code and resolve any conflicts. Repeat fetch+merge/pull and testing until there are no conflicts.
 
-You can see which branch you are on with git branch or git status.
+`git commit -a -m "merge branch X with feature Y into master"`
 
-git remote add <projectname> <branchname2>  # connect to remote repository
+`git push`
 
-Now make your changes and then fetch/merge (or pull) before you push. This avoids conflicts from being pushed up to the remote:
+## Other
 
-git fetch  # copies remote repository to remote repository cache
-git merge   # merges RRC into your working copy
-
-git commit -a -m "new branch code update"
-git push <projectname> <branchname2>
-
-Switch to a different branch
-git checkout master   # or other branch name
-git branch  # lists local branches; tells you which branch you're on
-git branch -r # lists remote-tracking branches
-
-## Merge
-git checkout master
-git merge <branch2>
-git fetch
-git merge
-git commit -a -m "new branch update"
-git push
-
-git checkout <branch to work in>  # branch2
-git fetch  # copies remote repository to remote repository cache
-git merge <source branch>  #master
-
-if there's a conflict, make changes to the file with a conflict, then commit.
-git commit -a -m "new branch update"
-git push <projectname> <branch2name>
+These notes are a mess; I don't know what I was thinking anymore.
 
 You can merge changes to the master into a branch.
 You can merge changes in the branch into the master.
 
-Always pull before you push, to make sure you have the latest code and avoid conflicts on the remote.
+`git checkout --f   # revert all files to last committed version`
 
-Pull
-git pull does a git fetch followed by a git merge.
-fetch brings the new code into staging
-merge 
+### Branching
+The master branch is the shipping version. You branch to add new features which will be merged back into master.
 
-git pull <projectname> master
+`cd <project>`
 
-Other
-git checkout --f   # revert all files to last committed version
+`git branch <branch>  # create the branch`
+
+`git checkout <branch>   # now we're working in the new branch`
+
+`git branch  # lists local branches; tells you which branch you're on`
+
+`git branch -r # lists remote-tracking branches`
+
+### Merge
+
+`git checkout master`
+`git merge <branch>`
+`git fetch`
+`git merge`
+`git commit -a -m "new branch update"`
+`git push`
+
+`git checkout <branch to work in>  # branch2`
+`git fetch  # copies remote repository to remote repository cache`
+`git merge <source branch>  #master`
+
+if there's a conflict, make changes to the file with a conflict, then commit.
+git commit -a -m "new branch update"
+git push
+
