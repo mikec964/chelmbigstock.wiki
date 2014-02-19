@@ -20,6 +20,8 @@ We're using Python.
 * Here's a [[Python style guide|python-style-guide]]
 * The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data)
+* Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 
 ## Things we have done since last meeting
-* Andy, I have edited the learningData.py class to add an append function so we can create multiple objects from one stock. I have introduced cross validation data along with training data and written a loop to find the value of alpha to optimize overfitting (Trade off between overfitting and bias) I will explain more on this in next meeting.
+* Andy: I have edited the learningData.py class to add an append function so we can create multiple objects from one stock. I have introduced cross validation data along with training data and written a loop to find the value of alpha to optimize overfitting (Trade off between overfitting and bias) I will explain more on this in next meeting.
+* Mike: I've packaged the software and added the GPL license. I think (hope) this is the last time all the files will get moved around.
