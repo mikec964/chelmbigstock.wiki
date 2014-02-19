@@ -19,8 +19,10 @@ We're using Git.
 We're using Python.
 * Here's a [[Python style guide|python-style-guide]]
 * The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
-* Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers).
-* Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
+* Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
+  * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
+  * The README should be in [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub, but [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi. For now, we're using reStructuredText.
+  * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 
 ## Things we have done since last meeting
 * Andy: I have edited the learningData.py class to add an append function so we can create multiple objects from one stock. I have introduced cross validation data along with training data and written a loop to find the value of alpha to optimize overfitting (Trade off between overfitting and bias) I will explain more on this in next meeting.
