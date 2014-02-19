@@ -19,3 +19,4 @@ We're using Git.
 We're using Python.
 * Here's a [[Python style guide|python-style-guide]]
 * The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
+* Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data)
