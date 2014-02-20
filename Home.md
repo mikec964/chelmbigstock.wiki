@@ -23,7 +23,12 @@ We're using Python.
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
   * The README should be in [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub, but [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi. For now, we're using reStructuredText.
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
+* We're starting unit tests.
+  * [Dive Into Python 3](http://www.diveintopython3.net/unit-testing.html)
+  * [Tests and Python structure](http://stackoverflow.com/questions/5197333/tests-and-python-package-structure)
+  * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
 
 ## Things we have done since last meeting
 * Andy: I have edited the learningData.py class to add an append function so we can create multiple objects from one stock. I have introduced cross validation data along with training data and written a loop to find the value of alpha to optimize overfitting (Trade off between overfitting and bias) I will explain more on this in next meeting.
 * Mike: I've packaged the software and added the GPL license. I think (hope) this is the last time all the files will get moved around.
+* Mike: I've added a unit test.
