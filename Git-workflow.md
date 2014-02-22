@@ -1,3 +1,53 @@
+Make sure you have the latest from Github
+
+`git pull origin master`
+
+## Work locally
+Make some changes to your files.
+
+`git add .  # add files to staging area`
+
+`git commit -m <message>`
+
+To see the changes within the files that have changed but not been added or committed.
+`git diff <file>`
+
+## Undo
+[Git docs](http://www.git-scm.com/book/en/Git-Basics-Undoing-Things)
+
+If you don't like like the staged file, use:
+
+`git reset HEAD <file>`
+
+If you want to revert a file, use:
+
+`git checkout -- <file>`
+
+If you want to add or change a file after a commit, that should have been part of the commit:
+
+`git commit -m 'first try'`
+
+`# edit files`
+
+`git commit --amend`
+
+
+## Working with Remotes
+[[Git-scm Working with Remotes](http://www.git-scm.com/book/en/Git-Basics-Working-with-Remotes)
+
+See the short name for the remote url. This is probably 'origin'.
+
+`git remote`
+
+To pull code from remote:
+
+`git fetch [remote-name]`
+
+To push code back to the remote:
+
+`git push [remote-name] [branch-name]
+
+
 1) How can I review the changes between the remote and my code?
 
 git diff origin/master   
