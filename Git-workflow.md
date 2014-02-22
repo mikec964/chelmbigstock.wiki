@@ -32,7 +32,7 @@ If you want to add or change a file after a commit, that should have been part o
 
 
 ## Working with Remotes
-[[Git-scm Working with Remotes](http://www.git-scm.com/book/en/Git-Basics-Working-with-Remotes)
+[Git-scm Working with Remotes](http://www.git-scm.com/book/en/Git-Basics-Working-with-Remotes)
 
 See the short name for the remote url. This is probably 'origin'.
 
@@ -46,6 +46,7 @@ To push code back to the remote:
 
 `git push [remote-name] [branch-name]
 
+# Q&A From Jay
 
 1) How can I review the changes between the remote and my code?
 
