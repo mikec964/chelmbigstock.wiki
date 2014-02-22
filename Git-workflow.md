@@ -5,9 +5,8 @@ Make sure you have the latest from Github
 ## Work locally
 Make some changes to your files.
 
-`git add .  # add files to staging area`
-
-`git commit -m <message>`
+    git add .  # add files to staging area
+    git commit -m <message>
 
 To see the changes within the files that have changed but not been added or committed.
 `git diff <file>`
