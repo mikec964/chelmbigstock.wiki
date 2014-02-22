@@ -104,6 +104,8 @@ Make your changes and commit them (into *local*). Before you push those changes 
 
 `git merge   # merges *remote* into your *working* copy (probably master)`
 
+` pull origin master # more or less same as fetch then merge`
+
 At this point you should test the code and resolve any conflicts. Repeat fetch+merge/pull and testing until there are no conflicts.
 
 `git commit -a -m "merge branch X with feature Y into master"`
