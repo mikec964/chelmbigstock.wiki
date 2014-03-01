@@ -33,3 +33,6 @@ We're using Python.
 * Andy: I have edited the learningData.py class to add an append function so we can create multiple objects from one stock. I have introduced cross validation data along with training data and written a loop to find the value of alpha to optimize overfitting (Trade off between overfitting and bias) I will explain more on this in next meeting.
 * Mike: I've packaged the software and added the GPL license. I think (hope) this is the last time all the files will get moved around.
 * Mike: I've added a unit test.
+
+## Downloadable version of free eBook for NLP
+http://www.cs.vassar.edu/~cs366/NLTK-book-2009.pdf
