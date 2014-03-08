@@ -1,4 +1,7 @@
 ## Configure Git
+
+You can install Git from [Git-SCM.com](http://git-scm.com/).
+
 `git config --global user.name "Mike Combs"`
 
 `git config --global user.email "mike@75design.com"`
