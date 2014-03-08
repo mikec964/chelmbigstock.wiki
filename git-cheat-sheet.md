@@ -81,7 +81,7 @@ Now, configure your local git to link to the project on Github. Name this link "
 
 `git remote add origin git@github.com:mikec964/chelmbigby.git # git remote add <name, usually origin> <remoteURL>`
 
-`git remote add origin mikec964@github.com/mikec964/chelmbigpy.git # same thing, using https with my username`
+`git remote add origin https://mikec964@github.com/mikec964/chelmbigpy.git # same thing, using https with my username`
 
 `git remote -v # list the remotes, see if you got it right`
 
