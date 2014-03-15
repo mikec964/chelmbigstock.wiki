@@ -34,4 +34,4 @@ Most of this is from [PEP-8](http://www.python.org/dev/peps/pep-0008/)
    * Constants: ALL_CAPS
 
 ## Other
-Put this line at the top of the main program: #!/usr/bin/env/python2
+Put this line at the top of the main program: #!/usr/bin/env python
