@@ -29,10 +29,11 @@ We're using Python.
   * [Tests and Python structure](http://stackoverflow.com/questions/5197333/tests-and-python-package-structure)
   * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
 
-For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/)
+For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
+
 For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
-To make Python run on Eclipse it is recommended to follow the instructions (here)
+To make Python run on Eclipse it is recommended to follow the instructions [here]
 (http://www.cs.rit.edu/~vcss242/Docs/SystemSetupInstructions2012.html)
 
 ## Things we have done since last meeting
