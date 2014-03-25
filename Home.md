@@ -22,7 +22,7 @@ We're using Python.
 * The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
-  * The README should be in [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub, but [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi. For now, we're using reStructuredText.
+  * The README should be in [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi, and can be reStructuredText or [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub. We'll start using reStructuredText.  **Note: The wiki has been formatted in MarkDown to date, but we'll probably switch to ReStructuredText.**
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 * We're starting unit tests.
   * [Dive Into Python 3](http://www.diveintopython3.net/unit-testing.html)
