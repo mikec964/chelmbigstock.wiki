@@ -30,8 +30,8 @@ To make Python run on Eclipse it is recommended to follow the instructions [here
   * [Dive Into Python 3](http://www.diveintopython3.net/unit-testing.html)
   * [Tests and Python structure](http://stackoverflow.com/questions/5197333/tests-and-python-package-structure)
   * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
-  * [Test framework code]
-  * [Testing printed output in Python 2 and Python 3]
+  * [[Test framework code]]
+  * [[Testing printed output in Python 2 and Python 3]]
 
 ## Downloadable version of free eBook for NLP
 http://www.cs.vassar.edu/~cs366/NLTK-book-2009.pdf
