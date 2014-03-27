@@ -1,0 +1,51 @@
+Our code is packaged like this::
+
+    __init__.py
+    /data
+    /chelmbigstock
+        __init__.py
+        chelmbigstock.py
+        Stock.py
+    /tests
+        __init__.py
+        stock_tests.py
+
+The challenge is to enable the code in stock_tests.py to be able to call modules in chelmbigstock.py and Stock.py. Note: You have to put the `__init__.py` file into the directories so that Python will consider them modules and you can call them from the tests folder.
+
+Solution 1
+==========
+
+In the code do this::
+
+    import unittest
+    from ..chelmbigstock.stock import Stock
+
+To run these tests, cd to the PARENT of chelmbigstock, then::
+
+    python -m chelmbigstock.tests.stocktests
+
+
+Solution 2
+====================
+
+In the code do this::
+
+    import os
+    import sys
+    sys.path.append(os.path.abspath('..'))
+
+    from poiguardians.base import *
+
+    import unittest
+
+You can run this test by executing it normally. 
+
+You can run all tests in this directory with::
+
+    python -m unittest discover -p '*tests.py'
+
+**Note:** If you name the test files test-something.py and test-somethingelse.py, then you can find and run them all with just::
+
+    python -m unittest discover
+
+I prefer to name the tests using the form something-test.py and somethingelse-test.py so it is easier to read the list in the directory.
