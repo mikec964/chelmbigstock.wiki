@@ -17,6 +17,9 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
   * The README should be in [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi, and can be reStructuredText or [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub. We'll start using reStructuredText.  **Note: The wiki has been formatted in MarkDown to date, but we'll probably switch to ReStructuredText.**
+
+    * Here's an [RST editor](http://rst.ninjs.org)
+
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 
 For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
