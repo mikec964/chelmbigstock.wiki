@@ -28,6 +28,8 @@ For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anacond
 
 For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
+Mike (Mac user), went with Python 2 and Python 3 from [Python.org](www.python.org)
+
 ### Installing an editor
 
 Most of us (on Windows) are using [Eclipse](http://eclipse.org/). This runs on all OS.
