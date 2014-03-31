@@ -22,13 +22,21 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 
+### Installing Python
+
 For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
 
 For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
-To make Python run on Eclipse it is recommended to follow the instructions [here]
+### Installing an editor
+
+Most of us (on Windows) are using [Eclipse](http://eclipse.org/). This runs on all OS.
+  * To make Python run on Eclipse it is recommended to follow the instructions [here]
 (http://www.cs.rit.edu/~vcss242/Docs/SystemSetupInstructions2012.html)
 
+
+Mike is using [Sublime Text](http://www.sublimetext.com/). This also runs on all OS.
+  * [Setting up Sublime Text for Python](http://dbader.org/blog/setting-up-sublime-text-for-python-development). I haven't done all of these, but installing the lint tool was helpful.
 
 ### We're starting unit tests.
   * [Dive Into Python 3](http://www.diveintopython3.net/unit-testing.html)
