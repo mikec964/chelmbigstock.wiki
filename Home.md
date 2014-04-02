@@ -46,6 +46,3 @@ Mike is using [Sublime Text](http://www.sublimetext.com/). This also runs on all
   * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
   * [[Test framework code]]
   * [[Testing printed output in Python 2 and Python 3]]
-
-## Downloadable version of free eBook for NLP
-http://www.cs.vassar.edu/~cs366/NLTK-book-2009.pdf
