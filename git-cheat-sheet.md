@@ -3,8 +3,8 @@
 You can install Git from [Git-SCM.com](http://git-scm.com/).
 
 Mac Users, to install Git you may need to:
-* First, get the Command Line Tools for XCode from [Apple's developer site](https://developer.apple.com/downloads).
-* Try to install from  [Git-SCM.com](http://git-scm.com/).
+* First, get the Command Line Tools for XCode from [Apple's developer site](https://developer.apple.com/downloads). I'm not sure, but this might include Git. Try typing Git from the terminal.
+* If not, try to install from  [Git-SCM.com](http://git-scm.com/).
 * If that fails, try to install using [Homebrew](https://brew.sh) with the `brew install git`
 
 `git config --global user.name "Mike Combs"`
