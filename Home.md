@@ -52,3 +52,4 @@ Mike is using [Sublime Text](http://www.sublimetext.com/). This also runs on all
 
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
+  * [Bash shell shortcuts]
