@@ -9,7 +9,8 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
 ## We're using Git.
 * Git tutorial video [part 1](https://www.youtube.com/watch?v=mYjZtU1-u9Y) Git Overview, [part 2](https://www.youtube.com/watch?v=8r_IErxmoUc) GitHub, and [part 3](https://www.youtube.com/watch?v=STJBFXskfCc) Branching, Cloning, Pulling, and Merging. If you have a GitHub account, on part 2 skip forward to 11:30.
-* Here's a [[Git cheat sheet|git-cheat-sheet]]
+* Here's a [[Git cheat sheet|git-cheat-sheet]] that I made.
+* Here's a really great Git Cheat Sheet as a [PNG and source](http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html), and as a [PDF](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf).
 * Here's the normal [[Git workflow]]
 
 ## We're using Python.
