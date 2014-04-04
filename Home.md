@@ -49,3 +49,6 @@ Mike is using [Sublime Text](http://www.sublimetext.com/). This also runs on all
   * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
   * [[Test framework code]]
   * [[Testing printed output in Python 2 and Python 3]]
+
+## Other
+  * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
