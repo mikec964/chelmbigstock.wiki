@@ -31,10 +31,10 @@ We're trying to focus on Python 3, but in cases where libraries are not ready yo
 * For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
 * For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
-Alternatively, you can go with the standard distribution and add the modules yourself. (Mike is doing this.)
+Alternatively, you can go with the standard distribution and add the modules yourself. (Mike is doing this.) When installing packages, [use pip instead of easy_install](http://stackoverflow.com/questions/3220404/why-use-pip-over-easy-install?rq=1). You should usually use `pip install -U`; the -U option forces pip to upgrade the package to the latest version if it's already installed.
 
 * Get Python 2 and Python 3 from [Python.org](www.python.org)
-* Install [numpy](http://www.numpy.org/) for Python 2 with `pip install numpy` and on Python 3 with `pip3 install numpy`. I think that requires that you have a C compiler (gcc) installed.
+* Install [numpy](http://www.numpy.org/) for Python 2 with `pip install -U numpy` and on Python 3 with `pip3 install -U numpy`. I think that requires that you have a C compiler (gcc) installed.
 * Install [scipy](http://www.scipy.org/install.html) for Python 2 with `pip install -U scipy` and on python 3 with `pip install -U scipy`
 * Install [sci-kit](http://scikit-learn.org/stable/install.html) for Python 2 with `pip install -U scikit-learn` and on Python 3 with `pip3 install -U scikit-learn`.
 
