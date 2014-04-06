@@ -26,17 +26,16 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
 
 ### Installing Python
+We're trying to focus on Python 3, but in cases where libraries are not ready you'll need Python 2. You also need to install the "scipy" stack. For Mac and Windows, the easiest solution seems to be to install a version of Python that includes these:
 
 * For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
-
 * For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
-* Mike (Mac user), went with Python 2 and Python 3 from [Python.org](www.python.org)
+Alternatively, you can go with the standard distribution and add the modules yourself. (Mike is doing this.)
 
-* Install [numpy](http://www.numpy.org/) for Python 2 with `pip install numpy` and on Python 3 with `pip3 install numpy`.
-
+* Get Python 2 and Python 3 from [Python.org](www.python.org)
+* Install [numpy](http://www.numpy.org/) for Python 2 with `pip install numpy` and on Python 3 with `pip3 install numpy`. I think that requires that you have a C compiler (gcc) installed.
 * Install [scipy](http://www.scipy.org/install.html) for Python 2 with `pip install -U scipy` and on python 3 with `pip install -U scipy`
-
 * Install [sci-kit](http://scikit-learn.org/stable/install.html) for Python 2 with `pip install -U scikit-learn` and on Python 3 with `pip3 install -U scikit-learn`.
 
 ### Installing an editor
