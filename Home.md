@@ -17,7 +17,6 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 * Here's a Python tutorial for experienced programmers [Dive Into Python](http://www.diveintopython.net/toc/index.html)
 * Here's an interactive tutorial with videos: [Edx MIT 6.00.1x Intro to Computer Science and Programming Using Python](https://www.edx.org/course/mitx/mitx-6-00-1x-introduction-computer-1122)
 * Here's a [[Python style guide|python-style-guide]]
-* The key libraries are numpy, and [sci-kit](http://scikit-learn.org/stable/install.html).
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
   * The README should be in [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi, and can be reStructuredText or [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub. We'll start using reStructuredText.  **Note: The wiki has been formatted in MarkDown to date, but we'll probably switch to ReStructuredText.**
@@ -28,11 +27,15 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
 ### Installing Python
 
-For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
+* For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/).
 
-For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
+* For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
 
-Mike (Mac user), went with Python 2 and Python 3 from [Python.org](www.python.org)
+* Mike (Mac user), went with Python 2 and Python 3 from [Python.org](www.python.org)
+
+* Install numpy for Python 2 with `pip install numpy` and on Python 3 with `pip3 install numpy`.
+
+* [sci-kit](http://scikit-learn.org/stable/install.html).
 
 ### Installing an editor
 
