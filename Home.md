@@ -35,7 +35,7 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
 * Install numpy for Python 2 with `pip install numpy` and on Python 3 with `pip3 install numpy`.
 
-* [sci-kit](http://scikit-learn.org/stable/install.html).
+* Install scikit for Python 2 with `pip install -U scikit-learn` and on Python 3 with `pip3 install -U scikit-learn`. This will install numpy and scipy. [sci-kit](http://scikit-learn.org/stable/install.html).
 
 ### Installing an editor
 
