@@ -34,4 +34,6 @@ Most of this is from [PEP-8](http://www.python.org/dev/peps/pep-0008/)
    * Constants: ALL_CAPS
 
 ## Other
-Put this line at the top of the main program: #!/usr/bin/env python
+You can run your program with `python <filename.py>`. Use `python -i <filename.py>` to run the program and then return to the interactive Python prompt.
+
+To run your program just by typing the name, put this line at the top of the main program: `#!/usr/bin/env python` or `#!/usr/bin/env python3`, and then set the file permissions to be executable with `chmod u+x <filename>.py` (for the user) or `chmod +x <filename>.py` for all.
