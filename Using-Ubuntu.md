@@ -46,6 +46,6 @@ To switch the environment from 2 to 3, run
 
 `$ source activate py3k`
 
-To switch back to 3, run
+To switch back to 2, run
 
 `$ source deactivate`
