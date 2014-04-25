@@ -1,7 +1,7 @@
 Configure your Mac so that when you double-click a .py file, it opens Sublime.
 
 ## Configure Python2 and Python3 Build Systems
-Configure Sublime so that you can switch between Python2 and Python3 for builds. When you set this, you can press command-B (on a Mac) in the editor and it will run your program.
+Configure Sublime so that you can switch between Python2 and Python3 for builds. When you set this, you can press command-B (on a Mac) in the editor and it will run your program. (Instructions inspired by [this page](http://theshank.tumblr.com/post/26276497763/sublime-text-how-to-change-the-version-of-python-that), which has great screen shots.)
   1. First, make sure Sublime is running the correct Python2 by default.
     1. In the Sublime Text 2 app, go to Preferences > Browse Packages > Python.
     2. Edit the Python.sublime-build file.
