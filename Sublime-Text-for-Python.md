@@ -6,7 +6,7 @@ Configure Sublime so that you can switch between Python2 and Python3 for builds.
     1. In the Sublime Text 2 app, go to Preferences > Browse Packages > Python.
     2. Edit the Python.sublime-build file.
     3. Comment out this line: `//"cmd": ["/usr/local/bin/python", "-u", "$file"],` (Add the //.)
-    4. Add this line: `"cmd": ["/usr/bin/env", "python3", "-u", "$file"],` (Don't forget the comma.)
+    4. Add this line: `"cmd": ["/usr/bin/env", "python", "-u", "$file"],` (Don't forget the comma.)
     5. Save the file, open a simple Python2 program, and see if command-B works.
   2. Now, copy the contents of the preference file you used in the prior step.
     1. In the Sublime Text 2 app, go to Tools > Build System > New Build System...
