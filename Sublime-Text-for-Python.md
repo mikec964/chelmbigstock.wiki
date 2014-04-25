@@ -16,4 +16,5 @@ Configure Sublime so that you can switch between Python2 and Python3 for builds.
     5. If you ever need to edit this file again, you'll find it in ~/Library/Application Support/Sublime Text 2/Packages/User.
   3. When you are working in Python, in the Sublime app look under Tools > Build System and you should be able to selected between Python and Python3.
 
+### Other settings
 [Setting up Sublime Text for Python](http://dbader.org/blog/setting-up-sublime-text-for-python-development). I haven't done all of these, but installing the lint tool was helpful.
