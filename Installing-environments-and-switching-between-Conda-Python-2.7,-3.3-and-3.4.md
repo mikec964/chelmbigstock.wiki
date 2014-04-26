@@ -36,7 +36,6 @@ Use the 'deactivate' script to restore the default Python 2.7 environment on you
 $ c:\langs\Anaconda\Scripts>deactivate
 Use the 'python -V' to check the version of Python current in your environment.
 
-Anaconda Spider only supports Python 2.7 ...  as far as I know.  iPython does supports other Python versions.
-The above steps will allow you to select the version of Python to use at the command line or for iPython notebook.
+Anaconda Spider only supports Python 2.7 ...  as far as I know.  iPython does supports other Python versions. The above steps will allow you to select the version of Python to use at the command line or for iPython notebook.
 
 Norm Heckman  04-24-2014
