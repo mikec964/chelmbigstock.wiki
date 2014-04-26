@@ -26,8 +26,8 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
 ### Installing Python
 We're trying to focus on Python 3, but in cases where libraries are not ready you'll need Python 2. You also need to install the "scipy" stack. For Mac and Windows, the easiest solution seems to be to install a version of Python that includes these:
-* For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/). You can install Python 3.3 in the Anaconda environment with [these instructions] (https://github.com/mikec964/chelmbigstock/wiki/Installing-environments-and-switching-between-Conda-Python-2.7,-3.3-and-3.4).
-* For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3)
+* For Python 2.7 it is best to install [Anaconda](http://docs.continuum.io/anaconda/). You can install Python 3.3 in the Anaconda envs directory with [these instructions] (https://github.com/mikec964/chelmbigstock/wiki/Installing-environments-and-switching-between-Conda-Python-2.7,-3.3-and-3.4).
+* For Python 3.3 it is best to install [Miniconda](http://continuum.io/blog/anaconda-python-3). In the case that you didn't install Python 3.3 in the Anaconda envs. 
 
 Alternatively, you can go with the standard distribution and add the modules yourself. (Mike is doing this.) When installing packages, [use pip instead of easy_install](http://stackoverflow.com/questions/3220404/why-use-pip-over-easy-install?rq=1). You should usually use `pip install -U`; the -U option forces pip to upgrade the package to the latest version if it's already installed.
 * Get Python 2 and Python 3 from [Python.org](www.python.org)
