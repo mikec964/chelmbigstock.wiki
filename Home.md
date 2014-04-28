@@ -46,6 +46,7 @@ Mike (On Mac OS) is using [Sublime Text](http://www.sublimetext.com/). This also
   * [Tests and Python structure](http://stackoverflow.com/questions/5197333/tests-and-python-package-structure)
   * [Test cases and assertions](http://docs.python.org/2/library/unittest.html#test-cases)
   * [[Test framework code]]
+  * [[Report test coverage]]
   * [[Testing printed output in Python 2 and Python 3]]
 
 ## Other
