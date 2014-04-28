@@ -12,6 +12,7 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 * Here's a [[Git Guide]] that I made.
 * Here's a really great Git Cheat Sheet as a [PNG and source](http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html), and as a [PDF](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf).
 * Here's the normal [[Git workflow]]
+* The [Git Reference](http://gitref.org/) is an excellent resource.
 
 ## We're using Python.
 * Here's a Python tutorial for experienced programmers [Dive Into Python](http://www.diveintopython.net/toc/index.html)
