@@ -22,8 +22,10 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
   * The README should be in [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi, and can be reStructuredText or [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub. We'll start using reStructuredText.  **Note: The wiki has been formatted in MarkDown to date, but we'll probably switch to ReStructuredText.**
     * Here's an [RST editor](http://rst.ninjs.org)
+
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
   * [Python progression path](http://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru?rq=1) - From apprentice to guru
+  *  VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
 
 ### Installing Python
 We're trying to focus on Python 3, but in cases where libraries are not ready you'll need Python 2. You also need to install the "scipy" stack. For Mac and Windows, the easiest solution seems to be to install a version of Python that includes these:
@@ -48,6 +50,8 @@ Mike (On Mac OS) is using [Sublime Text](http://www.sublimetext.com/). This also
   * [[Test framework code]]
   * [[Report test coverage]]
   * [[Testing printed output in Python 2 and Python 3]]
+  * Nose extends Unittest to make testing easier. [Nose Introduction](http://pythontesting.net/framework/nose/nose-introduction/) is a starter guide.
+
 
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
