@@ -16,7 +16,7 @@ We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/info
 
 ## We're using Python.
 * Here's a Python tutorial for experienced programmers [Dive Into Python](http://www.diveintopython.net/toc/index.html)
-* Here's another useful eBook from O'Reilly - [Python for Data Analysis](http://shop.oreilly.com/product/0636920023784.do)
+* Here's another useful eBook from O'Reilly, available for free download - [Python for Data Analysis](http://it-ebooks.info/book/1041/)
 * Here's an interactive tutorial with videos: [Edx MIT 6.00.1x Intro to Computer Science and Programming Using Python](https://www.edx.org/course/mitx/mitx-6-00-1x-introduction-computer-1122)
 * Here's a [[Python style guide|python-style-guide]]
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
