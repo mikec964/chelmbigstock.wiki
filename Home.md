@@ -7,6 +7,10 @@ We're studying Natural Language Processing and have a project and [NLP wiki](htt
 ## Things We've Learned
 We've worked through the IBM Big Insights [tutorial](http://pic.dhe.ibm.com/infocenter/bigins/v2r1/index.jsp?topic=%2Fcom.ibm.swg.im.infosphere.biginsights.tut.doc%2Fdoc%2Ftut_Introduction.html). We have the data files and virtual machines available.
 
+If people want to learn about the machine learning used in the stock analysis they should go to 
+The [Coursera Machine Learning Class](https://class.coursera.org/ml-004). All they need to know 
+will be in the first 3 weeks of lectures.
+
 ## We're using Git.
 * Git tutorial video [part 1](https://www.youtube.com/watch?v=mYjZtU1-u9Y) Git Overview, [part 2](https://www.youtube.com/watch?v=8r_IErxmoUc) GitHub, and [part 3](https://www.youtube.com/watch?v=STJBFXskfCc) Branching, Cloning, Pulling, and Merging. If you have a GitHub account, on part 2 skip forward to 11:30.
 * Here's a [[Git Guide]] that I made.
