@@ -57,6 +57,8 @@ Mike (On Mac OS) is using [Sublime Text](http://www.sublimetext.com/). This also
   * [[Testing printed output in Python 2 and Python 3]]
   * Nose extends Unittest to make testing easier. [Nose Introduction](http://pythontesting.net/framework/nose/nose-introduction/) is a starter guide.
 
+## We're studying Hadoop
+We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
