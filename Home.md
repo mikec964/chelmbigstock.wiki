@@ -17,6 +17,7 @@ will be in the first 3 weeks of lectures.
 * Here's a really great Git Cheat Sheet as a [PNG and source](http://zrusin.blogspot.com/2007/09/git-cheat-sheet.html), and as a [PDF](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf).
 * Here's the normal [[Git workflow]]
 * The [Git Reference](http://gitref.org/) is an excellent resource.
+* [Understanding Version Control Diffs](http://www.sitepoint.com/understanding-version-control-diffs)
 
 ## We're using Python.
 * Here's a Python tutorial for experienced programmers [Dive Into Python](http://www.diveintopython.net/toc/index.html)
