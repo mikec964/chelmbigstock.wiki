@@ -18,6 +18,7 @@ will be in the first 3 weeks of lectures.
 * Here's the normal [[Git workflow]]
 * The [Git Reference](http://gitref.org/) is an excellent resource.
 * [Understanding Version Control Diffs](http://www.sitepoint.com/understanding-version-control-diffs)
+* [Getting started with Git in a team environment](http://www.sitepoint.com/getting-started-git-team-environment)
 
 ## We're using Python.
 * Here's a Python tutorial for experienced programmers [Dive Into Python](http://www.diveintopython.net/toc/index.html)
