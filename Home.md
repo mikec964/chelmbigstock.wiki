@@ -1,4 +1,4 @@
-We're a group of professionals in the Chelmsford area learning Big Data and Hadoop. We meet weekly and work through various hands-on projects. We are a subgroup of the Acton, MA Technical Skills Share Group (TSSG).
+We're a group of professionals in the Chelmsford area learning Big Data and Hadoop. We meet weekly and work through various hands-on projects. We are a subgroup of the Chelmsford, MA [Technical Skills Share Group](https://groups.yahoo.com/neo/groups/TSSG-Chelmsford/info)(TSSG).
 
 We meet during the TSSG general meeting every Wednesday at the Acton or Chelmsford (3rd Wends of month) Library for a status meeting.  We have working meetings every Friday, 1:00 PM - 3:00 PM, at the Acton library and Saturday, 9:30 AM—12:00 PM, at the Chelmsford library. (As of August 2014.)
 
