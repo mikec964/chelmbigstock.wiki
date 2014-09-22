@@ -28,3 +28,5 @@ ex)
 | -mapper python_script | required | Python script for mapper |
 | -reducer python_script | required | Python script for reducer |
 
+### Known problems
+* the `aggregate` reducer is not supported yet.
