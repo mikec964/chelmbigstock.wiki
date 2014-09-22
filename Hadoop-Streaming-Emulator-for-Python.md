@@ -21,16 +21,35 @@ ex)
 
 **Command line parameters**  
 
-| parameter                | required/option | description                                        |  
-| ------------------------ |:---------------:| -------------------------------------------------- |  
+| parameter                  | required/option | description                                      |  
+| -------------------------- |:---------------:| ------------------------------------------------ |  
 | -input input_data_or_dir | required | Input data or directory. If a directory is specified, all files in the directory are used as input |
 | -output output_dir | required | Output directory. The emulator creates the directory and stores result in it. If it already exists, the emulator returns error |
 | -mapper python_script | required | Python script for mapper |
 | -reducer python_script | required | Python script for reducer |
 
 ### Known problems
-* the `aggregate` reducer is not supported yet.
+* the `aggregate` reducer is not supported yet.  
 
+### How to run sample mapper/reducer
+A sample mapper/reducer is in the emulator\sample directory. It contains  
+
+| file name | description |
+| --------- | ----------- |
+| readme.txt | About the sample |  
+| wc_mapper.py | sample mapper script |  
+| wc_reducer.py | sample reducer script |  
+| input | data directory |  
+
+**steps to run the sample**  
+1. Copy the entire 'emulator' directory including the subdirectory (this directory) to a work directory  
+2. In command prompt, go to the sample directory you just copied.  
+3. Run the command below:  
+`> python ..\hdemu.py -input input -output output -mapper wc_mapper.py -reducer wc_reducer.py`  
+4. When the command finished, make sure the 'output' directory is created. Check out the contents.  
+  
+  
+  
 ## Programming mapper/reducer in Python
 ### Mapper input
 Hadoop doesn't pass a key to a Python mapper. It passes a value only. The value is a line of input files.  
