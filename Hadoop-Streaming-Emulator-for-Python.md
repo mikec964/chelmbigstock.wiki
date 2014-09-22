@@ -24,7 +24,7 @@ ex)
 | parameter                | required/option | description                                        |  
 | ------------------------ |:---------------:| -------------------------------------------------- |  
 | -input input_data_or_dir | required | Input data or directory. If a directory is specified, all files in the directory are used as input |
-| -output output_dir | required | Output directory. mustn't exist. If it does, the emulator returns error |
+| -output output_dir | required | Output directory. The emulator creates the directory and stores result in it. If it already exists, the emulator returns error |
 | -mapper python_script | required | Python script for mapper |
 | -reducer python_script | required | Python script for reducer |
 
@@ -33,8 +33,19 @@ ex)
 
 ## Programming mapper/reducer in Python
 ### Mapper input
+Hadoop doesn't pass a key to a Python mapper. It passes a value only. The value is a line of input files.  
+
 ### Mapper output
-### Between mapper and reducer
+The format of mapper output must be `key + TAB + value`. In a Python string literal, `'key\tvalue'`.  
+
+### Shuffle between mapper and reducer
+After the mapper finishes, Hadoop puts together key-value pairs from the mapper and sort them by 'key'. For example, if the mapper returns <key, value> pairs  
+`<one, 1> <two, 1> <three, 1> <two, 1> <three, 1> <four, 1> <three, 1> <four, 1> <four, 1> <four, 1>`  
+Hadoop sorts them like  
+`<four, 1> <four, 1> <four, 1> <four, 1> <one, 1> <three, 1> <three, 1> <three, 1> <two, 1> <two, 1>`  
+
 ### reducer input
+A Python reducer receives a key-value pair one by one in the order sorted by Hadoop. The format is the same as mapper output (`key + TAB + value`). It is guaranteed that the pairs with the same key are delivered to a single reducer.  
+
 ### reducer output
-_**under construction**_
+The format must be the same as mapper (`key + TAB + value`).
