@@ -10,7 +10,7 @@ The emulator consists of three files:
 * TextInputFormat.py
 * TextOutputFormat.py
 
-Copy these three files from chelmbigstock/emulator to your local directory. The three files should be in the same directory.
+Copy these three files from [mikec964/chelmbigstock](https://github.com/mikec964/chelmbigstock)/emulator to your local directory. The three files should be in the same directory.
 
 ### How to run
 From command prompt, run  
@@ -30,3 +30,11 @@ ex)
 
 ### Known problems
 * the `aggregate` reducer is not supported yet.
+
+## Programming mapper/reducer in Python
+### Mapper input
+### Mapper output
+### Between mapper and reducer
+### reducer input
+### reducer output
+_**under construction**_
