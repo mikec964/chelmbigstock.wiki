@@ -51,6 +51,11 @@ A sample mapper/reducer is in the emulator\sample directory. It contains
   
   
 ## Programming mapper/reducer in Python
+### The first line of a mapper and reducer
+A mapper/reducer script must start with the line  
+`#!/usr/bin/env python`  
+This is necessary to run your mapper/reducer on an actual Hadoop environment. The emulator works fine without the line, though.
+
 ### Mapper input
 Hadoop doesn't pass a key to a Python mapper. It passes a value only. The value is a line of input files.  
 
