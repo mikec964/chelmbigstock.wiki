@@ -6,10 +6,11 @@ Hadoop Streaming Emulator for Python is a command line program which emulates th
 (Make sure what version of Python is running on your target Hadoop platform.)
 
 ### Install
-The emulator consists of three files:
+The emulator consists of four files:
 * hdemu.py
 * TextInputFormat.py
 * TextOutputFormat.py
+* aggregate.py
 
 Copy these three files from [mikec964/chelmbigstock](https://github.com/mikec964/chelmbigstock)/emulator to your local directory. The three files should be in the same directory.
 
