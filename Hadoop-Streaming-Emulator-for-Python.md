@@ -29,7 +29,7 @@ ex)
 | -reducer python_script | required | Python script for reducer |
 
 ### Known problems
-* the `aggregate` reducer is not supported yet.  
+* the `aggregate` reducer supports `LongValueSum` only.
 
 ### How to run sample mapper/reducer
 A sample mapper/reducer is in the emulator\sample directory. It contains  
