@@ -2,7 +2,8 @@ Hadoop Streaming Emulator for Python is a command line program which emulates th
   
   
 ### Prerequisite
-* Python 2.7.x
+* Python 2.7.x or 3.x  
+(Make sure what version of Python is running on your target Hadoop platform.)
 
 ### Install
 The emulator consists of three files:
@@ -73,3 +74,4 @@ A Python reducer receives a key-value pair one by one in the order sorted by Had
 
 ### reducer output
 The format must be the same as mapper (`key + TAB + value`).
+***
