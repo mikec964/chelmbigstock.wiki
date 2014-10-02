@@ -29,7 +29,7 @@ ex)
 | -input input_data_or_dir | required | Input data or directory. If a directory is specified, all files in the directory are used as input |
 | -output output_dir | required | Output directory. The emulator creates the directory and stores result in it. If it already exists, the emulator returns error |
 | -mapper python_script | required | Python script for mapper |
-| -reducer python_script | required | Python script for reducer. If it is `aggregate`, the aggregator emulator is used. |
+| -reducer python_script | required | Python script for reducer. If it is `aggregate`, the built-in aggregator is used. |
 | -interim interim_dir | optional | If specified, interim results (mapper input/output, reducer input/output) are saved in the directory. If the directory already exists, the emulator returns error. If the option is not specified, the interim results are deleted. |
 
 ### Known problems
