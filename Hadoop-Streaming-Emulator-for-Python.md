@@ -33,7 +33,7 @@ ex)
 | -interim interim_dir | optional | If specified, interim results (mapper input/output, reducer input/output) are saved in the directory. If the directory already exists, the emulator returns error. If the option is not specified, the interim results are deleted. |
 
 ### Known problems
-* the `aggregate` reducer supports `LongValueSum` only.
+* the `aggregate` reducer supports `LongValueSum`, `LongValueMax`, and `LongValueMin` only.
 
 ### How to run sample mapper/reducer
 A sample mapper/reducer is in the emulator\sample directory. It contains  
