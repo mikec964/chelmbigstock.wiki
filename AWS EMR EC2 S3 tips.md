@@ -9,7 +9,7 @@ To acceess your S3 storage easily from EC2, install `s3cmd` on your EC2.
   
 1. From a bash shell on an EC2 VM, run this command:  
 `$ curl -L -O http://sourceforge.net/projects/s3tools/files/s3cmd/1.5.0-rc1/s3cmd-1.5.0-rc1.tar.gz`  
-This creates s3cmd-1.5.0-rc1.tar.gz on the current directory.
+This creates s3cmd-1.5.0-rc1.tar.gz in the current directory.
 2. To extract the tar.gz, run  
 `$ tar -zxvf s3cmd-1.5.0-rc1.tar.gz`  
 This creates a new directory s3cmd-1.5.0-rc1.
