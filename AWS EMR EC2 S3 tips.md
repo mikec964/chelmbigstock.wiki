@@ -4,7 +4,7 @@
 [Link to materials for the hands-on session we had](https://drive.google.com/folderview?id=0B8VbXb98jmdKRWxEY2RtblNQSGs&usp=sharing)  
   
   
-### Install s3cmd on an EC2 VM
+### Install s3cmd on EC2
 To acceess your S3 storage easily from EC2, install `s3cmd` on your EC2.  
   
 1. From a bash shell on an EC2 VM, run this command:  
