@@ -8,6 +8,9 @@ This Wiki explains how to create a PyDev project on Eclipse to use [our emulator
 * You have the emulator on your machine.  
   
 ### Steps to create a PyDev project for the emulator  
+Hint:  
+_If you already have a workspace for PyDev and want to reuse it, skip the first two steps._  
+  
 1. Start Eclipse and create a new workspace for your MapReduce project.  
 When you start Eclipse, the Workspace Launcher dialog box appears. Enter a name for your new workspace.  
 2. Configure the workspace  
@@ -19,5 +22,6 @@ When you start Eclipse, the Workspace Launcher dialog box appears. Enter a name 
 Hint:  
 _A workspace can contain multiple projects. You can reuse the workspace for another project later so that you can skip the first two steps. Alternatively, you can also create a new workspace every time you work on a new MapReduce project._
 3. Create a new project  
-From the top menu, select `<File><New><Project...>`. The New Project dialog box appears. Enter `pydev` in the Wizards text box. Select `PyDev Project` from the list box. Click the `Next >` button.
+ 1. From the top menu, select `<File><New><Project...>`. The New Project dialog box appears.
+ 2. Enter `pydev` in the Wizards text box. Select `PyDev Project` from the list box. Click the `Next >` button.
 4. Configure the new project  
