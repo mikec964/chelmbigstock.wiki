@@ -38,4 +38,15 @@ The context menu appears.
  2. From the context menu, select `<New><Link to Existing Source>`.  
 A dialog box appears.
  3. Click `Browse...` From the dialog box which just appeared, select the emulator folder (something like _your-source-path_\chelmbigstock\emulator), and click `OK` then `Finish`.  
- 4. Make sure the entry, emulator, appeared under the project name.
+ 4. Make sure the entry, emulator, appeared under the project name.  
+5. Make Mapper and Reducer source files.  
+ 1. To craete a mapper source file, right click the project name and select `<New><PyDev Module>`.  
+The Create a new Python module dialog box appears.
+ 2. Enter the mapper name in the Name text box. Do not append the `.py` extention to the name. Leave the Package text box blank.
+ 3. Click `OK`.  
+The dialob box disappears and another dialog box appears.  
+ 4. Select the template, `Module: Main`. Click `OK`.  
+The source file for the mapper appears in the editor pane.  
+ 5. If you are using python 3.x, add the line `#/usr/bin/env python3` at the top. If it is python 2.7, add `#/usr/bin/env python`.  
+ 6. For the reducer, do the same steps above.  
+
