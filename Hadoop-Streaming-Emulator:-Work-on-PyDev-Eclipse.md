@@ -22,6 +22,20 @@ When you start Eclipse, the Workspace Launcher dialog box appears. Enter a name 
 Hint:  
 _A workspace can contain multiple projects. You can reuse the workspace for another project later so that you can skip the first two steps. Alternatively, you can also create a new workspace every time you work on a new MapReduce project._
 3. Create a new project  
- 1. From the top menu, select `<File><New><Project...>`. The New Project dialog box appears.
- 2. Enter `pydev` in the Wizards text box. Select `PyDev Project` from the list box. Click the `Next >` button.
-4. Configure the new project  
+ 1. From the top menu, select `<File><New><Project...>`.  
+The New Project dialog box appears.  
+ 2. Enter `pydev` in the Wizards text box. Select `PyDev Project` from the list box. Click `Next >`.  
+The PyDev Project dialog box appears.  
+ 3. In the Project name text box, enter whatever name you like.  
+ 4. Make sure the version number in the Grammer version dropdown list is correct.  
+ 5. If you have set up multiple Python interpreter, make sure the Interpreter dropdown list is correct.  
+ 6. Click `Finish` at the bottom.  
+ 7. If the Open Associated Perspective message box appears, just click `Yes`.  
+The dialog box disappears and the project name you entered appears in the PyDev Package Explorer pane on the left side.  
+4. Import the emulator source to the project  
+ 1. Right click the project name in the PyDev Package Explorer.  
+The context menu appears.  
+ 2. From the context menu, select `<New><Link to Existing Source>`.  
+A dialog box appears.
+ 3. Click `Browse...` From the dialog box which just appeared, select the emulator folder (something like _your-source-path_\chelmbigstock\emulator), and click `OK` then `Finish`.  
+ 4. Make sure the entry, emulator, appeared under the project name.
