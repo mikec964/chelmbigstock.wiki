@@ -49,4 +49,9 @@ The dialob box disappears and another dialog box appears.
 The source file for the mapper appears in the editor pane.  
  5. If you are using python 3.x, add the line `#/usr/bin/env python3` at the top. If it is python 2.7, add `#/usr/bin/env python`.  
  6. For the reducer, do the same steps above.  
+5. Make or import the test data  
+**TBD**  
+6. Configure the debug enrionment  
+ 1. Open `hdemu.py` under the emulator folder under the project.  
+ 2. **TBD**  
 
