@@ -31,6 +31,7 @@ ex)
 | -mapper python_script | required | Python script for mapper |
 | -reducer python_script | required | Python script for reducer. If it is `aggregate`, the built-in aggregator is used. |
 | -interim interim_dir | optional | If specified, interim results (mapper input/output, reducer input/output) are saved in the directory. If the directory already exists, the emulator returns error. If the option is not specified, the interim results are deleted. |
+| -cmdenv envvar=value | optional | An environment variable to pass to mapper/reducer. |
 
 ### Known problems
 * the `aggregate` reducer supports `LongValueSum`, `LongValueMax`, and `LongValueMin` only.
