@@ -2,15 +2,17 @@
 
 This Wiki explains how to create a PyDev project on Eclipse to use [our emulator](https://github.com/mikec964/chelmbigstock/wiki/Hadoop-Streaming-Emulator-for-Python).  
   
-### Prerequisite  
+## Prerequisite  
 * Eclipse is already installed  
 * PyDev is already installed on Eclipse and configured properly.  
 * You have the emulator on your machine.  
   
-### Steps to create a PyDev project for the emulator  
+## Steps to create a PyDev project for the emulator  
+First, we create an Eclipse workspace for PyDev, then create a MapReduce project in it.  
 Hint:  
-_If you already have a workspace for PyDev and want to reuse it, skip the first two steps._  
+_If you already have a workspace for PyDev and want to reuse it, skip 'Create a workspace' and go to 'Create a project'._  
   
+## Create a workspace
 1. Start Eclipse and create a new workspace for your MapReduce project.  
 When you start Eclipse, the Workspace Launcher dialog box appears. Enter a name for your new workspace.  
 2. Configure the workspace  
@@ -19,8 +21,11 @@ When you start Eclipse, the Workspace Launcher dialog box appears. Enter a name 
  3. Click the `New...` button. The Select interpreter dialog box appears.  
  4. Click the `Browse...` button. Select the python.exe you want to use. The Selection needed dialog box appears. Just click `OK`.  
  5. Click `OK` on the Preferences dialog box.  
+
 Hint:  
-_A workspace can contain multiple projects. You can reuse the workspace for another project later so that you can skip the first two steps. Alternatively, you can also create a new workspace every time you work on a new MapReduce project._
+_A workspace can contain multiple projects. You can reuse the workspace for another project later so that you can skip this step. Alternatively, you can also create a new workspace every time you work on a new MapReduce project._
+
+## Create a project
 3. Create a new project  
  1. From the top menu, select `<File><New><Project...>`.  
 The New Project dialog box appears.  
