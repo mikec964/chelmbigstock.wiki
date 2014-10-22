@@ -13,7 +13,7 @@ The emulator consists of files below:
 * TextOutputFormat.py
 * aggregate.py
 
-Copy these three files from [mikec964/chelmbigstock](https://github.com/mikec964/chelmbigstock)/emulator to your local directory. The three files should be in the same directory.
+Copy these three files from [mikec964/chelmbigstock](https://github.com/mikec964/chelmbigstock)/emulator to your local directory. These files should be in the same directory.
 
 ### How to run
 From command prompt, run  
