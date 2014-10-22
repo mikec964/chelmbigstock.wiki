@@ -24,14 +24,14 @@ ex)
 
 **Command line parameters**  
 
-| parameter                  | required/option | description                                      |  
-| -------------------------- |:---------------:| ------------------------------------------------ |  
-| -input input_data_or_dir | required | Input data or directory. If a directory is specified, all files in the directory are used as input |
-| -output output_dir | required | Output directory. The emulator creates the directory and stores result in it. If it already exists, the emulator returns error |
-| -mapper python_script | required | Python script for mapper |
-| -reducer python_script | required | Python script for reducer. If it is `aggregate`, the built-in aggregator is used. |
-| -interim interim_dir | optional | If specified, interim results (mapper input/output, reducer input/output) are saved in the directory. If the directory already exists, the emulator returns error. If the option is not specified, the interim results are deleted. |
-| -cmdenv envvar=value | optional | An environment variable to pass to mapper/reducer. |
+| parameter                  | required? | description                                      |  
+| -------------------------- |:---------:| ------------------------------------------------ |  
+| `-input input_data_or_dir` | required | Input data or directory. If a directory is specified, all files in the directory are used as input |
+| `-output output_dir` | required | Output directory. The emulator creates the directory and stores result in it. If it already exists, the emulator returns error |
+| `-mapper python_script` | required | Python script for mapper |
+| `-reducer python_script` | required | Python script for reducer. If `aggregate` is specified, the built-in aggregator is used. |
+| `-interim interim_dir` | optional | If specified, interim results (mapper input/output, reducer input/output) are saved in the directory. If the directory already exists, the emulator returns error. If the option is not specified, the interim results are deleted. |
+| `-cmdenv envvar=value` | optional | Provide an environment variable to pass to mapper/reducer. To provide multiple environment variables, each variable must be preceded by `-cmdenv`. |
 
 ### Known problems
 * the `aggregate` reducer supports `LongValueSum`, `LongValueMax`, and `LongValueMin` only.
