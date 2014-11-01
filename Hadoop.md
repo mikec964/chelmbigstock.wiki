@@ -11,3 +11,4 @@ For Mac users, it's not so bad. But Windows users have to first install Ubuntu. 
 
   * [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
 
+You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. For this class, you want [Hadoop 1.2.1](https://hadoop.apache.org/releases.html#1+Aug%2C+2013%3A+Release+1.2.1+%28stable%29+available).
