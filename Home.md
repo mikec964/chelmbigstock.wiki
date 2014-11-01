@@ -62,6 +62,9 @@ Mike (On Mac OS) is using [Sublime Text](http://www.sublimetext.com/). This also
 ## We're studying Hadoop
 We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
+Windows users, start by installing Ubuntu. Go to: http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows
+
+
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
   * [[Bash shell shortcuts]]
