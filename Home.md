@@ -62,7 +62,13 @@ Mike (On Mac OS) is using [Sublime Text](http://www.sublimetext.com/). This also
 ## We're studying Hadoop
 We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
-Windows users, start by installing Ubuntu. Go to: http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows
+### Hadoop Hands-on Workshop
+I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there.
+
+  * [Hadoop Workshops](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/) -- The main laptop setup instructions
+  * [Hadoop Workshop Notes](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing)
+
+For Mac users, it's not so bad. But Windows users have to first install Ubuntu. You can make your laptop dual boot, or you can [boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
 
 ## Other
