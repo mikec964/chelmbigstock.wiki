@@ -21,3 +21,5 @@ will be in the first 3 weeks of lectures.
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
   * [[Bash shell shortcuts]]
   * [How to check an MD5 hash on a file](http://www.electrictoolbox.com/article/linux-unix-bsd/howto-check-md5-file/)
+  * [md5sum and sha1sum for Mac OS](https://raam.org/2008/howto-install-md5sum-sha1sum-on-mac-os-x/)
+
