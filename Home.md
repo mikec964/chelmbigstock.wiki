@@ -11,11 +11,11 @@ If people want to learn about the machine learning used in the stock analysis th
 The [Coursera Machine Learning Class](https://class.coursera.org/ml-004). All they need to know 
 will be in the first 3 weeks of lectures.
 
-* [[Git]]
+* [[Learning Git]]
 * [[Learning Python]]
 * [[Learning IDEs]]
 * [[Learning Testing]]
-* [[Hadoop]]
+* [[Learning Hadoop]]
 
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
