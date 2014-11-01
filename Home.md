@@ -18,8 +18,10 @@ will be in the first 3 weeks of lectures.
 * [[Learning Hadoop]]
 
 ## Other
-  * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
-  * [[Bash shell shortcuts]]
+* Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
+* [[Bash shell shortcuts]]
+* Verifying downloaded files
+  * There are three ways to verify the integrity of a downloaded file. You can use a PGP key (.asc), MD5 hash (.md5) (insecure but common), or SHA hash (.sha). http://www.apache.org/dyn/closer.cgi#verify
   * [How to check an MD5 hash on a file](http://www.electrictoolbox.com/article/linux-unix-bsd/howto-check-md5-file/)
   * [md5sum and sha1sum for Mac OS](https://raam.org/2008/howto-install-md5sum-sha1sum-on-mac-os-x/)
 
