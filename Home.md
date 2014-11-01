@@ -70,6 +70,8 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
 
 For Mac users, it's not so bad. But Windows users have to first install Ubuntu. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
+  * [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
+
 
 ## Other
   * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
