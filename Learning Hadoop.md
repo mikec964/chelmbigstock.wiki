@@ -9,6 +9,7 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html).
     * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
   * [Hadoop Workshop Notes](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing)
+    * [Untar instructions](http://www.pendrivelinux.com/how-to-open-a-tar-file-in-unix-or-linux/), if you're new to tar.
 
 For Mac users, it's not so bad. But Windows users have to first install Ubuntu. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
