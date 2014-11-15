@@ -32,9 +32,9 @@ You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. Fo
 
 ## Some useful commands
 
-`$ bin/namenode -format`
-`$ bin/start-all.sh`
-`$ bin/stop-all.sh`
+  `$ bin/namenode -format`
+  `$ bin/start-all.sh`
+  `$ bin/stop-all.sh`
 
-`$ bin/hadoop dfs - mkdir input`
-`$ bin/hadoop dfs -put [src] [dst]`
+  `$ bin/hadoop dfs - mkdir input`
+  `$ bin/hadoop dfs -put [src] [dst]`
