@@ -15,6 +15,7 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
 
 `$ bin/start-all.sh`
 See if all of the daemons are running::
+
     $ jps
     13383 Jps
     13929 Namenode
