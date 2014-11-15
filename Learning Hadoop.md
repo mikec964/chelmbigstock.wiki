@@ -13,12 +13,12 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
     * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
-  $ jps
-  13383 Jps
-  13929 Namenode
-  13583 SecondaryNameNode
-  13783 TaskTracker
-  13838 DataNode
+    $ jps
+    13383 Jps
+    13929 Namenode
+    13583 SecondaryNameNode
+    13783 TaskTracker
+    13838 DataNode
 
 For Mac users, it's not so bad. But Windows users have to first install Ubuntu. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
