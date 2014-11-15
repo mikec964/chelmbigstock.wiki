@@ -13,6 +13,8 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
     * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
+`$ bin/start-all.sh`
+See if all of the daemons are running::
     $ jps
     13383 Jps
     13929 Namenode
