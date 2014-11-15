@@ -22,9 +22,18 @@ See if all of the daemons are running::
     13583 SecondaryNameNode
     13783 TaskTracker
     13838 DataNode
+    13221 JobTracker
 
 For Mac users, it's not so bad. But Windows users have to first install Ubuntu. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
 
   * [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
 
 You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. For this class, you want [Hadoop 1.2.1](https://hadoop.apache.org/releases.html#1+Aug%2C+2013%3A+Release+1.2.1+%28stable%29+available).
+
+## Some useful commands
+`$ bin/namenode -format`
+`$ bin/start-all.sh`
+`$ bin/stop-all.sh`
+
+`$ bin/hadoop dfs - mkdir input`
+`$ bin/hadoop dfs -put [src] [dst]`
