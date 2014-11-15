@@ -36,5 +36,6 @@ You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. Fo
     `$ bin/start-all.sh`
     `$ bin/stop-all.sh`
 
-    `$ bin/hadoop dfs - mkdir input`
+    `$ bin/hadoop dfs -mkdir input`
     `$ bin/hadoop dfs -put [src] [dst]`
+    `$ bin/hadoop dfs -rm [file]`
