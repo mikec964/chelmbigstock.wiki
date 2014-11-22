@@ -4,10 +4,15 @@ We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013
 ## Hadoop Hands-on Workshop
 I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there.
 
-  * [Hadoop Workshops](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/) -- The main laptop setup instructions
-    * Trouble with SSH? Try [this on cyberciti.biz](http://www.cyberciti.biz/faq/unix-appleosx-linux-bsd-agent-admitted-failuretosignusingkey/)
-    * SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html). If you just did the steps in the instructions, reboot your machine before you try to validate ssh is working. 
-    * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
+  * [Hadoop Workshops](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/) -- The main laptop setup instructions. Basically:
+    * Windows users, set up for dual boot into Ubuntu. Mac users, relax for a few days while the Windows folks get through this step.
+    * Create a user, hadoop, and log in as that user
+    * Install Java
+    * Setup SSH so it can log in to localhost without a password prompt
+      * Trouble with SSH? Try [this on cyberciti.biz](http://www.cyberciti.biz/faq/unix-appleosx-linux-bsd-agent-admitted-failuretosignusingkey/)
+      * SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html). If you just did the steps in the instructions, reboot your machine before you try to validate ssh is working.
+      * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
+    * Download Hadoop 1.21
   * [Hadoop Workshop Notes](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing)
     * [Untar instructions](http://www.pendrivelinux.com/how-to-open-a-tar-file-in-unix-or-linux/), if you're new to tar.
     * Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
