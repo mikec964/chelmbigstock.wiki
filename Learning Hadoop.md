@@ -12,6 +12,7 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Setup SSH so it can log in to localhost without a password prompt
       * Trouble with SSH? Try [this on cyberciti.biz](http://www.cyberciti.biz/faq/unix-appleosx-linux-bsd-agent-admitted-failuretosignusingkey/)
       * SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html). If you just did the steps in the instructions, reboot your machine before you try to validate ssh is working.
+      * SSH server not working? http://www.linuxquestions.org/questions/linux-newbie-8/how-to-install-ssh-server-on-ubuntu-789321-print/
       * The authenticity of host localhost can't be established? [Check out](http://unix.stackexchange.com/questions/38444/cannot-ssh-to-localhost-host-key-verification-failed)
       * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
     * Download Hadoop 1.21
