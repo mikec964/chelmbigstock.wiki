@@ -10,6 +10,9 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Create a user, hadoop, and log in as that user
     * Install Java
     * Setup SSH so it can log in to localhost without a password prompt
+      * If you failed to install ssh, try these commands to clean up the package index.  
+        `sudo apt-get clean && sudo apt-get update`  
+        `sudo apt-get upgrade`
       * Trouble with SSH? Try [this on cyberciti.biz](http://www.cyberciti.biz/faq/unix-appleosx-linux-bsd-agent-admitted-failuretosignusingkey/)
       * SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html). If you just did the steps in the instructions, reboot your machine before you try to validate ssh is working.
       * SSH server not working? http://www.linuxquestions.org/questions/linux-newbie-8/how-to-install-ssh-server-on-ubuntu-789321-print/
