@@ -1,3 +1,6 @@
+# Obsolete
+Hadoop Stream Emulator for Python has moved to [https://github.com/hideki1234/pyhdemu](https://github.com/hideki1234/pyhdemu)
+==
 Hadoop Streaming Emulator for Python is a command line program which emulates the behavior of Hadoop when you'd run Python scripts as a mapper and a reducer. With this emulator, you can debug your mapper and reducer in Python before you actually run them on Hadoop.
   
   
