@@ -5,7 +5,7 @@ We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013
 I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there.
 
   * [Hadoop Workshops](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/) -- The main laptop setup instructions. Basically:
-    * Windows users, set up for dual boot into Ubuntu. Mac users, relax for a few days while the Windows folks get through this step. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows). A USB 3 port and a fast USB 3 drive are recommended; otherwise it will be too slow. Also be sure to set a large persistent storage area when creating the bootable drive.
+    * Windows users, set up for dual boot into Ubuntu. Mac users, relax for a few days while the Windows folks get through this step. You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows). A USB 3 port and a fast USB 3 drive are recommended; otherwise the bootable USB setup will be too slow. Also be sure to set a large persistent storage area when creating a bootable USB drive.
       * [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
     * Create a user, hadoop, and log in as that user
     * Install Java
