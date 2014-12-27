@@ -66,6 +66,8 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
 ## Build a Hadoop cluster (with friends)
 All of the laptops must have the same username, 'hadoop'.
 Connect all of the laptops to the router.
+A wireless Linksys E1000 is available with 
+SSID: TSSG pasword: tyler1010
 
 ## Other resources
 Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
