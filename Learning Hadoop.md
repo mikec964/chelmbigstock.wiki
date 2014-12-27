@@ -39,7 +39,7 @@ See if all of the daemons are running::
     13838 DataNode
     13221 JobTracker
 
-Go to the web consoles for namenode http://localhost:50070 and jobtracker http://localhost:50030.
+Go to the web consoles for namenode (http://localhost:50070) and jobtracker (http://localhost:50030).
 
 ##
 Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
