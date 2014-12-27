@@ -44,7 +44,7 @@ Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-
 
 ## Some useful commands
 
-    `$ bin/namenode -format`
+    `$ bin/hadoop/namenode -format`
     `$ bin/start-all.sh`
     `$ bin/stop-all.sh`
 
