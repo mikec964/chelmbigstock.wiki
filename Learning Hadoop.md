@@ -58,8 +58,35 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
 ## Run some Hadoop projects
 
 1. Copy data into the Hadoop cluster
+First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project::
+
+    hadoop-1.2.1
+        weather_data
+        playground
+            classes
+            source
+    weather
+        weather_data
+        classes
+        source
+
+Now, copy the data into Hadoop to set up the job::
+    cd hadoop-1.2.1
+    bin/hadoop dfs -mkdir input
+
+You can browse the namenode to see if the input directory has been created. hadoop/input (hadoop is your username)
+
+Copy the data into the cluster::
+    bin/hadoop dfs -put ../weather/weather_data input
+
+This will take a while. Browse using namenode again to make sure the file is there. 
 
 2. Run a program on the cluster
+
+First, go into the weather project directory::
+    cd ../weather
+    javac -classpath hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
+    jar -cvf WeatherJob.jar -C classes/ .
 
 3. Get the output from the cluster
 
