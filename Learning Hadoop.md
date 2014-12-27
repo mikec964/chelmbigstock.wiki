@@ -41,8 +41,7 @@ See if all of the daemons are running::
 
 Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
 
-##
-Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
+*Congratulations, you've got Hadoop running!*.
 
 ## Some useful commands
 
@@ -55,3 +54,19 @@ Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-
     `$ bin/hadoop dfs -put [src] [dst]`
     `$ bin/hadoop dfs -get [file]`
     `$ bin/hadoop dfs -rm [file]`
+
+## Run some Hadoop projects
+
+1. Copy data into the Hadoop cluster
+
+2. Run a program on the cluster
+
+3. Get the output from the cluster
+
+## Build a Hadoop cluster (with friends)
+All of the laptops must have the same username, 'hadoop'.
+Connect all of the laptops to the router.
+
+## Other resources
+Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
+
