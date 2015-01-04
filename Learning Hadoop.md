@@ -103,8 +103,8 @@ Exception in thread "main" org.apache.hadoop.mapred.FileAlreadyExistsException: 
 3. Get the output from the cluster
 
 ## Build a Hadoop cluster (with friends)
-All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account; add to your .profile to make it repeatable. 
-Connect all of the laptops to the wireless router. (SSID: TSSG passphrase: tyler1010)
+All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
+We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
 
 ## Other resources
 Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
