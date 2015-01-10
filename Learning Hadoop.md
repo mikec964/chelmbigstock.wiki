@@ -10,6 +10,7 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Create a user, hadoop, and log in as that user
     * Install Java
     * Setup SSH so it can log in to localhost without a password prompt
+      * Test it by typing `ssh localhost`. It should give you a prompt without asking for a password. It *might* ask you to add a new address to your host list. Go ahead and do that.
       * If you failed to install ssh, try these commands to clean up the package index.  
         `sudo apt-get clean && sudo apt-get update`  
         `sudo apt-get upgrade`
