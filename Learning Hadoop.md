@@ -96,15 +96,16 @@ Run job:
     cd hadoop-1.2.1
     bin/hadoop jar ../weather/WeatherJob.jar WeatherJob input output
 
-Get all output files:
-    `bin/hadoop dfs -getmerge output/ ../weather/weatherJobOutput.txt`
-
-Run job again and you'll get an error. You have to delete the output directory before it will work again:
+If you run job again and you'll get an error. You have to delete the output directory before it will work again:
 
     output directory must be new
     Exception in thread "main" org.apache.hadoop.mapred.FileAlreadyExistsException: Output directory output already exists
 
 ### 3. Get the output from the cluster
+
+Copy all the output files to your local drive:
+    `bin/hadoop dfs -getmerge output/ ../weather/weatherJobOutput.txt`
+
 
 ## Build a Hadoop cluster (with friends)
 All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
