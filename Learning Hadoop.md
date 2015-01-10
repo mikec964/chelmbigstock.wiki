@@ -29,6 +29,8 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
     * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
+## Start Hadoop
+
 `$ bin/start-all.sh`
 See if all of the daemons are running:
 
@@ -39,6 +41,8 @@ See if all of the daemons are running:
     13783 TaskTracker
     13838 DataNode
     13221 JobTracker
+
+If namenode isn't running, it might be because the Hadoop distributed file system hasn't been formatted. Stop the daemons `$ bin/stop-all.sh`, then format the Hadoop drive `$ bin/hadoop namenode -format`. After that, you should be able to start Hadoop.
 
 This video explains what the [SecondaryNameNode](https://www.youtube.com/watch?v=hEqQMLSXQlY) is and isn't.
 
