@@ -61,6 +61,7 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
     `$ bin/hadoop dfs -put [src] [dst]`
     `$ bin/hadoop dfs -get [file]`
     `$ bin/hadoop dfs -rm [file]`
+    `$ bin/hadoop dfs -rmr [directory]`
 
 ## Run some Hadoop projects
 
