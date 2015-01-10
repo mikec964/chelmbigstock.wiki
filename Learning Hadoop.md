@@ -57,7 +57,7 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
 
 ## Run some Hadoop projects
 
-1. Copy data into the Hadoop cluster
+### 1. Copy data into the Hadoop cluster
 
 First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project.
 
@@ -83,12 +83,12 @@ Copy the data into the cluster:
 
 This will take a while. Browse using namenode again to make sure the file is there. 
 
-2. Run a program on the cluster
+### 2. Run a program on the cluster
 
-First, go into the weather project directory:
+First, go into the weather project directory and compile the Java source code into the classes and then a jar file.
 
     cd ../weather
-    javac -classpath hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
+    javac -classpath ../hadoop-1.2.1/hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
     jar -cvf WeatherJob.jar -C classes/ .
 
 Run job:
@@ -104,7 +104,7 @@ Run job again and you'll get an error. You have to delete the output directory b
     output directory must be new
     Exception in thread "main" org.apache.hadoop.mapred.FileAlreadyExistsException: Output directory output already exists
 
-3. Get the output from the cluster
+### 3. Get the output from the cluster
 
 ## Build a Hadoop cluster (with friends)
 All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
