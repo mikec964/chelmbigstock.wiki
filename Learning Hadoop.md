@@ -29,7 +29,7 @@ I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce 
     * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
 `$ bin/start-all.sh`
-See if all of the daemons are running::
+See if all of the daemons are running:
 
     $ jps
     13383 Jps
@@ -39,9 +39,11 @@ See if all of the daemons are running::
     13838 DataNode
     13221 JobTracker
 
+This video explains what the [SecondaryNameNode](https://www.youtube.com/watch?v=hEqQMLSXQlY) is and isn't.
+
 Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
 
-*Congratulations, you've got Hadoop running!*.
+*Congratulations, you've got Hadoop running!*
 
 ## Some useful commands
 
