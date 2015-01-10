@@ -72,6 +72,7 @@ First, create a weather directory parallel to hadoop-1.2.1 with the weather proj
         source
 
 Now, copy the data into Hadoop to set up the job::
+
     cd hadoop-1.2.1
     bin/hadoop dfs -mkdir input
 
