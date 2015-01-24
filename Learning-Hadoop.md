@@ -107,6 +107,10 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
 
 *Congratulations, you've got Hadoop running!*
 
+You can stop Hadoop with:
+
+    bin/stop-all.sh
+
 ### Troubleshooting
 Okay, maybe you don't have Hadoop running.
 
@@ -122,7 +126,15 @@ If a particular daemon isn't running, you can troubleshoot by reading the log fi
 
 `STARTUP_MSG:   host = java.net.UnknownHostException: Robin: Robin: nodename nor servname provided, or not known`
 
-## Some useful commands
+## Run some Hadoop projects
+
+Overview:
+
+1. Copy data from your local drive into the Hadoop cluster
+2. Run a Java program on the cluster
+3. Get the output from the cluster
+
+### Some useful commands
 
     `$ bin/hadoop namenode -format`
     `$ bin/start-all.sh`
@@ -135,33 +147,35 @@ If a particular daemon isn't running, you can troubleshoot by reading the log fi
     `$ bin/hadoop dfs -rm [file]`
     `$ bin/hadoop dfs -rmr [directory]`
 
-## Run some Hadoop projects
-
 ### 1. Copy data into the Hadoop cluster
 
-First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project.
+First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project. *I've changed the instructions in the rest of the examples to use the new paths.*
 
-    hadoop-1.2.1
+This is the original setup:
+
+    hadoop-1.2.1/
         weather_data
-        playground
-            classes
-            source
-    weather
+        playground/
+            classes/
+            source/
+
+This is the new setup:
+    hadoop-1.2.1/
+    weather/
         weather_data
-        classes
-        source
+        classes/
+        source/
 
-Now, copy the data into Hadoop to set up the job.
+Next, change the working directory to the hadoop-1.2.1 folder. Now create a new folder in the cluster to hold the file you will upload:
 
-    cd hadoop-1.2.1
     bin/hadoop dfs -mkdir input
 
-You can browse the namenode to see if the input directory has been created. hadoop/input (hadoop is your username)
+You can [browse the namenode](http://localhost:50070) to see if the input directory has been created. You'll drill down through /user/hadoop/input (hadoop is your username).
 
 Copy the data into the cluster:
     `bin/hadoop dfs -put ../weather/weather_data input`
 
-This will take a while. Browse using namenode again to make sure the file is there. 
+This will take a while. Browse using namenode again to make sure the file is there. It's about 228MB.
 
 ### 2. Run a program on the cluster
 
@@ -173,19 +187,42 @@ First, go into the weather project directory and compile the Java source code in
 
 Run job:
 
-    cd hadoop-1.2.1
+    cd ../hadoop-1.2.1
     bin/hadoop jar ../weather/WeatherJob.jar WeatherJob input output
 
-If you run job again and you'll get an error. You have to delete the output directory before it will work again:
+If you run job again and you'll get an 'Output directory output already exists' error. You have to delete the output directory before it will work again:
 
-    output directory must be new
-    Exception in thread "main" org.apache.hadoop.mapred.FileAlreadyExistsException: Output directory output already exists
+    bin/hadoop dfs -rmr output 
 
 ### 3. Get the output from the cluster
 
 Copy all the output files to your local drive:
     `bin/hadoop dfs -getmerge output/ ../weather/weatherJobOutput.txt`
 
+Now if you look in your weather directory you will see the weatherJobOutput.txt file. 
+
+	Robin:hadoop-1.2.1 hadoop$ cd ../weather
+	Robin:weather hadoop$ ls -l
+	total 470672
+	-rw-r--r--  1 hadoop  staff       3232 Jan 24 15:38 WeatherJob.jar
+	drwxr-xr-x  5 hadoop  staff        170 Jan 10 12:22 classes
+	drwxrwxr-x@ 3 hadoop  staff        102 Oct 18 17:45 src
+	-rwxrwxrwx  1 hadoop  staff    1823073 Jan 24 15:46 weatherJobOutput.txt
+	-rw-rw-r--@ 1 hadoop  staff  239149574 Sep 25 18:17 weather_data
+
+And if you look at the file (first 10 lines, using head), you'll see the results:
+
+	Robin:weather hadoop$ head weatherJobOutput.txt 
+	COUNTRY1 - Avg	49
+	COUNTRY1 - Min	0
+	COUNTRY1 - Max	99
+	COUNTRY10 - Avg	49
+	COUNTRY10 - Min	0
+	COUNTRY10 - Max	99
+	COUNTRY10ZIP1 - Avg	49
+	COUNTRY10ZIP1 - Min	0
+	COUNTRY10ZIP1 - Max	99
+	COUNTRY10ZIP10 - Avg	48
 
 ## Build a Hadoop cluster (with friends)
 All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
