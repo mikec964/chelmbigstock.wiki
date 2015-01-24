@@ -76,6 +76,15 @@ Overview:
 
 Format the Hadoop drive: `$ bin/hadoop namenode -format`
 
+The tail of the output should look something like this. Note the next to the last line, "has been successfully formatted." That's a win.
+
+	15/01/24 11:38:57 INFO namenode.FSEditLog: close success: truncate to 4, editlog=/tmp/hadoop-hadoop/dfs/name/current/edits
+	15/01/24 11:38:57 INFO common.Storage: Storage directory /tmp/hadoop-hadoop/dfs/name has been successfully formatted.
+	15/01/24 11:38:57 INFO namenode.NameNode: SHUTDOWN_MSG: 
+	/************************************************************
+	SHUTDOWN_MSG: Shutting down NameNode at Robin.local/10.31.1.134
+	************************************************************/
+
 `$ bin/start-all.sh`
 See if all of the daemons are running:
 
