@@ -86,6 +86,7 @@ The tail of the output should look something like this. Note the next to the las
 	************************************************************/
 
 `$ bin/start-all.sh`
+[Sample start-all output]
 See if all of the daemons are running:
 
     $ jps
