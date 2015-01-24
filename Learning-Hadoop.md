@@ -88,13 +88,20 @@ See if all of the daemons are running:
     13838 DataNode
     13221 JobTracker
 
+Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
+
+*Congratulations, you've got Hadoop running!*
+
+### Troubleshooting
+Okay, maybe you don't have Hadoop running.
+
 If namenode isn't running, it might be because the Hadoop distributed file system hasn't been formatted. Stop the daemons `$ bin/stop-all.sh`, then format the Hadoop drive `$ bin/hadoop namenode -format`. After that, you should be able to start Hadoop.
 
 This video explains what the [SecondaryNameNode](https://www.youtube.com/watch?v=hEqQMLSXQlY) is and isn't.
 
-Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
+If a particular daemon isn't running, you can troubleshoot by reading the log file for that daemon. Log files are in the `hadoop-1.2.1/logs`.
 
-*Congratulations, you've got Hadoop running!*
+* DataNode error, [Incompatible namespaceIDs](http://stackoverflow.com/questions/3425688/why-does-the-hadoop-incompatible-namespaceids-issue-happen)  [[Sample DataNode namespaceID error output]]
 
 ## Some useful commands
 
