@@ -28,8 +28,23 @@ Create a user, hadoop, and log in as that user. You can run Hadoop without this 
 ### Install Java
 We're all running Java 1.7.
 
+For a Mac:
+
+* If you have OpenJDK installed already, remove it
+http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html#install
+* Oracle Java 7 can be downloaded at http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+* Remember the location you installed Java (save the path in a text file if needed)
+
+Type `java -version` from the terminal, you should see something like:
+
+    java version "1.7.0_45"
+    Java(TM) SE Runtime Environment (build 1.7.0_45-b18)
+    Java HotSpot(TM) 64-Bit Server VM (build 24.45-b08, mixed mode)
+
+Type `jps` from the terminal, you should see something like `5350 jps`. (The number doesn't matter.)
+
 ### Setup SSH
-Setup SSH so it can log in to localhost without a password prompt
+Setup SSH so it can log in to localhost without a password prompt. (Read his notes for this.)
 
 Test it by typing `ssh localhost`. It should give you a prompt without asking for a password. It *might* ask you to add a new address to your host list. Go ahead and do that.
 
