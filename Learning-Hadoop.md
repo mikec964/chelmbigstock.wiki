@@ -1,0 +1,168 @@
+# We're studying Hadoop
+We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
+
+## Hadoop Hands-on Workshop
+I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there. He provided notes on [setting up your laptop](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/), and [operating Hadoop](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing).
+
+## Setting up your laptop
+
+Overview:
+
+1. Windows users, set up for dual boot into Ubuntu. Mac users, relax for a few days while the Windows folks get through this step.
+2. Create a user called "hadoop" and log in as that user
+2. Configure SSH so it doesn't require a password to login to localhost
+3. Install Java
+4. Install Hadoop in a Single Node configuration
+
+### Dual Boot Ubuntu
+You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
+
+Basically:
+
+*  Get the .iso image of Ubuntu [here](http://www.ubuntu.com/download/desktop). A USB 3 port and a fast USB 3 drive are recommended; otherwise the bootable USB setup will be too slow. Also be sure to set a large persistent storage area when creating a bootable USB drive.
+* [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
+
+### Create a Hadoop user
+Create a user, hadoop, and log in as that user. You can run Hadoop without this step, but having a unified username across everyone in the class will help when we put the machines together into an actual cluster.
+
+### Install Java
+We're all running Java 1.7.
+
+### Setup SSH
+Setup SSH so it can log in to localhost without a password prompt
+
+Test it by typing `ssh localhost`. It should give you a prompt without asking for a password. It *might* ask you to add a new address to your host list. Go ahead and do that.
+
+You can see if your SSH is working by checking to see if it's in the process list.
+
+	Robin:hadoop-1.2.1 hadoop$ ps
+	  PID TTY           TIME CMD
+	  774 ttys000    0:00.03 -bash
+	Robin:hadoop-1.2.1 hadoop$ ssh localhost
+	Last login: Sat Jan 24 10:47:11 2015 from localhost
+	Robin:~ hadoop$ ps
+	  PID TTY           TIME CMD
+	  774 ttys000    0:00.02 -bash
+	  917 ttys000    0:00.02 ssh localhost
+	  922 ttys001    0:00.01 -bash
+	Robin:~ hadoop$ logout
+	Connection to localhost closed.
+
+SSH problems? Here are some things to try:
+* If you failed to install ssh, try these commands to clean up the package index.  
+        `sudo apt-get clean && sudo apt-get update`  
+        `sudo apt-get upgrade`
+* Trouble with SSH? Try [this on cyberciti.biz](http://www.cyberciti.biz/faq/unix-appleosx-linux-bsd-agent-admitted-failuretosignusingkey/)
+* SSH connection refused? Try [these troubleshooting steps](http://linuxservertutorials.blogspot.com/2008/11/ubuntu-ssh-connection-refused.html). If you just did the steps in the instructions, reboot your machine before you try to validate ssh is working.
+* SSH server not working? http://www.linuxquestions.org/questions/linux-newbie-8/how-to-install-ssh-server-on-ubuntu-789321-print/
+* The authenticity of host localhost can't be established? [Check out](http://unix.stackexchange.com/questions/38444/cannot-ssh-to-localhost-host-key-verification-failed)
+* Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
+
+### Install Hadoop
+* Download Hadoop 1.21
+
+You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. For this class, you want [Hadoop 1.2.1](https://hadoop.apache.org/releases.html#1+Aug%2C+2013%3A+Release+1.2.1+%28stable%29+available).
+
+[Untar instructions](http://www.pendrivelinux.com/how-to-open-a-tar-file-in-unix-or-linux/), if you're new to tar.
+
+* Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
+* On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
+
+## Start and configure Hadoop
+Overview:
+
+1. Format the HDFS drive
+2. Start up Hadoop
+
+Format the Hadoop drive: `$ bin/hadoop namenode -format`
+
+`$ bin/start-all.sh`
+See if all of the daemons are running:
+
+    $ jps
+    13383 Jps
+    13929 Namenode
+    13583 SecondaryNameNode
+    13783 TaskTracker
+    13838 DataNode
+    13221 JobTracker
+
+If namenode isn't running, it might be because the Hadoop distributed file system hasn't been formatted. Stop the daemons `$ bin/stop-all.sh`, then format the Hadoop drive `$ bin/hadoop namenode -format`. After that, you should be able to start Hadoop.
+
+This video explains what the [SecondaryNameNode](https://www.youtube.com/watch?v=hEqQMLSXQlY) is and isn't.
+
+Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
+
+*Congratulations, you've got Hadoop running!*
+
+## Some useful commands
+
+    `$ bin/hadoop namenode -format`
+    `$ bin/start-all.sh`
+    `$ bin/stop-all.sh`
+
+    `$ bin/hadoop dfs -ls [path]`
+    `$ bin/hadoop dfs -mkdir input`
+    `$ bin/hadoop dfs -put [src] [dst]`
+    `$ bin/hadoop dfs -get [file]`
+    `$ bin/hadoop dfs -rm [file]`
+    `$ bin/hadoop dfs -rmr [directory]`
+
+## Run some Hadoop projects
+
+### 1. Copy data into the Hadoop cluster
+
+First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project.
+
+    hadoop-1.2.1
+        weather_data
+        playground
+            classes
+            source
+    weather
+        weather_data
+        classes
+        source
+
+Now, copy the data into Hadoop to set up the job.
+
+    cd hadoop-1.2.1
+    bin/hadoop dfs -mkdir input
+
+You can browse the namenode to see if the input directory has been created. hadoop/input (hadoop is your username)
+
+Copy the data into the cluster:
+    `bin/hadoop dfs -put ../weather/weather_data input`
+
+This will take a while. Browse using namenode again to make sure the file is there. 
+
+### 2. Run a program on the cluster
+
+First, go into the weather project directory and compile the Java source code into the classes and then a jar file.
+
+    cd ../weather
+    javac -classpath ../hadoop-1.2.1/hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
+    jar -cvf WeatherJob.jar -C classes/ .
+
+Run job:
+
+    cd hadoop-1.2.1
+    bin/hadoop jar ../weather/WeatherJob.jar WeatherJob input output
+
+If you run job again and you'll get an error. You have to delete the output directory before it will work again:
+
+    output directory must be new
+    Exception in thread "main" org.apache.hadoop.mapred.FileAlreadyExistsException: Output directory output already exists
+
+### 3. Get the output from the cluster
+
+Copy all the output files to your local drive:
+    `bin/hadoop dfs -getmerge output/ ../weather/weatherJobOutput.txt`
+
+
+## Build a Hadoop cluster (with friends)
+All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
+We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
+
+## Other resources
+Another tutorial. http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
