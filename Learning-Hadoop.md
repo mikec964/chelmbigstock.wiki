@@ -12,7 +12,7 @@ Overview:
 2. Create a user called "hadoop" and log in as that user
 2. Configure SSH so it doesn't require a password to login to localhost
 3. Install Java
-4. Install Hadoop in a Single Node configuration
+4. Install Hadoop on a Single Node in configured for pseudo-distributed operation
 
 ### Dual Boot Ubuntu
 You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
@@ -35,18 +35,7 @@ Test it by typing `ssh localhost`. It should give you a prompt without asking fo
 
 You can see if your SSH is working by checking to see if it's in the process list.
 
-	Robin:hadoop-1.2.1 hadoop$ ps
-	  PID TTY           TIME CMD
-	  774 ttys000    0:00.03 -bash
-	Robin:hadoop-1.2.1 hadoop$ ssh localhost
-	Last login: Sat Jan 24 10:47:11 2015 from localhost
-	Robin:~ hadoop$ ps
-	  PID TTY           TIME CMD
-	  774 ttys000    0:00.02 -bash
-	  917 ttys000    0:00.02 ssh localhost
-	  922 ttys001    0:00.01 -bash
-	Robin:~ hadoop$ logout
-	Connection to localhost closed.
+[[Sample SSH output]]
 
 SSH problems? Here are some things to try:
 * If you failed to install ssh, try these commands to clean up the package index.  
