@@ -160,6 +160,7 @@ This is the original setup:
             source/
 
 This is the new setup:
+
     hadoop-1.2.1/
     weather/
         weather_data
