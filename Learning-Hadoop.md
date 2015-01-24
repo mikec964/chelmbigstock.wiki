@@ -103,6 +103,10 @@ If a particular daemon isn't running, you can troubleshoot by reading the log fi
 
 * DataNode error, Incompatible namespaceIDs: [Stack Overflow discussion](http://stackoverflow.com/questions/3425688/why-does-the-hadoop-incompatible-namespaceids-issue-happen). [[Sample DataNode namespaceID error output]] The short answer (might not be the same directory on your machine) is to delete the data directory on DataNode. On my Mac, I removed everything in /tmp/hadoop-hadoop/dfs/data.
 
+* UnknownHostException: Try rebooting your machine. I'm not sure what files need to be cleared, but a reboot has fixed this for me a few times. Logging out and back in didn't do the trick.
+
+`STARTUP_MSG:   host = java.net.UnknownHostException: Robin: Robin: nodename nor servname provided, or not known`
+
 ## Some useful commands
 
     `$ bin/hadoop namenode -format`
