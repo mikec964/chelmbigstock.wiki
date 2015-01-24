@@ -101,7 +101,7 @@ This video explains what the [SecondaryNameNode](https://www.youtube.com/watch?v
 
 If a particular daemon isn't running, you can troubleshoot by reading the log file for that daemon. Log files are in the `hadoop-1.2.1/logs`.
 
-* DataNode error, [Incompatible namespaceIDs](http://stackoverflow.com/questions/3425688/why-does-the-hadoop-incompatible-namespaceids-issue-happen)  [[Sample DataNode namespaceID error output]]
+* DataNode error, Incompatible namespaceIDs: [Stack Overflow discussion](http://stackoverflow.com/questions/3425688/why-does-the-hadoop-incompatible-namespaceids-issue-happen). [[Sample DataNode namespaceID error output]]
 
 ## Some useful commands
 
