@@ -157,7 +157,7 @@ This is the original setup:
         weather_data
         playground/
             classes/
-            source/
+            src/
 
 This is the new setup:
 
@@ -165,7 +165,7 @@ This is the new setup:
     weather/
         weather_data
         classes/
-        source/
+        src/
 
 Next, change the working directory to the hadoop-1.2.1 folder. Now create a new folder in the cluster to hold the file you will upload:
 
