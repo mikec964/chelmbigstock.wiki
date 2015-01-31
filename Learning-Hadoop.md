@@ -230,5 +230,5 @@ All of the laptops must have the same username, 'hadoop', but must have differen
 We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
 
 ## Other resources
-We have gone through the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) training. Note: In order to run the tutorials a laptop with at least 8GB of RAM is required. 
+We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM. 
 Another tutorial: http://hadoop-tutorial.blogspot.com/2010/11/running-hadoop-in-pseudo-distributed.html
