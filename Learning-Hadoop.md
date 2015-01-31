@@ -202,6 +202,8 @@ Run job:
     cd ../hadoop-1.2.1
     bin/hadoop jar ../weather/WeatherJob.jar WeatherJob input output
 
+[[Sample MapReduce output]]
+
 If you run job again and you'll get an 'Output directory output already exists' error. You have to delete the output directory before it will work again:
 
     bin/hadoop dfs -rmr output 
