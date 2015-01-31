@@ -213,6 +213,8 @@ If you run job again and you'll get an 'Output directory output already exists' 
 Copy all the output files to your local drive:
     `bin/hadoop dfs -getmerge output/ ../weather/weatherJobOutput.txt`
 
+(If you've run this before, you may need to delete your weatherJobOutput.txt file before you run the above command. `rm ../weather/weatherJobOutput.txt`)
+
 Now if you look in your weather directory you will see the weatherJobOutput.txt file. 
 
 	Robin:hadoop-1.2.1 hadoop$ cd ../weather
