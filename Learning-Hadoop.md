@@ -82,6 +82,13 @@ Overview:
 
 Format the Hadoop drive: `$ bin/hadoop namenode -format`
 
+The head of the output should look something like this. Note that host name has no error. If it has a [[UnknownHostException problem]], you may need to edit your /etc/hosts file.
+
+	15/01/31 11:05:05 INFO namenode.NameNode: STARTUP_MSG: 
+	/************************************************************
+	STARTUP_MSG: Starting NameNode
+	STARTUP_MSG:   host = Robin.local/10.31.1.87
+
 The tail of the output should look something like this. Note the next to the last line, "has been successfully formatted." That's a win.
 
 [[Sample namenode format output]]
