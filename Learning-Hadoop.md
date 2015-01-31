@@ -43,6 +43,8 @@ Type `java -version` from the terminal, you should see something like:
 
 Type `jps` from the terminal, you should see something like `5350 jps`. (The number doesn't matter.)
 
+[[Sample jps output]]
+
 ### Setup SSH
 Setup SSH so it can log in to localhost without a password prompt. (Read his notes for this.)
 
@@ -81,6 +83,8 @@ Overview:
 Format the Hadoop drive: `$ bin/hadoop namenode -format`
 
 The tail of the output should look something like this. Note the next to the last line, "has been successfully formatted." That's a win.
+
+[[Sample namenode format output]]
 
 	15/01/24 11:38:57 INFO namenode.FSEditLog: close success: truncate to 4, editlog=/tmp/hadoop-hadoop/dfs/name/current/edits
 	15/01/24 11:38:57 INFO common.Storage: Storage directory /tmp/hadoop-hadoop/dfs/name has been successfully formatted.
