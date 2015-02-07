@@ -247,6 +247,8 @@ We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1
 
 We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/).
 
+Step one is to add your cluster machines to your /etc/hosts file. Use `ifconfig` to get your ip address. `sudo vi /etc/hosts`. Here are the [[Feb 7 hosts]].
+
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
 
