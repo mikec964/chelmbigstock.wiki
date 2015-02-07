@@ -241,8 +241,11 @@ And if you look at the file (first 10 lines, using head), you'll see the results
 	COUNTRY10ZIP10 - Avg	48
 
 ## Build a Hadoop cluster (with friends)
-All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account. 
+All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account.
+
 We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
+
+We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/).
 
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
