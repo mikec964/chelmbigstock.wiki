@@ -243,11 +243,20 @@ And if you look at the file (first 10 lines, using head), you'll see the results
 ## Build a Hadoop cluster (with friends)
 All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account.
 
-We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
-
 We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/).
 
-Step one is to add your cluster machines to your /etc/hosts file. Use `ifconfig` to get your ip address. `sudo vi /etc/hosts`. Here are the [[Feb 7 hosts]].
+### Build a network
+
+We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
+
+Step one is to add your cluster machines to your /etc/hosts file. 
+
+* `ifconfig` to get your ip address. 
+* `hostname` to get your host name.
+* `sudo vi /etc/hosts`. Here are the [[Feb 7 hosts]].
+* `ping -c 5 <hostname>` or `ping <ip address>` to see if your computer can reach the others.
+
+On the Mac, it may be configured to allow it to ping other machines, but not respond to pings. Use System Prefs/Security & Privacy/Firewall/Firewall options/Stealth mode = Off.
 
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
