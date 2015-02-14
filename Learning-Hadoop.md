@@ -241,13 +241,13 @@ And if you look at the file (first 10 lines, using head), you'll see the results
 	COUNTRY10ZIP10 - Avg	48
 
 ## Build a Hadoop cluster (with friends)
-All of the laptops must have the same username, 'hadoop', but must have different hostnames. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to fix this. Run this script FROM YOUR haddop account.
+All of the laptops must have the same username. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to change the hostname. This change will not be persistent on a USB installation. This script is optional but if used must be run FROM YOUR haddop account.
 
 We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/).
 
 ### Build a network
 
-We have a wireless router to network the cluster. (SSID: TSSG passphrase: tyler1010)
+We have a wireless router, Cisco E1000, to network the cluster. (SSID: TSSG passphrase: tyler1010). Connect and login to the router (credentials admin, admin). On the router choose 'Static IP' then select 'DHCP Reservations'. At that page you can add, as required, addtional laptops, then save.  The router will remember the static IP reservations.
 
 Step one is to add your cluster machines to your /etc/hosts file. 
 
