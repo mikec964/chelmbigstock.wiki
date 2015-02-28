@@ -1,7 +1,8 @@
 # Setting up multiple node cluster
 ## Content
 * Prerequisite
-* Set HDFS data directory (optional)
+* Network setup
+* Set HDFS data directory
 * Rebuild HDFS
 * Set up network
 * Configure Hadoop for multiple nodes
@@ -16,7 +17,20 @@
 * the sample code has run successfully
 
 
-### Set HDFS data directory (optional)
+### Network setup
+**All nodes must have a unique host name.** Otherwise, the namenode cannot recognized the datanodes.  
+We assign unique IP addresses to each node. Edit /etc/hosts and add IP addresses.  
+`$ sudo gedit /etc/hosts`  
+1. All slave nodes must have the IP address of the master node.  
+  `192.168.1.127  suizei`  
+2. By default, each machine has an entry `127.0.1.1 its_own_hostname`. Comment that out and add the assigned IP address.  
+  ex)  
+<!-- I hate markdown -->
+    #127.0.1.1    mikea
+    192.168.1.108 mikea
+
+
+### Set HDFS data directory
 Move HDFS data directory and Hadoop temp directory to the home directory so that you can reset HDFS easily.  
 * Add the code in conf/core-site.xml  
 
@@ -36,7 +50,8 @@ Move HDFS data directory and Hadoop temp directory to the home directory so that
     </property>
 
 ### Rebuild HDFS
-Delete the content of HDFS completely and reformat it. (Don’t do this for production deployment!)
+Delete the content of HDFS completely and reformat it. (Don’t do this for production deployment!)  
+Each time we change the hadoop configuratio, we must reset HDFS **on all nodes**.
 
     $ rm -rf ~/dfs
     $ rm -rf ~/dfstemp
@@ -45,19 +60,6 @@ Delete the content of HDFS completely and reformat it. (Don’t do this for prod
     $ chmod 755 ~/dfs
     $ chmod 755 ~/dfstemp
     $ bin/hadoop namenode -format
-
-### Set up network
-
-* Gather hostnames and IP addresses  
-  hosnames must be unique
-* Edit /etc/hosts and add IP address-hostname pairs
-  All nodes need an entry for the master node. (See Configure Hadoop for multiple nodes about the master node.)  
-If the name of the master node is suizei, for example, and the IP address is 192.168.1.127, add the entry below:
-
-<!-- I hate markdown. -->
-       192.168.1.127 suizei
-
-* The master node needs entries for all nodes
 
 ### Configure Hadoop for multiple nodes
 * Choose the fastest machine as the master node. Here, assume the name is `suizei`
@@ -71,17 +73,18 @@ If the name of the master node is suizei, for example, and the IP address is 192
     </property>
 
 * Edit conf/core-site.xml  
-  Set namenode (HDFS master) to the master node (suizei). For the single node configuration, it is set to localhost, so replace it with suizei
+  Set namenode (HDFS master) to the master node (suizei). For the single node configuration, it is set to localhost, so replace it with suizei  
+We can use any port number which doesn't conflict other services but all nodes must have the same port number.
 
 <!-- I hate markdown. -->
     <property>
        <name>fs.default.name</name>
-       <value>hdfs://suizei/</value>
+       <value>hdfs://suizei:54310</value>
     </property>
 
 * Edit conf/mapred-site.xml  
   Set jobtracker (MapReduce master) to the master node (suizei). For the single node configuration, it is set to local host, so replace it with suizei.  
-  The prot number must be common among nodes.
+We can use any port number which doesn't conflict other services but all nodes must have the same port number.
 
 <!-- I hate markdown. -->
     <property>
