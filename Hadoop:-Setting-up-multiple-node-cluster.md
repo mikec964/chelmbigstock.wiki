@@ -19,6 +19,10 @@
 
 ### Network setup
 **All nodes must have a unique host name.** Otherwise, the namenode cannot recognized the datanodes.  
+If you are using Ubuntu on a memory stick, run  
+`$ hostnamectl set-hostname _new-hostname_`  
+to change your host name. You need to do this **every time you start up Ubuntu** because the change is not saved permanently.  
+
 We assign unique IP addresses to each node. Edit /etc/hosts and add IP addresses.  
 `$ sudo gedit /etc/hosts`  
 1. All slave nodes must have the IP address of the master node.  
