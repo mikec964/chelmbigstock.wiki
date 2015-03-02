@@ -1,16 +1,16 @@
 # Setting up multiple node cluster
 ## Content
-* Prerequisite
-* Network setup
-* Set HDFS data directory
-* Rebuild HDFS
-* Set up network
-* Configure Hadoop for multiple nodes
-* Run Hadoop in multi node mode
-* Stop Hadoop
-* Configuration variations
-  * Run hadoop with smaller block size
-  * Run hadoop with more reducer/larger max map tasks
+* [Prerequisite](#Prerequisite)
+* [Network setup](#Network setup)
+* [Set HDFS data directory](#Set HDFS data directory)
+* [Rebuild HDFS](#Rebuild HDFS)
+* [Set up network](#Set up network)
+* [Configure Hadoop for multiple nodes](#Configure Hadoop for multiple nodes)
+* [Run Hadoop in multi node mode](#Run Hadoop in multi node mode)
+* [Stop Hadoop](#Stop Hadoop)
+* [Configuration variations](#Configuration variations)
+  * [Run hadoop with smaller block size](#Run hadoop with smaller block size)
+  * [Run hadoop with more reducer/larger max map tasks](#Run hadoop with more reducer/larger max map tasks)
 
 ### Prerequisite
 * Hadoop 1.2.1 is installed
