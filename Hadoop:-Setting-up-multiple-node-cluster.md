@@ -3,19 +3,19 @@
 * [Prerequisite](#prerequisite)
 * [Network setup](#network-setup)
 * [Set HDFS data directory](#set-hdfs-data-directory)
-* [Rebuild HDFS](#Rebuild HDFS)
-* [Set up network](#Set up network)
-* [Configure Hadoop for multiple nodes](#Configure Hadoop for multiple nodes)
-* [Run Hadoop in multi node mode](#Run Hadoop in multi node mode)
-* [Stop Hadoop](#Stop Hadoop)
-* [Configuration variations](#Configuration variations)
-  * [Run hadoop with smaller block size](#Run hadoop with smaller block size)
-  * [Run hadoop with more reducer/larger max map tasks](#Run hadoop with more reducer/larger max map tasks)
+* [Rebuild HDFS](#rebuild-hdfs)
+* [Configure Hadoop for multiple nodes](#configure-hadoop-for-multiple-nodes)
+* [Run Hadoop in multi node mode](#run-hadoop-in-multi-node-mode)
+* [Stop Hadoop](#stop-hadoop)
+* [Configuration variations](#configuration-variations)
+  * [Run Hadoop with smaller block size](#run-hadoop-with-smaller-block-size)
+  * [Run Hadoop with more reducer/larger max map tasks](#run-hadoop-with-more-reducerlarger-max-map-tasks)
 
 ### Prerequisite
 * Hadoop 1.2.1 is installed
 * the sample code has run successfully
 
+[Back to top](#content)
 
 ### Network setup
 **All nodes must have a unique host name.** Otherwise, the namenode cannot recognized the datanodes.  
@@ -33,6 +33,7 @@ We assign unique IP addresses to each node. Edit /etc/hosts and add IP addresses
     #127.0.1.1    mikea
     192.168.1.108 mikea
 
+[Back to top](#content)
 
 ### Set HDFS data directory
 Move HDFS data directory and Hadoop temp directory to the home directory so that you can reset HDFS easily.  
@@ -53,6 +54,8 @@ Move HDFS data directory and Hadoop temp directory to the home directory so that
        <value>/home/hadoop/dfs</value>
     </property>
 
+[Back to top](#content)
+
 ### Rebuild HDFS
 Delete the content of HDFS completely and reformat it. (Don’t do this for production deployment!)  
 Each time we change the hadoop configuratio, we must reset HDFS **on all nodes**.
@@ -64,6 +67,8 @@ Each time we change the hadoop configuratio, we must reset HDFS **on all nodes**
     $ chmod 755 ~/dfs
     $ chmod 755 ~/dfstemp
     $ bin/hadoop namenode -format
+
+[Back to top](#content)
 
 ### Configure Hadoop for multiple nodes
 * Choose the fastest machine as the master node. Here, assume the name is `suizei`
@@ -95,6 +100,8 @@ We can use any port number which doesn't conflict other services but all nodes m
        <name>mapred.job.tracker</name>
        <value>suizei:54311</value>
     </property>
+
+[Back to top](#content)
 
 ### Run Hadoop in multi node mode
 
@@ -158,6 +165,8 @@ We can use any port number which doesn't conflict other services but all nodes m
   </tr>
 </table>
 
+[Back to top](#content)
+
 ### Stop Hadoop
 * master node  
   `$ bin/stop-all.sh`  
@@ -165,11 +174,13 @@ We can use any port number which doesn't conflict other services but all nodes m
   `$ bin/hadoop-daemon.sh stop tasktracker`
   `$ bin/hadoop-daemon.sh stop datanode`
 
+[Back to top](#content)
+
 --------------------------------------------------
 ## Configuration variations
 Tweek Hadoop configurations and see how they affect the performance.
 
-### Run hadoop with smaller block size
+### Run Hadoop with smaller block size
 See how the HDFS block size affects the performance.
 * Stop Hadoop
 * Add the code in conf/hdfs-site.xml on each node  
@@ -184,7 +195,9 @@ See how the HDFS block size affects the performance.
 * Rebuild HDFS
 * Run Hadoop in multi node mode again
 
-### Run hadoop with more reducer/larger max map tasks
+[Back to top](#content)
+
+### Run Hadoop with more reducer/larger max map tasks
 A CPU usally has multiple cores. If a machine has 4 cores, for example, it is a good idea to run 4 tasks concurrently.
 * Stop Hadoop
 * Remove the code in conf/hdfs-site.xml which was added in the previous seciton.
@@ -210,3 +223,5 @@ A CPU usally has multiple cores. If a machine has 4 cores, for example, it is a 
 
 * Rebuild HDFS
 * Run Hadoop in multi node mode again
+
+[Back to top](#content)
