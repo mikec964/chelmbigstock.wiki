@@ -1,8 +1,8 @@
 # Setting up multiple node cluster
 ## Content
-* [Prerequisite](#Prerequisite)
-* [Network setup](#Network setup)
-* [Set HDFS data directory](#Set HDFS data directory)
+* [Prerequisite](#prerequisite)
+* [Network setup](#network-setup)
+* [Set HDFS data directory](#set-hdfs-data-directory)
 * [Rebuild HDFS](#Rebuild HDFS)
 * [Set up network](#Set up network)
 * [Configure Hadoop for multiple nodes](#Configure Hadoop for multiple nodes)
