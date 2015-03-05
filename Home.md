@@ -11,6 +11,7 @@ If people want to learn about the machine learning used in the stock analysis th
 The [Coursera Machine Learning Class](https://class.coursera.org/ml-004). All they need to know 
 will be in the first 3 weeks of lectures.
 
+* We're using Markdown for our docs. [Markdown](http://daringfireball.net/projects/markdown/) and [Github Favored Markdown](https://help.github.com/articles/github-flavored-markdown/)
 * [[Learning Git]]
 * [[Learning Python]]
 * [[Learning IDEs]]
