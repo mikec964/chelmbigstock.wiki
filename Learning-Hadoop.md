@@ -71,7 +71,10 @@ You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. Fo
 
 [Untar instructions](http://www.pendrivelinux.com/how-to-open-a-tar-file-in-unix-or-linux/), if you're new to tar.
 
-* Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)?
+* Edit hadoop-env.sh to define JAVA_HOME. [Where is your Java home](http://stackoverflow.com/questions/4709146/root-of-java-installation)? [For Mac OS](http://stackoverflow.com/questions/11372166/making-sure-java-home-is-correctly-set)
+  * In Hadoop 1.2, this is in hadoop-1.2.1/conf
+  * In Hadoop 2.6, this is in hadoop-2.6.0/etc/hadoop
+  * Change the line 'export JAVA_HOME=${JAVA_HOME}' to something like 'export JAVA_HOME=`/usr/libexec/java_home -v 1.7`'
 * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
 ## Start and configure Hadoop
