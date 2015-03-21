@@ -33,6 +33,8 @@ Add this to .bashrc:
     echo "original prompt: $PS1"
     export PS1="\[\e[37;41;1m\]\h:\W \u$\[\e[0m\] "
 
+[Shell Hacks: Bash Colors](http://www.shellhacks.com/en/Bash-Colors) explains this.
+
 ## Note for Mac OS
 Usually .bashrc is run per terminal window, .bash_profile is run only at login. Mac OS Terminal.app runs .bash_profile for each new terminal window.
 
