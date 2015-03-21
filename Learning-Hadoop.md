@@ -107,7 +107,7 @@ The tail of the output should look something like this. Note the next to the las
 	************************************************************/
 
 * Hadoop 1.2: `$ bin/start-all.sh`
-* Hadoop 2.6: `$ sbin/start-dfs.sh`
+* Hadoop 2.6: `$ sbin/start-dfs.sh`  # This starts *only* namenode, secondarynamenode, and datanode
 
 [[Sample start-all output]]
 
@@ -127,7 +127,8 @@ Go to the web consoles for namenode ([http://localhost:50070](http://localhost:5
 
 You can stop Hadoop with:
 
-    bin/stop-all.sh
+  * Hadoop 1.2: `$ bin/stop-all.sh`
+  * Hadoop 2.6: `$ sbin/stop-dfs.sh`
 
 ### Troubleshooting
 Okay, maybe you don't have Hadoop running.
@@ -189,12 +190,15 @@ This is the new setup:
 
 Next, change the working directory to the hadoop-1.2.1 folder. Now create a new folder in the cluster to hold the file you will upload:
 
-    bin/hadoop dfs -mkdir input
+  * Hadoop 1.2: `$ bin/hadoop dfs -mkdir input`
+  * Hadoop 2.6: `$ bin/hdfs dfs -mkdir /user`, then `$ bin/hdfs dfs -mkdir /user/hduser`, then `$ bin/hdfs dfs -mkdir /usr/hduser/input`
 
 You can [browse the namenode](http://localhost:50070) to see if the input directory has been created. You'll drill down through /user/hadoop/input (hadoop is your username).
 
 Copy the data into the cluster:
-    `bin/hadoop dfs -put ../weather/weather_data input`
+
+  * Hadoop 1.2: `bin/hadoop dfs -put ../weather/weather_data input`
+  * Hadoop 2.6: `bin/hdfs dfs -put ../weather/weather_data /user/hduser/input`
 
 This will take a while. Browse using namenode again to make sure the file is there. It's about 228MB.
 
