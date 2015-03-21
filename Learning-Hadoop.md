@@ -83,7 +83,10 @@ Overview:
 1. Format the HDFS drive
 2. Start up Hadoop
 
-Format the Hadoop drive: `$ bin/hadoop namenode -format`
+Format the Hadoop drive:
+
+* Hadoop 1.2:  `$ bin/hadoop namenode -format`
+* Hadoop 2.6:  `$ bin/hdfs namenode -format`
 
 The head of the output should look something like this. Note that host name has no error. If it has a [[UnknownHostException problem]], you may need to edit your /etc/hosts file.
 
@@ -103,7 +106,8 @@ The tail of the output should look something like this. Note the next to the las
 	SHUTDOWN_MSG: Shutting down NameNode at Robin.local/10.31.1.134
 	************************************************************/
 
-`$ bin/start-all.sh`
+* Hadoop 1.2: `$ bin/start-all.sh`
+* Hadoop 2.6: `$ sbin/start-dfs.sh`
 
 [[Sample start-all output]]
 
@@ -139,6 +143,8 @@ If a particular daemon isn't running, you can troubleshoot by reading the log fi
 * UnknownHostException: Try rebooting your machine. I'm not sure what files need to be cleared, but a reboot has fixed this for me a few times. Logging out and back in didn't do the trick.
 
 `STARTUP_MSG:   host = java.net.UnknownHostException: Robin: Robin: nodename nor servname provided, or not known`
+
+* Initialization failed for Block pool: See this on StackOverflow(http://stackoverflow.com/questions/16020334/hadoop-datanode-process-killed)
 
 ## Run some Hadoop projects
 
@@ -264,6 +270,12 @@ On the Mac, it may be configured to allow it to ping other machines, but not res
 Step two is to make sure the master can ssh into the slave machines without having to enter a password. Michael Noll's tutorial uses the ssh-copy-id command, but Mac OS (and maybe others) don't have that. Here's an alternative that will add **your public key** to a remote machine.
 
     cat ~/.ssh/id_rsa.pub | ssh user@machine "mkdir ~/.ssh; cat >> ~/.ssh/authorized_keys"
+
+## Permanent data
+By default, Hadoop stores it's files in /tmp. Every time your computer is restarted, this folder is cleared and you must reformat it and reload it. If you'd like to put your files somewhere more permanent:
+
+  * Edit hdfs-site.xml:
+  * <configuration><property><name>dfs.dta.dir</name><value>/Users/hadoop/hadoop/dfs2</value></property></configuration>
 
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
