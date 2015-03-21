@@ -155,7 +155,7 @@ Overview:
 2. Run a Java program on the cluster
 3. Get the output from the cluster
 
-### Some useful commands
+### Some useful commands (Hadoop 1.2)
 
     `$ bin/hadoop namenode -format`
     `$ bin/start-all.sh`
@@ -167,6 +167,20 @@ Overview:
     `$ bin/hadoop dfs -get [file]`
     `$ bin/hadoop dfs -rm [file]`
     `$ bin/hadoop dfs -rmr [directory]`
+
+
+### Some useful commands (Hadoop 2.6)
+
+    `$ bin/hdfs namenode -format`
+    `$ sbin/start-dfs.sh`
+    `$ sbin/stop-dfs.sh`
+
+    `$ bin/hdfs dfs -ls [path]`
+    `$ bin/hdfs dfs -mkdir input`
+    `$ bin/hdfs dfs -put [src] [dst]`
+    `$ bin/hdfs dfs -get [file]`
+    `$ bin/hdfs dfs -rm [file]`
+    `$ bin/hdfs dfs -rmr [directory]`
 
 ### 1. Copy data into the Hadoop cluster
 
@@ -206,9 +220,18 @@ This will take a while. Browse using namenode again to make sure the file is the
 
 First, go into the weather project directory and compile the Java source code into the classes and then a jar file.
 
+Hadoop 1.2:
+
     cd ../weather
     javac -classpath ../hadoop-1.2.1/hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
     jar -cvf WeatherJob.jar -C classes/ .
+
+Hadoop 2.6:... Not fixed yet.
+
+    cd ../weather
+    javac -classpath ../hadoop-1.2.1/hadoop-core-1.2.1.jar src/WeatherJob.java -d classes/
+    jar -cvf WeatherJob.jar -C classes/ .
+
 
 Run job:
 
