@@ -1,16 +1,17 @@
 ## Keyboard shortcuts
-
+You'll find more [key bindings here](http://www.aboutlinux.info/2005/08/bash-shell-shortcuts.html).
 ### Move
     Ctrl + A   Go to the beginning of the line you are currently typing on
     Ctrl + E   Go to the end of the line you are currently typing on
-    Ctrl + U   Clears the line before the cursor position. If you are at the end of the line, clears the entire line.
 
 ### Edit
+    Ctrl + d   Forward delete
     Ctrl + W   Delete the word before the cursor
     Ctrl + K   Clear the line after the cursor
+    Ctrl + U   Clears the line before the cursor position.
 
 ### Shortcuts
-    Ctrl + R   Let’s you search through previously used commands
+    Ctrl + R   Search through previously used commands
     Tab    Auto-complete files and folder names
 
 ### Control
