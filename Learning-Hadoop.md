@@ -76,7 +76,9 @@ You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. Fo
   * In Hadoop 2.6, this is in hadoop-2.6.0/etc/hadoop
   * Change the line 'export JAVA_HOME=${JAVA_HOME}' to something like (note that where you see the quotes, they should be backticks):
 
-        export JAVA_HOME='`'/usr/libexec/java_home -v 1.7'`'
+```
+export JAVA_HOME=`/usr/libexec/java_home -v 1.7`
+```
 
 * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
 
