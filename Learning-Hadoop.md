@@ -313,11 +313,11 @@ Step two is to make sure the master can ssh into the slave machines without havi
 <!-- Put site-specific property overrides in this file. -->
 
 <configuration>
-	<!-- For cluster use http://mikec:54310
-        for pseudo-distributed, localhost:9000 -->
+	<!-- For cluster use hdfs://mikec:54310
+        for pseudo-distributed, hdfs://localhost:9000 -->
     <property>
         <name>fs.default.name</name>
-		<value>http://localhost:9000</value>
+		<value>hdfs://localhost:9000</value>
     </property>
 
 <!-- Block size.
@@ -335,6 +335,7 @@ Step two is to make sure the master can ssh into the slave machines without havi
 
 </configuration>
 ```
+
 ### hdfs-site.xml
 By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your computer is restarted, this folder is cleared so you must reformat and reload it.
 ```xml
@@ -367,6 +368,7 @@ By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your co
 
 </configuration>
 ```
+
 ### mapred-site.xml
 ```xml
 <?xml version="1.0"?>
@@ -380,8 +382,30 @@ By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your co
         <name>mapred.job.tracker</name>
 		<value>localhost:9001</value>
     </property>
+
+<!-- Comment out
+    Increase MAP tasks of a job
+    <property>
+        <name>mapred.tasktracker.map.tasks.maximum</name>
+        <value>4</value>
+     </property>
+
+    Increase REDUCE tasks of this machine
+    <property>
+        <name>mapred.tasktracker.reduce.tasks.maximum</name>
+        <value>4</value>
+     </property>
+
+    Increase REDUCE tasks of a job
+    <property>
+        <name>mapred.reduce.tasks</name>
+        <value>4</value>
+     </property>
+ -->
+
 </configuration>
 ```
+
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
 
