@@ -303,12 +303,85 @@ Step two is to make sure the master can ssh into the slave machines without havi
 
     cat ~/.ssh/id_rsa.pub | ssh user@machine "mkdir ~/.ssh; cat >> ~/.ssh/authorized_keys"
 
-## Permanent data
-By default, Hadoop stores it's files in /tmp. Every time your computer is restarted, this folder is cleared and you must reformat it and reload it. If you'd like to put your files somewhere more permanent:
+## Setting files
 
-  * Edit hdfs-site.xml:
-  * <configuration><property><name>dfs.dta.dir</name><value>/Users/hadoop/hadoop/dfs2</value></property></configuration>
+### core-site.xml
+```xml
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
 
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+	<!-- For cluster use http://mikec:54310
+        for pseudo-distributed, localhost:9000 -->
+    <property>
+        <name>fs.default.name</name>
+		<value>http://localhost:9000</value>
+    </property>
+
+<!-- Block size.
+	Hadoop 1.2: Use dfs.block.size
+	Hadoop 2.x: Use dfs.blocksize
+      4194304 = 4MB
+     67108864 = 64MB
+	134217728 = 128MB
+	268435456 = 256MB
+-->
+    <property>
+    	<name>dfs.block.size</name>
+    	<value>4194304</value>
+    </property>
+
+</configuration>
+```
+### hdfs-site.xml
+By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your computer is restarted, this folder is cleared so you must reformat and reload it.
+```xml
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+
+	<!-- Use 3 for a cluster, 1 for psuedo-distributed -->
+     <property>
+         <name>dfs.replication</name>
+         <value>1</value>
+     </property>
+
+<!-- NameNode blocks for Hadoop 1.2 -->
+<!-- Created with namenode -format -->
+    <property>
+    	<name>dfs.name.dir</name>
+    	<value>/Users/hadoop/hadoop/dfstemp</value>
+    </property>
+
+<!-- DataNode blocks for Hadoop 1.2 -->
+<!-- Created when datanode launches. bin/start-all.sh -->
+    <property>
+    	<name>dfs.data.dir</name>
+    	<value>/Users/hadoop/hadoop/dfs</value>
+    </property>
+
+</configuration>
+```
+### mapred-site.xml
+```xml
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+	<!-- Use mikec:54311 for cluster, localhost:9001 for pseudo-distributed -->
+    <property>
+        <name>mapred.job.tracker</name>
+		<value>localhost:9001</value>
+    </property>
+</configuration>
+```
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
 
