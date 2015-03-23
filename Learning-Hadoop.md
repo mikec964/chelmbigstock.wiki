@@ -79,8 +79,14 @@ You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. Fo
 ```
 export JAVA_HOME=`/usr/libexec/java_home -v 1.7`
 ```
+  * Also in Hadoop 2.6, add: `export HADOOP_PREFIX='/Users/hadoop/hadoop/hadoop-2.6.0` (or whatever the directory is where you installed your Hadoop)
 
 * On the [Apache Single Node Setup](http://hadoop.apache.org/docs/r1.2.1/single_node_setup.html#PseudoDistributed) page, follow the instructions for the Pseudo-Distributed Operation.
+
+In Hadoop 2.6, you can test your installation with:
+  * `$ bin/hadoop`  This will provide usage information
+  * `$ bin/hadoop version`  This provides the version. If it fails, check your HADOOP_PREFIX setting.
+  * `$ bin/hadoop checknative -a`  This will tell you if it is using the native library. **I'm not sure how to fix this yet** http://stackoverflow.com/questions/19943766/hadoop-unable-to-load-native-hadoop-library-for-your-platform-error-on-centos 
 
 ## Start and configure Hadoop
 Overview:
@@ -129,6 +135,7 @@ See if all of the daemons are running:
 Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
 
 *Congratulations, you've got Hadoop running!*
+(Okay, if you're running Hadoop 2.6, then you have HDFS but not MapReduce/YARN working, but it's a start.)
 
 You can stop Hadoop with:
 
