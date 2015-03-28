@@ -316,31 +316,46 @@ Step two is to make sure the master can ssh into the slave machines without havi
 
 ### core-site.xml
 ```xml
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
 
 <!-- Put site-specific property overrides in this file. -->
 
 <configuration>
-	<!-- For cluster use hdfs://mikec:54310
-        for pseudo-distributed, hdfs://localhost:9000 -->
-    <property>
-        <name>fs.default.name</name>
-		<value>hdfs://localhost:9000</value>
-    </property>
 
-<!-- Block size.
-	Hadoop 1.2: Use dfs.block.size
-	Hadoop 2.x: Use dfs.blocksize
+  <!--  For cluster use hdfs://mikec:54310
+        for pseudo-distributed, hdfs://localhost:9000 -->
+	<property>
+		<name>fs.defaultFS</name>
+		<value>hdfs://localhost:9000</value>
+	</property>
+
+
+  <!--  Block size.
+    Hadoop 1.2: Use dfs.block.size
+    Hadoop 2.x: Use dfs.blocksize
       4194304 = 4MB
      67108864 = 64MB
-	134217728 = 128MB
-	268435456 = 256MB
--->
-    <property>
-    	<name>dfs.block.size</name>
-    	<value>4194304</value>
-    </property>
+    134217728 = 128MB (default)
+    268435456 = 256MB
+  -->
+  <property>
+    <name>dfs.blocksize</name>
+    <value>4194304</value>
+  </property>
 
 </configuration>
 ```
@@ -348,32 +363,47 @@ Step two is to make sure the master can ssh into the slave machines without havi
 ### hdfs-site.xml
 By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your computer is restarted, this folder is cleared so you must reformat and reload it.
 ```xml
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
 
 <!-- Put site-specific property overrides in this file. -->
 
 <configuration>
 
-	<!-- Use 3 for a cluster, 1 for psuedo-distributed -->
-     <property>
-         <name>dfs.replication</name>
-         <value>1</value>
-     </property>
+  <!-- Use 3 for a cluster, 1 for psuedo-distributed -->
+	<property>
+		<name>dfs.replication</name>
+		<value>1</value>
+  </property>
 
-<!-- NameNode blocks for Hadoop 1.2 -->
-<!-- Created with namenode -format -->
-    <property>
-    	<name>dfs.name.dir</name>
-    	<value>/Users/hadoop/hadoop/dfstemp</value>
-    </property>
+  <!-- NameNode blocks -->
+  <!-- Hadoop 1.2: Created with bin/hadoop namenode -format -->
+  <!-- Hadoop 2.6: Created with bin/hdfs namenode -format -->
+  <property>
+    <name>dfs.name.dir</name>
+    <value>/Users/hadoop/hadoop/dfs2tmp</value>
+  </property>
 
-<!-- DataNode blocks for Hadoop 1.2 -->
-<!-- Created when datanode launches. bin/start-all.sh -->
-    <property>
-    	<name>dfs.data.dir</name>
-    	<value>/Users/hadoop/hadoop/dfs</value>
-    </property>
+  <!-- DataNode blocks -->
+  <!-- Hadoop 1.2: Created with bin/start-all.sh -->
+  <!-- Hadoop 2.6: Created with sbin/start-dfs.sh -->
+  <property>
+    <name>dfs.data.dir</name>
+    <value>/Users/hadoop/hadoop/dfs2</value>
+  </property>
 
 </configuration>
 ```
