@@ -1,24 +1,26 @@
 # We're studying Hadoop
-We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
+
+I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there. He provided notes on [setting up your laptop](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/), and [operating Hadoop](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing).
+
+These instructions are an expansion of the class and notes from Arun's workshop, plus many hours of troubleshooting. 
 
 1. [Set up your laptop](#set-up-your-laptop)
 2. [Install Hadoop](#install-hadoop)
 3. [Start and configure Hadoop](#start-and-configure-hadoop)
 4. [Run some Hadoop projects](#run-some-hadoop-projects)
 5. [Build a Hadoop cluster (with friends)](#build-a-hadoop-cluster-with-friends)
-
-## Hadoop Hands-on Workshop
-I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there. He provided notes on [setting up your laptop](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/), and [operating Hadoop](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing).
+6. [Configuration files](#configuration-files)
+7. [Python and Hadoop](#python-and-hadoop)
+8. [Other Resources](#other-resources)
 
 ## Set up your laptop
 
 Overview:
 
-1. Windows users, set up for dual boot into Ubuntu. Mac users, relax for a few days while the Windows folks get through this step.
-2. Create a user called "hadoop" and log in as that user
-2. Configure SSH so it doesn't require a password to login to localhost
-3. Install Java
-4. Install Hadoop on a Single Node in configured for pseudo-distributed operation
+1. Windows users, set up for dual boot Ubuntu. Mac users, relax for a few days while the Windows folks get through this step.
+2. [Create a 'hadoop' user](#create-a-hadoop-user)
+3. [Install Java](#install-java)
+4. [Configure SSH](#configure-ssh) so it doesn't require a password to login to localhost
 
 ### Dual Boot Ubuntu
 You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
@@ -34,7 +36,7 @@ Create a user, hadoop, and log in as that user. You can run Hadoop without this 
 ### Install Java
 We're all running Java 1.7.
 
-For a Mac:
+#### For a Mac:
 
 * If you have OpenJDK installed already, remove it
 http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jdk.html#install
@@ -60,6 +62,7 @@ You can see if your SSH is working by checking to see if it's in the process lis
 
 [[Sample SSH output]]
 
+#### Troubleshooting
 SSH problems? Here are some things to try:
 * If you failed to install ssh, try these commands to clean up the package index.  
         `sudo apt-get clean && sudo apt-get update`  
@@ -71,7 +74,7 @@ SSH problems? Here are some things to try:
 * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
 
 ## Install Hadoop
-* Download Hadoop 1.21
+* Download Hadoop 1.2.1
 
 You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. For this class, you want [Hadoop 1.2.1](https://hadoop.apache.org/releases.html#1+Aug%2C+2013%3A+Release+1.2.1+%28stable%29+available).
 
@@ -333,7 +336,7 @@ Step two is to make sure the master can ssh into the slave machines without havi
 
     cat ~/.ssh/id_rsa.pub | ssh user@machine "mkdir ~/.ssh; cat >> ~/.ssh/authorized_keys"
 
-## Setting files
+## Configuration files
 
 ### core-site.xml
 ```xml
@@ -465,6 +468,9 @@ By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your co
 
 </configuration>
 ```
+
+## Python and Hadoop
+We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
 ## Other resources
 We have run the [Hortonworks Sandbox] (http://hortonworks.com/products/hortonworks-sandbox/) tutorials. Note: In order to install and run these tutorials you need a laptop with at least 8GB of RAM, otherwise they will run way to slowly. 
