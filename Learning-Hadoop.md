@@ -122,6 +122,8 @@ The tail of the output should look something like this. Note the next to the las
 
 [[Sample start-all output]]
 
+[[Sample start-dfs.sh output]]
+
 See if all of the daemons are running:
 
     $ jps
