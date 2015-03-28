@@ -44,3 +44,10 @@ The best practice: Put PATH and other settings in .bashrc, then add this to .bas
        source ~/.bashrc
     fi
 
+## Aliases
+You can create your own command shortcuts with aliases. Here are [30 examples](http://www.cyberciti.biz/tips/bash-aliases-mac-centos-linux-unix.html). To remove an alias, use `unalias`.
+
+    alias ll='ls -la'
+    alias ..='cd ..'
+    alias ping='ping -c 5 -s.2'
+    alias dfs='bin/hadoop dfs'
