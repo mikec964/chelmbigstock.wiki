@@ -1,10 +1,16 @@
 # We're studying Hadoop
 We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
+1. [Set up your laptop](#set-up-your-laptop)
+2. [Install Hadoop](#install-hadoop)
+3. [Start and configure Hadoop](#start-and-configure-hadoop)
+4. [Run some Hadoop projects](#run-some-hadoop-projects)
+5. [Build a Hadoop cluster (with friends)](#build-a-hadoop-cluster-with-friends)
+
 ## Hadoop Hands-on Workshop
 I attended a terrific workshop by Arun Buduri called [Full-day Hadoop MapReduce Hands-On](http://www.meetup.com/FREE-Big-Data-Hands-On-Workshops/events/207393112/). These notes are from there. He provided notes on [setting up your laptop](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/), and [operating Hadoop](https://docs.google.com/document/d/1kmCAydV8RH-Cq2RW9cOOK2vaZDX32sUtLVdfEu2Zo8w/edit?usp=sharing).
 
-## Setting up your laptop
+## Set up your laptop
 
 Overview:
 
@@ -64,7 +70,7 @@ SSH problems? Here are some things to try:
 * The authenticity of host localhost can't be established? [Check out](http://unix.stackexchange.com/questions/38444/cannot-ssh-to-localhost-host-key-verification-failed)
 * Mac user getting "Unable to load realm info from SCDynamicStore"? Try [this on StackOverflow.com](http://stackoverflow.com/questions/7134723/hadoop-on-osx-unable-to-load-realm-info-from-scdynamicstore/20082268#20082268)
 
-### Install Hadoop
+## Install Hadoop
 * Download Hadoop 1.21
 
 You can [download Hadoop](https://hadoop.apache.org/releases.html) from here. For this class, you want [Hadoop 1.2.1](https://hadoop.apache.org/releases.html#1+Aug%2C+2013%3A+Release+1.2.1+%28stable%29+available).
@@ -94,35 +100,37 @@ Overview:
 1. Format the HDFS drive
 2. Start up Hadoop
 
-Format the Hadoop drive:
+### Format the Hadoop drive:
 
 * Hadoop 1.2:  `$ bin/hadoop namenode -format`
 * Hadoop 2.6:  `$ bin/hdfs namenode -format`
 
 The head of the output should look something like this. Note that host name has no error. If it has a [[UnknownHostException problem]], you may need to edit your /etc/hosts file.
 
-	15/01/31 11:05:05 INFO namenode.NameNode: STARTUP_MSG: 
-	/************************************************************
-	STARTUP_MSG: Starting NameNode
-	STARTUP_MSG:   host = Robin.local/10.31.1.87
+```
+15/01/31 11:05:05 INFO namenode.NameNode: STARTUP_MSG: 
+/************************************************************
+STARTUP_MSG: Starting NameNode
+STARTUP_MSG:   host = Robin.local/10.31.1.87
+```
 
 The tail of the output should look something like this. Note the next to the last line, "has been successfully formatted." That's a win.
 
 [[Sample namenode format output]]
 
-	15/01/24 11:38:57 INFO namenode.FSEditLog: close success: truncate to 4, editlog=/tmp/hadoop-hadoop/dfs/name/current/edits
-	15/01/24 11:38:57 INFO common.Storage: Storage directory /tmp/hadoop-hadoop/dfs/name has been successfully formatted.
-	15/01/24 11:38:57 INFO namenode.NameNode: SHUTDOWN_MSG: 
-	/************************************************************
-	SHUTDOWN_MSG: Shutting down NameNode at Robin.local/10.31.1.134
-	************************************************************/
+```
+15/01/24 11:38:57 INFO common.Storage: Storage directory /tmp/hadoop-hadoop/dfs/name has been successfully formatted.
+15/01/24 11:38:57 INFO namenode.NameNode: SHUTDOWN_MSG: 
+/************************************************************
+SHUTDOWN_MSG: Shutting down NameNode at Robin.local/10.31.1.134
+************************************************************/
+```
 
-* Hadoop 1.2: `$ bin/start-all.sh`
-* Hadoop 2.6: `$ sbin/start-dfs.sh`  # This starts *only* namenode, secondarynamenode, and datanode
+### Start up Hadoop
 
+#### Hadoop 1.2
+Use: `$ bin/start-all.sh`
 [[Sample start-all output]]
-
-[[Sample start-dfs.sh output]]
 
 See if all of the daemons are running:
 
@@ -136,15 +144,28 @@ See if all of the daemons are running:
 
 Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)) and jobtracker ([http://localhost:50030](http://localhost:50030)).
 
-*Congratulations, you've got Hadoop running!*
+#### Hadoop 2.6
+Use: `$ sbin/start-dfs.sh`  # This starts *only* namenode, secondarynamenode, and datanode
+[[Sample start-dfs.sh output]]
+
+See if all the daemons are running:
+
+    $ jps
+    13383 Jps
+    13929 Namenode
+    13583 SecondaryNameNode
+    13838 DataNode
+
+Go to the web consoles for namenode ([http://localhost:50070](http://localhost:50070)).
+
+#### Congratulations, you've got Hadoop running!
 (Okay, if you're running Hadoop 2.6, then you have HDFS but not MapReduce/YARN working, but it's a start.)
 
 You can stop Hadoop with:
-
   * Hadoop 1.2: `$ bin/stop-all.sh`
   * Hadoop 2.6: `$ sbin/stop-dfs.sh`
 
-### Troubleshooting
+#### Troubleshooting
 Okay, maybe you don't have Hadoop running.
 
 If namenode isn't running, it might be because the Hadoop distributed file system hasn't been formatted. Stop the daemons `$ bin/stop-all.sh`, then format the Hadoop drive `$ bin/hadoop namenode -format`. After that, you should be able to start Hadoop.
