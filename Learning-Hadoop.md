@@ -33,6 +33,8 @@ Basically:
 ### Create a Hadoop user
 Create a user, hadoop, and log in as that user. You can run Hadoop without this step, but having a unified username across everyone in the class will help when we put the machines together into an actual cluster.
 
+If I could re-create this tutorial, I'd name the user 'hduser' so all the paths in the instructions would be easier to read. But, as a group we are too far down the 'hadoop' path to turn back now.
+
 ### Install Java
 We're all running Java 1.7.
 
@@ -100,8 +102,8 @@ In Hadoop 2.6, you can test your installation with:
 ## Start and configure Hadoop
 Overview:
 
-1. Format the HDFS drive
-2. Start up Hadoop
+1. [Format the HDFS drive](#format-the-hdfs-drive)
+2. [Start up Hadoop](#start-up-hadoop)
 
 ### Format the Hadoop drive:
 
@@ -222,6 +224,8 @@ Overview:
 
 ### 1. Copy data into the Hadoop cluster
 
+For Hadoop 2.6, you might first follow the [test job instructions](http://hadoop.apache.org/docs/r2.6.0/hadoop-project-dist/hadoop-common/SingleCluster.html#Pseudo-Distributed_Operation) on the docs page.
+
 First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project. *I've changed the instructions in the rest of the examples to use the new paths.*
 
 This is the original setup:
@@ -243,14 +247,14 @@ This is the new setup:
 Next, change the working directory to the hadoop-1.2.1 folder. Now create a new folder in the cluster to hold the file you will upload:
 
   * Hadoop 1.2: `$ bin/hadoop dfs -mkdir input`
-  * Hadoop 2.6: `$ bin/hdfs dfs -mkdir /user`, then `$ bin/hdfs dfs -mkdir /user/hduser`, then `$ bin/hdfs dfs -mkdir /usr/hduser/input`
+  * Hadoop 2.6: `$ bin/hdfs dfs -mkdir /user`, then `$ bin/hdfs dfs -mkdir /user/hadoop`, then `$ bin/hdfs dfs -mkdir /usr/hduser/input`
 
 You can [browse the namenode](http://localhost:50070) to see if the input directory has been created. You'll drill down through /user/hadoop/input (hadoop is your username).
 
 Copy the data into the cluster:
 
   * Hadoop 1.2: `bin/hadoop dfs -put ../weather/weather_data input`
-  * Hadoop 2.6: `bin/hdfs dfs -put ../weather/weather_data /user/hduser/input`
+  * Hadoop 2.6: `bin/hdfs dfs -put ../weather/weather_data /user/hadoop/input`
 
 This will take a while. Browse using namenode again to make sure the file is there. It's about 228MB.
 
