@@ -51,3 +51,5 @@ You can create your own command shortcuts with aliases. Here are [30 examples](h
     alias ..='cd ..'
     alias ping='ping -c 5 -s.2'
     alias dfs='bin/hadoop dfs'
+    alias bashrc="vim ~/.bashrc && source ~/.bashrc
+
