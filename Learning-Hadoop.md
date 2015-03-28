@@ -297,7 +297,7 @@ We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutoria
 
 ### Build a network
 
-We have a wireless router, Cisco E1000, to network the cluster. Connect via WiFi to SSID: 'TSSG' passphrase: 'tyler1010'. To administer this private network, login to the router (192.168.1.1 - credentials 'admin', 'admin'). On the router setup page, select 'DHCP Reservation'. At that page you can add, as required, additional laptops, then 'Save Settings' and the router will remember the reservations. Note that Client Names here are informational labels. We have a duplicate backup router (SSID: TSSG2) for a second person to carry in case the first router wasn't brought to the meeting location.
+We have a wireless router, Cisco E1000, to network the cluster. Connect via WiFi to SSID: 'TSSG' passphrase: 'tyler1010'. To administer this private network, login to the router (192.168.1.1 - credentials 'admin', 'admin'). On the router setup page, select 'DHCP Reservation'. At that page you can add, as required, additional laptops, then 'Save Settings' and the router will remember the reservations. Note that Client Names here are informational labels. We have a duplicate backup router (SSID: 'TSSG2') for a second person to carry in case the first router wasn't brought to the meeting location.
 
 Step one is to add your cluster machines to your /etc/hosts file. 
 
