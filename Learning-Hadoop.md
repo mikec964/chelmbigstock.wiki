@@ -20,7 +20,7 @@ Overview:
 1. Windows users, set up for dual boot Ubuntu. Mac users, relax for a few days while the Windows folks get through this step.
 2. [Create a 'hadoop' user](#create-a-hadoop-user)
 3. [Install Java](#install-java)
-4. [Setup SSH](#configure-ssh) so it doesn't require a password to login to localhost
+4. [Setup SSH](#setup-ssh) so it doesn't require a password to login to localhost
 
 ### Dual Boot Ubuntu
 You can make your laptop dual boot, or you can [create an Ubuntu bootable flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows).
