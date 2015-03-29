@@ -509,8 +509,7 @@ echo "ls ="
 ls
 echo
 echo "done. . . .  you're welcome;-)"
-
-
+```
 
 ## Python and Hadoop
 We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
