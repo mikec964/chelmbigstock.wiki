@@ -473,6 +473,45 @@ By default, Hadoop stores its files in /tmp/hadoop-$username. Every time your co
 </configuration>
 ```
 
+## Script to clear out dfs and dfstemp directories
+### cleardfs.sh
+```sh
+#!/bin/bash
+# JGB - script to clear out the dfs and dfstemp directories
+# This script assumes both directories are in your home directory.
+
+cd ~/dfs
+echo
+echo "pwd = "
+pwd
+echo
+echo "ls ="
+ls
+echo
+echo "REMOVING ALL SUBDIRECTORIES AND FILES FROM: dfs!"
+rm -rf *
+echo
+echo "ls"
+ls
+
+cd ~/dfstemp
+echo
+echo "pwd = "
+pwd
+echo
+echo "ls ="
+ls
+echo
+echo "REMOVING ALL SUBDIRECTORIES AND FILES FROM: dfstemp!"
+rm -rf *
+echo
+echo "ls ="
+ls
+echo
+echo "done. . . .  you're welcome;-)"
+
+
+
 ## Python and Hadoop
 We're looking at several frameworks for this: http://blog.cloudera.com/blog/2013/01/a-guide-to-python-frameworks-for-hadoop/
 
