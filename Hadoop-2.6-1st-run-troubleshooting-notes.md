@@ -2,11 +2,11 @@ If you're following the steps to install Hadoop 2.6.0 in pseudo-distributed mode
 
 1. Load files
 
-    bin/hdfs dfs -put etc/hadoop input
+    `bin/hdfs dfs -put etc/hadoop input`
 
 2. Run jar
 
-    bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0.jar grep input output 'dfs[a-z.]+'
+    `bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0.jar grep input output 'dfs[a-z.]+'`
 
 In my experience, the example fails because the first step loads files *and a directory* into the input folder. The directory happens to be named hadoop, but the real problem is that the example jar is built to process files and hangs when it hits the directory.
 
