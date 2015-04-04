@@ -1,4 +1,4 @@
-If you're following the steps to install Hadoop 2.6.0 in pseudo-distributed mode, here are some troubleshooting tips for the quick test. The example has two basic steps:
+If you're following the steps to install [Hadoop 2.6.0 in pseudo-distributed mode](http://hadoop.apache.org/docs/r2.6.0/hadoop-project-dist/hadoop-common/SingleCluster.html#Pseudo-Distributed_Operation), here are some troubleshooting tips for the quick test. The example has two basic steps:
 
 1. Load files
 
