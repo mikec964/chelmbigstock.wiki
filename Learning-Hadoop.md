@@ -319,13 +319,13 @@ And if you look at the file (first 10 lines, using head), you'll see the results
 	COUNTRY10ZIP10 - Avg	48
 
 ## Build a Hadoop cluster (with friends)
-All of the laptops must have the same username. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to change the hostname. This change will not be persistent on a USB installation. This script is optional. If used must be run FROM YOUR haddop account.
+All of the laptops must have the same username. Ubuntu running on a USB has hostname: 'ubuntu'. See http://askubuntu.com/questions/87665/how-do-i-change-the-hostname-without-a-restart for a script to change the hostname. This change is optional. This change will not be persistent on a USB installation. If used must be run FROM YOUR haddop account.
 
 We're going to try [Michael Noll's tutorial](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/).
 
 ### Build a network
 
-We have a wireless router, Cisco E1000, to network the cluster. Connect via WiFi to SSID: 'TSSG' passphrase: 'tyler1010'. To administer this private network, login to the router (192.168.1.1 - credentials 'admin', 'admin'). On the router setup page, select 'DHCP Reservation'. At that page you can add, as required, additional laptops, then 'Save Settings' and the router will remember the reservations. Note that Client Names here are informational labels. We have a duplicate backup router (SSID: 'TSSG2') for a second person to carry in case the first router wasn't brought to the meeting location.
+We have a wireless routers available to network the cluster. See the instructions on how to connect to and administer the routers [here] (https://secure.sourcehosting.net/ChelmsfordSkillsSh/trac/attachment/wiki/DataAnalytics/Clustering%20Router%20Setup.rtf).
 
 Step one is to add your cluster machines to your /etc/hosts file. 
 
