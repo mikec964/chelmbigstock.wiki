@@ -75,6 +75,33 @@ I think this happens when you have a folder inside the input directory.
 
 You can fix this with `bin/hadooop dfs -rm -r hadoop/output`. Do this before each run, or direct your output to a different directory (like output2).
 
+## Sample of output file
+To access:
+
+    bin/hadoop dfs -get output output
+    cat output/*
+
+```
+6	dfs.audit.logger
+4	dfs.class
+3	dfs.server.namenode.
+2	dfs.audit.log.maxbackupindex
+2	dfs.datanode.data.dir
+2	dfs.period
+2	dfs.blocksize
+2	dfs.namenode.name.dir
+2	dfs.audit.log.maxfilesize
+1	dfsmetrics.log
+1	dfsadmin
+1	dfs.sh
+1	dfs.servers
+1	dfs.replication
+1	dfs.name.dir
+1	dfs.data.dir
+1	dfs.block.size
+1	dfs.file
+```
+
 ## Sample of working output
 ```
 Robin:hadoop-2.6.0 hadoop$ bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0.jar grep input output 'dfs[a-z.]+'
