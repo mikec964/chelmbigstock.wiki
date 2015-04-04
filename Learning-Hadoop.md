@@ -224,7 +224,7 @@ Overview:
 
 ### 1. Copy data into the Hadoop cluster
 
-For Hadoop 2.6, you might first follow the [test job instructions](http://hadoop.apache.org/docs/r2.6.0/hadoop-project-dist/hadoop-common/SingleCluster.html#Pseudo-Distributed_Operation) on the docs page. If you follow them, here are some [[troubleshooting notes]].
+For Hadoop 2.6, you might first follow the [test job instructions](http://hadoop.apache.org/docs/r2.6.0/hadoop-project-dist/hadoop-common/SingleCluster.html#Pseudo-Distributed_Operation) on the docs page. If you follow them, here are some [[Hadoop 2.6 1st run troubleshooting notes]].
 
 First, create a weather directory parallel to hadoop-1.2.1 with the weather project. Move the weather_data file and the files that are inside 'playground' into the new weather directory. This step just makes it a little more clear which files belong to the weather test project. *I've changed the instructions in the rest of the examples to use the new paths.*
 
