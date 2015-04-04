@@ -1,6 +1,24 @@
-If you're following the steps to install Hadoop 2.6.0 in pseudo-distributed mode, here are some troubleshooting tips.
+If you're following the steps to install Hadoop 2.6.0 in pseudo-distributed mode, here are some troubleshooting tips for the quick test. The example has two basic steps:
 
-After `bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0.jar grep input output 'dfs[a-z.]+'`, skim through the output file. You'll see:
+1. Load files
+
+    bin/hdfs dfs -put etc/hadoop input
+
+2. Run jar
+
+    bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.6.0.jar grep input output 'dfs[a-z.]+'
+
+In my experience, the example fails because the first step loads files *and a directory* into the input folder. The directory happens to be named hadoop, but the real problem is that the example jar is built to process files and hangs when it hits the directory.
+
+To fix this, after step 1 and before step 2 do two things:
+
+1. Delete the hadoop directory: `bin/hadoop dfs -rm -r input/hadoop`
+
+2. Delete the output directory: `bin/hadoop dfs -rm -r output`
+
+This should give you a successful run.
+
+If you're still having problems, read through the output. You'll see:
 
 #### No job jar file set
     WARN mapreduce.JobSubmitter: No job jar file set.  User classes may not be found. See Job or Job#setJar(String).
