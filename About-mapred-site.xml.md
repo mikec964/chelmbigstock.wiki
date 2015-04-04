@@ -22,11 +22,11 @@
 
 <configuration>
 	<!-- Use mikec:54311 for cluster, localhost:9001 for pseudo-distributed -->
-<!--     <property>
+    <property>
         <name>mapred.job.tracker</name>
 		<value>localhost:9001</value>
     </property>
- -->
+
     <!-- Increase MAP tasks of a job -->
 <!--     <property>
         <name>mapred.tasktracker.map.tasks.maximum</name>
