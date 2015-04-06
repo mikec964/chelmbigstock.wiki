@@ -1,17 +1,28 @@
 ## Keyboard shortcuts
 You'll find more [key bindings here](http://www.aboutlinux.info/2005/08/bash-shell-shortcuts.html).
+
+On a Mac, Alt+<key> is Esc, then <key>.
+
 ### Move
-    Ctrl + A   Go to the beginning of the line you are currently typing on
-    Ctrl + E   Go to the end of the line you are currently typing on
+    Ctrl + a   Go to the beginning of the line you are currently typing on
+    Ctrl + e   Go to the end of the line you are currently typing on
+    Alt + f    Move forward a word
+    Alt + b    Move backward a word
 
 ### Edit
     Ctrl + d   Forward delete
-    Ctrl + W   Delete the word before the cursor
-    Ctrl + K   Clear the line after the cursor
-    Ctrl + U   Clears the line before the cursor position.
+    Ctrl + w   Delete the word before the cursor
+    Ctrl + k   Clear the line after the cursor
+    Ctrl + u   Clears the line before the cursor position
+    Alt + .    Yank last argument to previous command
+    Alt + d    Delete word forward
+    Alt + t    Transpose previous two words
+    Alt + c    Capitalize word
+    Alt + u    Make word uppercase
+    Alt + l    Make word lowercase
 
 ### Shortcuts
-    Ctrl + R   Search through previously used commands
+    Ctrl + r   Search through previously used commands
     Tab    Auto-complete files and folder names
     <command> !$   Applies command to the path of the previous command
         $ ls bin
@@ -21,17 +32,23 @@ You'll find more [key bindings here](http://www.aboutlinux.info/2005/08/bash-she
         ...output...
 
 ### Control
-    Ctrl + C   Kill whatever you are running
-    Ctrl + D   Exit the current shell
-    Ctrl + Z   Puts whatever you are running into a suspended background process. fg restores it.
+    Ctrl + c   Kill whatever you are running
+    Ctrl + d   Exit the current shell
+    Ctrl + z   Puts whatever you are running into a suspended background process. fg restores it.
+
+### Info
+    Alt + ?    Show current completion list
+    *, Tab, Tab   Show subdirectories, excluding hidden ones
+    @, Tab, Tab   Show possible hostname completions (/etc/hosts)
 
 ### Mostly useless
-    Ctrl + L   Clears the Screen, similar to the clear command
-    Ctrl + H   Same as backspace
-    Ctrl + T   Swap the last two characters before the cursor
-    Esc + T    Swap the last two words before the cursor
-    Alt + F    Move cursor forward one word on the current line
-    Alt + B    Move cursor backward one word on the current line
+    Ctrl + xx   Move between EOL and current cursor position
+    Ctrl + l   Clears the Screen, similar to the clear command
+    Ctrl + h   Same as backspace
+    Ctrl + t   Swap the last two characters before the cursor
+    Alt + t    Swap the last two words before the cursor
+    Alt + f    Move cursor forward one word on the current line
+    Alt + b    Move cursor backward one word on the current line
 
 ## Color prompt
 Add this to .bashrc:
