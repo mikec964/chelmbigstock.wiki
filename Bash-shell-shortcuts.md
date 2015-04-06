@@ -13,6 +13,12 @@ You'll find more [key bindings here](http://www.aboutlinux.info/2005/08/bash-she
 ### Shortcuts
     Ctrl + R   Search through previously used commands
     Tab    Auto-complete files and folder names
+    <command> !$   Applies command to the path of the previous command
+        $ ls bin
+        ...output...
+        $ ls -a !$
+        ls -a bin
+        ...output...
 
 ### Control
     Ctrl + C   Kill whatever you are running
