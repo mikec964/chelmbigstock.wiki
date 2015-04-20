@@ -55,10 +55,10 @@ Show list of hosts:
 
     $ cat /etc/hosts
 
-Find hosts on network:
+Find hosts on network. Ping 10 seconds, then check addresses. If you know the mac address of your Pi, then you might be able to find it online with this.
 
 ```
-$ ping -c 10 192.168.1.255
+$ ping -t 10 192.168.1.255
 $ arp -a
 ```
 
