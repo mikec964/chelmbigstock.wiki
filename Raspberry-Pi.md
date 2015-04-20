@@ -30,8 +30,27 @@ Use `startx` to launch the GUI.
 I used the [OurLink WiFi adapter](https://www.adafruit.com/products/1012). Support was built-in to Raspbian and configuration through the GUI was easy.
 
 ### Access Pi remotely
+On the Pi, use `ifconfig` to get the IP address. If it's on WiFi, the IP address is on wlan0. If it's on Ethernet, the IP is on eth0. You might be able to figure out the IP address from your laptop; check out the [[Network troubleshooting]] page.
 
-### Change hostname
+```
+Robin:~(0) mikec$ ssh pi@10.0.0.33
+The authenticity of host '10.0.0.33 (10.0.0.33)' can't be established.
+RSA key fingerprint is 71:4c:d6:70:b6:09:40:eb:1c:e5:c1:81:be:af:df:da.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '10.0.0.33' (RSA) to the list of known hosts.
+pi@10.0.0.33's password: 
+Linux raspberrypi 3.18.7-v7+ #755 SMP PREEMPT Thu Feb 12 17:20:48 GMT 2015 armv7l
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Mon Feb 16 14:06:38 2015
+pi@raspberrypi ~ $ ls
+Desktop  python_games
+```
 
 ### Install xrdp.
 
@@ -40,4 +59,6 @@ After installing xrdp, when I launch the GUI.
   Error: Dialog box "GDBus.Error org.freedesktop.PolicyKit1.Error.Failed: Cannot determine user of subject"
 
   Fix: 
+
+### Change hostname
 
