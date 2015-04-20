@@ -9,9 +9,9 @@ Contents
 * [Access Pi remotely](#access-pi-remotely)
 * [Other setup](#other-setup)
 
-### Install the OS
+## Install the OS
 
-#### Use NOOBS
+### Use NOOBS
 Start with the basic [NOOBS Setup](https://www.raspberrypi.org/help/noobs-setup/). The instructions walk you through:
 
 * Downloading [NOOBS](https://www.raspberrypi.org/downloads/) (Includes Raspbian Linux)
@@ -20,13 +20,13 @@ Start with the basic [NOOBS Setup](https://www.raspberrypi.org/help/noobs-setup/
 * Copying the NOOBS files to the SD. (Don't forget to unzip/untar them first.)
 * Install Raspbian Linux
 
-#### Do It Yourself
+### Do It Yourself
 Instead of NOOBS, you can select an image and install it yourself from the command line.
 
 * [Download the image](https://www.raspberrypi.org/downloads/) (Raspbian or whatever image you'd like.)
 * [Install the image](https://www.raspberrypi.org/documentation/installation/installing-images/)
 
-### Start it up!
+## Start it up!
 The default username and password are pi and raspberry.
 
 * `startx` # Launches the GUI.
@@ -34,10 +34,12 @@ The default username and password are pi and raspberry.
 * `sudo shutdown -h now` # Shuts down
 
 
-### Configure WiFi
+## Configure WiFi
 I used the [OurLink WiFi adapter](https://www.adafruit.com/products/1012). Support was built-in to Raspbian and configuration through the GUI was easy.
 
-### Access Pi remotely
+## Access Pi remotely
+
+### Use SSH
 On the Pi, use `ifconfig` to get the IP address. If it's on WiFi, the IP address is on wlan0. If it's on Ethernet, the IP is on eth0. You might be able to figure out the IP address from your laptop; check out the [[Network troubleshooting]] page.
 
 ```
@@ -60,23 +62,24 @@ pi@raspberrypi ~ $ ls
 Desktop  python_games
 ```
 
-### Other Setup
+### Use XRDP
+After installing xrdp, when I launch the GUI.
+
+  Error: Dialog box "GDBus.Error org.freedesktop.PolicyKit1.Error.Failed: Cannot determine user of subject"
+
+  Fix: 
+
+
+## Other Setup
 * `raspi-config` # Even works via ssh
 
+### Vim
 ```
 pi@raspberrypi ~ $ which vi
 /usr/bin/vi
 pi@raspberrypi ~ $ ls -l /usr/bin/vi
 lrwxrwxrwx 1 root root 20 Jan  1  1970 /usr/bin/vi -> /etc/alternatives/vi
 ```
-
-### Install xrdp.
-
-After installing xrdp, when I launch the GUI.
-
-  Error: Dialog box "GDBus.Error org.freedesktop.PolicyKit1.Error.Failed: Cannot determine user of subject"
-
-  Fix: 
 
 ### Change hostname
 
