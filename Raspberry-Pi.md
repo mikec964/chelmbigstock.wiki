@@ -1,7 +1,7 @@
 This will be a more-or-less chronological list of challenges and discoveries on the Pi.
 
 * [Install the OS](#install-the-os)
-* [Start it up](#start-it-up)
+* [Start it up](#start-it-up) (and shut it down)
 * [Configure WiFi](#configure-wifi)
 
 ### Install the OS
@@ -24,7 +24,10 @@ Instead of NOOBS, you can select an image and install it yourself from the comma
 ### Start it up!
 The default username and password are pi and raspberry.
 
-Use `startx` to launch the GUI.
+* `startx` # Launches the GUI.
+* `shutdown reboot` # Reboots
+* `sudo shutdown -h now` # Shuts down
+
 
 ### Configure WiFi
 I used the [OurLink WiFi adapter](https://www.adafruit.com/products/1012). Support was built-in to Raspbian and configuration through the GUI was easy.
@@ -50,6 +53,16 @@ permitted by applicable law.
 Last login: Mon Feb 16 14:06:38 2015
 pi@raspberrypi ~ $ ls
 Desktop  python_games
+```
+
+### Other Setup
+* `raspi-config` # Even works via ssh
+
+```
+pi@raspberrypi ~ $ which vi
+/usr/bin/vi
+pi@raspberrypi ~ $ ls -l /usr/bin/vi
+lrwxrwxrwx 1 root root 20 Jan  1  1970 /usr/bin/vi -> /etc/alternatives/vi
 ```
 
 ### Install xrdp.
