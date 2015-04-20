@@ -1,3 +1,9 @@
+## Shortcuts
+* `cd ~` Go to home directory
+* `cd #` Go to root
+* `sudo !!` sudo last command
+* `<cmd> $!` Run <cmd> on arguments of prior command
+
 ## Keyboard shortcuts
 You'll find more [key bindings here](http://www.aboutlinux.info/2005/08/bash-shell-shortcuts.html).
 
