@@ -73,6 +73,8 @@ I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it a
 ### Use XRDP
 http://www.maketecheasier.com/enabling-remote-desktop-access-on-raspberry-pi/
 
+http://joshua14.homelinux.org/blog/?p=1688
+
 After installing xrdp, when I launch the GUI.
 
   Error: Dialog box "GDBus.Error org.freedesktop.PolicyKit1.Error.Failed: Cannot determine user of subject"
