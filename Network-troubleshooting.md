@@ -58,7 +58,7 @@ Show list of hosts:
 Find hosts on network:
 
 ```
-$ ping -5 10 192.168.1.255
+$ ping -c 10 192.168.1.255
 $ arp -a
 ```
 
