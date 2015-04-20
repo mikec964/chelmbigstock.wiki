@@ -67,6 +67,9 @@ http://www.maketecheasier.com/setting-vnc-raspberry-pi/
 
 I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it asks for the server that you want to connect to, don't forget to put the :1 at the end of the IP address: `10.0.0.23:1`.
 
+* `vncserver :1 -geometry 1024x728 -depth 24` Starts the server
+* `vncserver -kill :1` Stops the server
+
 ### Use XRDP
 http://www.maketecheasier.com/enabling-remote-desktop-access-on-raspberry-pi/
 
