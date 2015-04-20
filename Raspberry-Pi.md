@@ -79,7 +79,12 @@ pi@raspberrypi ~ $ which vi
 /usr/bin/vi
 pi@raspberrypi ~ $ ls -l /usr/bin/vi
 lrwxrwxrwx 1 root root 20 Jan  1  1970 /usr/bin/vi -> /etc/alternatives/vi
+pi@raspberrypi ~ $ vi --version
+...
+pi@raspberrypi ~ $ sudo apt-get vim
+pi@raspberrypi ~ $ echo "syntax on" >> ~/.vimrc
 ```
+
 
 ### Change hostname
 
