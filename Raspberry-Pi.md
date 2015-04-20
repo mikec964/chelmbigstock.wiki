@@ -1,5 +1,8 @@
-This will be a more-or-less chronological list of challenges and discoveries on the Pi.
+This will be a more-or-less chronological list of challenges and discoveries on the Pi. You might also like these reference pages:
 
+[[Bash shell shortcuts]] | [[Network troubleshooting]]
+
+Contents
 * [Install the OS](#install-the-os)
 * [Start it up](#start-it-up) (and shut it down)
 * [Configure WiFi](#configure-wifi)
