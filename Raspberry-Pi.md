@@ -1,5 +1,9 @@
 This will be a more-or-less chronological list of challenges and discoveries on the Pi.
 
+* [Install the OS](#install-the-os)
+* [Start it up](#start-it-up)
+* [Configure WiFi](#configure-wifi)
+
 ### Install the OS
 Start with the basic [NOOBS Setup](https://www.raspberrypi.org/help/noobs-setup/). The instructions walk you through:
 
@@ -14,9 +18,9 @@ The default username and password are pi and raspberry.
 
 Use `startx` to launch the GUI.
 
-### Access Pi remotely
-
 ### Configure wifi
+
+### Access Pi remotely
 
 ### Change hostname
 
