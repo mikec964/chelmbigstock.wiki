@@ -6,6 +6,8 @@ Contents
 * [Install the OS](#install-the-os)
 * [Start it up](#start-it-up) (and shut it down)
 * [Configure WiFi](#configure-wifi)
+* [Access Pi remotely](#access-pi-remotely)
+* [Other setup](#other-setup)
 
 ### Install the OS
 
