@@ -40,7 +40,7 @@ I used the [OurLink WiFi adapter](https://www.adafruit.com/products/1012). Suppo
 ## Access Pi remotely
 * [Use SSH](#use-ssh)
 * [Use VNC](#use-vnc)
-* [Use XRDP](#user-xrdp)
+* [Use XRDP](#use-xrdp)
 * [Truly headless](#truly-headless)
 
 ### Use SSH
