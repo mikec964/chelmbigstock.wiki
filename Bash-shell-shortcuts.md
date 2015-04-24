@@ -1,3 +1,16 @@
+##
+* Add a user to the sudo file ([OS X](http://osxdaily.com/2014/02/06/add-user-sudoers-file-mac/))
+
+```
+Robin:~(0) mikec$ su admin
+Password:
+Robin:mikec(0) admin$ sudo visudo
+Password:
+Robin:mikec(0) admin$ sudo cat /etc/sudoers | grep mikec
+mikec	ALL=(ALL) ALL
+```
+
+
 ## Shortcuts
 * `cd ~` Go to home directory
 * `cd #` Go to root
