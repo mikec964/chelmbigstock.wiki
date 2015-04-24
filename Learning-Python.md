@@ -22,3 +22,6 @@ Alternatively, you can go with the standard distribution and add the modules you
 * Install [numpy](http://www.numpy.org/) for Python 2 with `pip install -U numpy` and on Python 3 with `pip3 install -U numpy`. I think that requires that you have a C compiler (gcc) installed.
 * Install [scipy](http://www.scipy.org/install.html) for Python 2 with `pip install -U scipy` and on python 3 with `pip install -U scipy`
 * Install [sci-kit](http://scikit-learn.org/stable/install.html) for Python 2 with `pip install -U scikit-learn` and on Python 3 with `pip3 install -U scikit-learn`.
+
+### Virtual Environments for Python
+http://www.sitepoint.com/virtual-environments-python-made-easy
