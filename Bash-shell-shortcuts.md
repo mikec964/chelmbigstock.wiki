@@ -1,4 +1,6 @@
-##
+## Some Mac OS X things
+* [Install GCC and Make](http://osxdaily.com/2012/07/06/install-gcc-without-xcode-in-mac-os-x/)
+* [Install wget](http://osxdaily.com/2012/05/22/install-wget-mac-os-x/)
 * Add a user to the sudo file ([OS X](http://osxdaily.com/2014/02/06/add-user-sudoers-file-mac/))
 
 ```
@@ -9,7 +11,6 @@ Password:
 Robin:mikec(0) admin$ sudo cat /etc/sudoers | grep mikec
 mikec	ALL=(ALL) ALL
 ```
-
 
 ## Shortcuts
 * `cd ~` Go to home directory
