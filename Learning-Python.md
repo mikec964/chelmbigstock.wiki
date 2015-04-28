@@ -10,7 +10,6 @@
 
   * Licensing instructions from [GNU](http://www.gnu.org/licenses/license-recommendations.html). We picked [GPL](http://www.gnu.org/licenses/gpl.html).
   * [Python progression path](http://stackoverflow.com/questions/2573135/python-progression-path-from-apprentice-to-guru?rq=1) - From apprentice to guru
-  *  VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
 
 ### Installing Python
 We're trying to focus on Python 3, but in cases where libraries are not ready you'll need Python 2. You also need to install the "scipy" stack. For Mac and Windows, the easiest solution seems to be to install a version of Python that includes these:
@@ -22,9 +21,13 @@ Alternatively, you can go with the standard distribution and add the modules you
 
 First, get Python 2 and Python 3 from [Python.org](www.python.org)
 
+http://docs.python-guide.org/en/latest/starting/install/osx/
+
 *Warning: I'm not clear on virtualenv and Python3.*
 
 [Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
+
+VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
 
 1. Install pip with `sudo easy_install pip`
 2. Install virtualenv with `sudo pip -U install virtualenv`
