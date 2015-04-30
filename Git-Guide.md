@@ -27,7 +27,7 @@ You don't have to use SSH to access your projects; you can use HTTPS. But here's
 
 If you don't have pbcopy, you can use a text editor to open the public key and copy the text to your clipboard. Then go to Github, Account Settings, Keys, and add the key. Test your key with this:
 
-    ssh -T git@github.com   # tries to ssh to github`
+    ssh -vT git@github.com   # tries to ssh to github`
 
 ### Start project repository
 These instructions apply if you already have a project on disk and you want to start managing it in Git.
