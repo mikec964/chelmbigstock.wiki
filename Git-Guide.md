@@ -22,6 +22,7 @@ You don't have to use SSH to access your projects; you can use HTTPS. But here's
 
     cd ~/.ssh
     ssh-keygen -t rsa -C "mike@combsnet.com"  # -t is type of key,  -C is comment, use the email you use on github
+    eval `ssh-agent -s` # starts ssh-agent, if not already running
     ssh-add ~/.ssh/id_rsa
     pbcopy < ~/.ssh/id_rsa.pub   # copies to clipboard
 
