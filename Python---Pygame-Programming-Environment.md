@@ -1,0 +1,147 @@
+I'm setting up to write games in Python using Pygame on my Mac and Raspberry Pi. Here's how I set it up, mostly on the Mac, but with some tips for Pi and Ubuntu. 
+
+Let's start with setting up our programming environment. The major features are:
+* [brew](#brew): installs packages
+* [virtualenv](#virtualenv): manages different groups of python modules
+* [git](#git): version 
+* [sublime text 2](#sublime-text-2): text editor with IDE features
+* [python](#python): python tips
+* [pygame](#pygame)
+
+And a good guide to Python:
+http://docs.python-guide.org/en/latest/
+
+## Brew
+Homebrew is a package manager.
+  * http://docs.python-guide.org/en/latest/starting/install/osx/
+  * Make yourself an Admin for the Brew install command
+  * This installs pip for you
+  * Also use `brew install python3`
+  * `brew list` to see packages
+  * `brew update` to update brew and its formulae
+  * `brew upgrade` to upgrade all packages, `brew upgrade $FORMULA` to upgrade a specific formula
+
+## Virtualenv
+[Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
+
+(If you have a Mac, skip the Pip part, it's already been installed by Brew.)
+
+### Pip
+  * `sudo apt-get install python-setuptools`
+  * `sudo easy_install pip`
+
+VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). 
+
+In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
+
+2. Install virtualenv with `sudo pip -U install virtualenv`
+3. Install virtualenvwrapper with `sudo pip install -U virtualenvwrapper`
+  1. cd $HOME
+  2. mkdir .virtualenvs
+4. Add `source /usr/local/bin/virtualenvwrapper.sh` to ~/.bash_rc.
+5. You might want to create a virtualenv for Hadoop and one for Pygame, for example.
+  1. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
+  2. And some [usage tips with autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
+  3. `mkvirtualenv bigdata`
+    1. `mkvirtualenv -p /usr/local/bin/python bigdata` will use the brew installed python
+    2. `mkvirtualenv -p /usr/local/bin/python3 bigdata` will use the brew installed python3
+  4. `lssitepackages`
+  5. `mkvirtualenv -p /usr/local/bin/python pygames279`
+  6. `ls $WORKON_HOME`
+  7. `workon bigdata`
+  8. If needed, you can turn it off with `deactivate`.
+  9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
+
+## Git
+My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-Git)
+
+## Sublime Text 2
+http://dbader.org/blog/setting-up-sublime-text-for-python-development
+
+* Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
+## Git
+You can download git from http://git-scm.com/downloads.
+
+You can update to the latest rev with `git clone https://github.com/git/git`.
+
+## Python
+You can always run programs with `python <program>` or `python3 <program>`. But you can make Python programs executable from the command line with three steps:
+
+* `chmod +x <program>`
+* Make the first lie of the program `#!/usr/bin/env python` for Python2, `#!/usr/bin/env python3` for Python3.
+* Use `./<program>` to run it.
+
+## Pygame
+When creating the virtualenv, use the -p option to set the correct version of Python.
+
+* brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+* workon pygames279
+* pip install -U mercurial
+* sudo pip install hg+http://bitbucket.org/pygame/pygame
+
+### Python3
+```
+Robin:python(0) mikec$ which python3
+/usr/local/bin/python3
+Robin:python(0) mikec$ mkvirtualenv -p /usr/local/bin/python3 pygames3
+...
+(pygames3)Robin:python(0) mikec$ which python
+/Users/mikec/.virtualenvs/pygames3/bin/python
+(pygames3)Robin:python(0) mikec$ python
+Python 3.4.3 (default, Apr 27 2015, 23:41:07) 
+[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: No module named 'pygame'
+>>> 
+(pygames3)Robin:python(0) mikec$ brew install mercurial
+==> Downloading http://mercurial.selenic.com/release/mercurial-3.3.3.tar.gz
+######################################################################## 100.0%
+...
+(pygames3)Robin:python(0) mikec$ brew install git
+==> Downloading https://www.kernel.org/pub/software/scm/git/git-2.3.6.tar.xz
+######################################################################## 100.0%
+...
+(pygames3)Robin:python(0) mikec$ brew list
+cmake		jpeg		mercurial	python		sdl_image	webp
+freetype	libpng		openssl		python3		sdl_mixer	xz
+gdbm		libtiff		pkg-config	readline	sdl_ttf
+git		makedepend	portmidi	sdl		sqlite
+(pygames3)Robin:python(0) mikec$ brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+Error: No available formula for smpeg 
+...
+(pygames3)Robin:python(0) mikec$ brew tap homebrew/headonly
+==> Tapping Homebrew/headonly
+Cloning into '/usr/local/Library/Taps/homebrew/homebrew-headonly'...
+(pygames3)Robin:python(0) mikec$ brew install --HEAD smpeg
+==> Installing smpeg from homebrew/homebrew-headonly
+...
+(pygames3)Robin:python(0) mikec$ brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+Warning: sdl-1.2.15 already installed
+Warning: sdl_image-1.2.12_1 already installed
+Warning: sdl_mixer-1.2.12 already installed
+Warning: sdl_ttf-2.0.11 already installed
+Error: smpeg is a head-only formula
+Install with `brew install --HEAD smpeg`
+(pygames3)Robin:python(0) mikec$ pip install hg+http://bitbucket.org/pygame/pygame
+Collecting hg+http://bitbucket.org/pygame/pygame
+  Cloning hg http://bitbucket.org/pygame/pygame to /var/folders/n9/6b0n40sd55g85vppq4yfyw4c0000gn/T/pip-9bne87qm-build
+Installing collected packages: pygame
+  Running setup.py install for pygame
+Successfully installed pygame-1.9.2a0
+(pygames3)Robin:python(0) mikec$ python
+Python 3.4.3 (default, Apr 27 2015, 23:41:07) 
+[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+>>> pygame.image.get_extended()
+1
+>>> 
+```
+
+
+* http://florian-berger.de/en/articles/installing-pygame-for-python-3-on-os-x/
+* http://stackoverflow.com/questions/19614518/homebrew-no-formula-for-smpeg
+* https://bitbucket.org/pygame/pygame/issue/82/homebrew-on-leopard-fails-to-install#comment-627494
