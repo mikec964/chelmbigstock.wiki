@@ -96,9 +96,12 @@ One answer is to connect your Pi directly to your laptop with an Ethernet cable 
 * Connect the Pi to your laptop with an Ethernet cable. You don't need a crossover cable.
 * Configure your laptop to share its Internet.
   * On the Mac, Settings, Sharing, Internet.
+  * On Ubuntu, set up [Connection Sharing](https://help.ubuntu.com/community/Internet/ConnectionSharing)
+    * Settings > Network > Wired. Click Options. IPv4 tab, Method=Shared to other computers.
   * `ifconfig` Note the address of the Ethernet port... probably a .1 address. On the Mac, en0 is the Ethernet port, en1 is the WAN port.
   * `ping -t 10 <address.255>`
   * `arp -a`
+  * Here are some other ways to [troubleshoot the network](https://github.com/mikec964/chelmbigstock/wiki/Network-troubleshooting).
   * Odds are that it will have a .2 address.
 
 ```
