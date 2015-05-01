@@ -26,7 +26,7 @@ You don't have to use SSH to access your projects; you can use HTTPS. But here's
     ssh-add ~/.ssh/id_rsa
     pbcopy < ~/.ssh/id_rsa.pub   # copies to clipboard
 
-If you don't have pbcopy, you can use a text editor to open the public key and copy the text to your clipboard. Then go to Github, Account Settings, Keys, and add the key. Test your key with this:
+If you don't have pbcopy, you can use a text editor to open the public key and copy the text to your clipboard. Or, just use `cat ~/.ssh/id_rsa.pub` and then copy the output to your clipboard. Then go to Github, Account Settings, Keys, and add the key. Test your key with this:
 
     ssh -vT git@github.com   # tries to ssh to github`
 
