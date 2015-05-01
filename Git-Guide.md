@@ -21,9 +21,9 @@ Set your username and email address:
 You don't have to use SSH to access your projects; you can use HTTPS. But here's the SSH setup. I suggest you add a comment to the key that is your Github username, and use a passphrase that isn't your Github (or other) password.
 
     cd ~/.ssh
-    ssh-keygen -t rsa -C "mikec964-github"  # -t is type of key,  -C is comment
-    ssh-add mikec964-github
-    pbcopy < ~/.ssh/mikec964-github.pub   # copies to clipboard
+    ssh-keygen -t rsa -C "mike@combsnet.com"  # -t is type of key,  -C is comment, use the email you use on github
+    ssh-add ~/.ssh/id_rsa
+    pbcopy < ~/.ssh/id_rsa.pub   # copies to clipboard
 
 If you don't have pbcopy, you can use a text editor to open the public key and copy the text to your clipboard. Then go to Github, Account Settings, Keys, and add the key. Test your key with this:
 
