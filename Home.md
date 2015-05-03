@@ -17,6 +17,7 @@ will be in the first 3 weeks of lectures.
 * [[Learning IDEs]]
 * [[Learning Testing]]
 * [[Learning Hadoop]]
+* [[Raspberry Pi]]
 
 ## Other
 * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
