@@ -67,12 +67,15 @@ Desktop  python_games
 ```
 
 ### Use VNC
+VNC security is pretty weak. You may prefer something else. This is what I started with.
+
 http://www.maketecheasier.com/setting-vnc-raspberry-pi/
 
 I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it asks for the server that you want to connect to, don't forget to put the :1 at the end of the IP address: `10.0.0.23:1`.
 
-* `vncserver :1 -geometry 1024x728 -depth 24` Starts the server
+* `vncserver :1 -geometry 1024x768 -depth 24` Starts the server
   * Assign an 8-character password for accessing via VNC ('controlpi!')
+  * You can change the password with `vncpasswd`
   * Optionally, assign an 8-character password for *viewing* via VNC ('lookatpi')
 * `vncserver -kill :1` Stops the server
 
@@ -83,9 +86,11 @@ http://joshua14.homelinux.org/blog/?p=1688
 
 After installing xrdp, when I launch the GUI.
 
+### GBBus ERROR
+```
   Error: Dialog box "GDBus.Error org.freedesktop.PolicyKit1.Error.Failed: Cannot determine user of subject"
-
-  Fix: 
+```
+  Fix: For now, I just clear the dialog box and ignore this.
 
 ### Truly Headless
 If you want to use your Raspberry Pi without a screen, keyboard and mouse, the catch-22 with the above methods is that they assume your Pi has connected to the network and that you know its IP address. In a Wi-Fi environment, it might not be able to connect until you've selected an SSID and entered a password, or gotten past an login web page. You can't do that without a screen and keyboard.
