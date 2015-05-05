@@ -10,7 +10,7 @@ Contents
 * [Other setup](#other-setup)
 
 Next Steps
-* Configure your Python and Pygame Programming environment(https://github.com/mikec964/chelmbigstock/wiki/Python---Pygame-Programming-Environment)
+* Configure your [Python and Pygame Programming environment](https://github.com/mikec964/chelmbigstock/wiki/Python---Pygame-Programming-Environment)
 
 ## Install the OS
 
