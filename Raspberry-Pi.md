@@ -74,10 +74,12 @@ http://www.maketecheasier.com/setting-vnc-raspberry-pi/
 I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it asks for the server that you want to connect to, don't forget to put the :1 at the end of the IP address: `10.0.0.23:1`.
 
 * `vncserver :1 -geometry 1024x768 -depth 24` Starts the server
+  * The :1 is the desktop. You can have multiple desktops.
   * Assign an 8-character password for accessing via VNC ('controlpi!')
-  * You can change the password with `vncpasswd`
   * Optionally, assign an 8-character password for *viewing* via VNC ('lookatpi')
-* `vncserver -kill :1` Stops the server
+* You can change the password with `vncpasswd`
+* `vncserver -kill :1` Stops that particular desktop
+* `sudo service vncserver stop` stops the VNC server
 
 ### Use XRDP
 http://www.maketecheasier.com/enabling-remote-desktop-access-on-raspberry-pi/
