@@ -67,9 +67,9 @@ Desktop  python_games
 ```
 
 ### Use VNC
-VNC security is pretty weak. You may prefer something else. This is what I started with.
-
 http://www.maketecheasier.com/setting-vnc-raspberry-pi/
+
+VNC security is pretty weak, but it works even when your Raspberry Pi is headless. You may prefer something else. This is what I started with.
 
 I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it asks for the server that you want to connect to, don't forget to put the :1 at the end of the IP address: `10.0.0.23:1`.
 
@@ -79,14 +79,15 @@ I installed the VNC server on the Pi, and www.realvnc.com onto my Mac. When it a
   * Optionally, assign an 8-character password for *viewing* via VNC ('lookatpi')
 * You can change the password with `vncpasswd`
 * `vncserver -kill :1` Stops that particular desktop
-* `sudo service vncserver stop` stops the VNC server
 
 ### Use XRDP
 http://www.maketecheasier.com/enabling-remote-desktop-access-on-raspberry-pi/
 
 http://joshua14.homelinux.org/blog/?p=1688
 
-After installing xrdp, when I launch the GUI.
+To install *as a service*, just use: `sudo apt-get install xrdp`.
+
+After installing xrdp, when I launch Remote Desktop on the Mac, I just get a black screen. I tried using `startx` on the Pi, but it fails with: `FATAL: Module g2d_23 not found.` I *suspect* that XRDP does not work when the Pi is headless.
 
 ### GBBus ERROR
 ```
