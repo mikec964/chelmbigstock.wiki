@@ -9,6 +9,9 @@ Contents
 * [Access Pi remotely](#access-pi-remotely)
 * [Other setup](#other-setup)
 
+Next Steps
+* Configure your Python and Pygame Programming environment(https://github.com/mikec964/chelmbigstock/wiki/Python---Pygame-Programming-Environment)
+
 ## Install the OS
 
 ### Use NOOBS
@@ -129,9 +132,10 @@ For another solution, check out https://github.com/adafruit/Adafruit-Pi-Finder. 
 ## Other Setup
 * `raspi-config` # Even works via ssh
 
-## Change password and hostname
+### Change password and hostname
 Change the password with the `passwd` command.
 
+Change the hostname:
 ```
 pi@raspberrypi ~ $ sudo vi /etc/hostname
 pi@raspberrypi ~ $ cat /etc/hostname
@@ -163,7 +167,3 @@ pi@raspberrypi ~ $ vi --version
 pi@raspberrypi ~ $ sudo apt-get vim
 pi@raspberrypi ~ $ echo "syntax on" >> ~/.vimrc
 ```
-
-
-### Change hostname
-
