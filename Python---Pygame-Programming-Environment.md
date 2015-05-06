@@ -63,13 +63,13 @@ You can download git from http://git-scm.com/downloads.
 You can update to the latest rev with `git clone https://github.com/git/git`.
 
 ## Sublime Text 2
-http://dbader.org/blog/setting-up-sublime-text-for-python-development
+On the Mac, I prefer Sublime Text 2. http://dbader.org/blog/setting-up-sublime-text-for-python-development
 
 * Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
 
 
 ## Gedit
-Use `sudo apt-get install gedit`.
+On Raspberry Pi, I'm trying Gedit. Use `sudo apt-get install gedit`.
 
 
 ## Python
@@ -80,6 +80,9 @@ You can always run programs with `python <program>` or `python3 <program>`. But 
 * Use `./<program>` to run it.
 
 ## Pygame
+
+
+### For Mac OS
 When creating the virtualenv, use the -p option to set the correct version of Python.
 
 * brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
