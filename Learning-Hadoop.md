@@ -28,7 +28,8 @@ You can make your laptop dual boot, or you can [create an Ubuntu bootable flash 
 Basically:
 
 *  Get the .iso image of Ubuntu [here](http://www.ubuntu.com/download/desktop). A USB 3 port and a fast USB 3 drive are recommended; otherwise the bootable USB setup will be too slow. Also be sure to set a large persistent storage area when creating a bootable USB drive.
-* [How to boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
+* How to [make a bootable USB from an ISO, on Mac OS X](http://borgstrom.ca/2010/10/14/os-x-bootable-usb.html)
+* How to [boot Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/install-ubuntu-desktop)
 
 ### Create a Hadoop user
 Create a user, hadoop, and log in as that user. You can run Hadoop without this step, but having a unified username across everyone in the class will help when we put the machines together into an actual cluster.
