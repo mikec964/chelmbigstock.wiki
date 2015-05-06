@@ -11,6 +11,7 @@ Let's start with setting up our programming environment. The major features are:
 And a good guide to Python:
 http://docs.python-guide.org/en/latest/
 
+
 ## Brew
 Homebrew is a package manager.
   * http://docs.python-guide.org/en/latest/starting/install/osx/
@@ -20,6 +21,7 @@ Homebrew is a package manager.
   * `brew list` to see packages
   * `brew update` to update brew and its formulae
   * `brew upgrade` to upgrade all packages, `brew upgrade $FORMULA` to upgrade a specific formula
+
 
 ## Virtualenv
 [Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
@@ -52,17 +54,23 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   8. If needed, you can turn it off with `deactivate`.
   9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
 
+
 ## Git
 My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-Git)
+
+You can download git from http://git-scm.com/downloads.
+
+You can update to the latest rev with `git clone https://github.com/git/git`.
 
 ## Sublime Text 2
 http://dbader.org/blog/setting-up-sublime-text-for-python-development
 
 * Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
-## Git
-You can download git from http://git-scm.com/downloads.
 
-You can update to the latest rev with `git clone https://github.com/git/git`.
+
+## Gedit
+Use `sudo apt-get install gedit`.
+
 
 ## Python
 You can always run programs with `python <program>` or `python3 <program>`. But you can make Python programs executable from the command line with three steps:
@@ -78,6 +86,9 @@ When creating the virtualenv, use the -p option to set the correct version of Py
 * workon pygames279
 * pip install -U mercurial
 * sudo pip install hg+http://bitbucket.org/pygame/pygame
+
+### For Raspberry Pi
+http://www.pygame.org/wiki/compileUbuntu
 
 ### Python3
 ```
