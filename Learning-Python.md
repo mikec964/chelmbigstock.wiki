@@ -3,6 +3,7 @@
 * Here's another useful eBook from O'Reilly, available for free download - [Python for Data Analysis](http://it-ebooks.info/book/1041/)
 * Here's an interactive tutorial with videos: [Edx MIT 6.00.1x Intro to Computer Science and Programming Using Python](https://www.edx.org/course/mitx/mitx-6-00-1x-introduction-computer-1122)
 * Here's a [[Python style guide|python-style-guide]]
+* [Google Python Style Guide](google-styleguide.googlecode.com/svn/trunk/pyguide.html)
 * Packaging tutorial from [Dive Into Python 3](http://www.diveintopython3.net/packaging.html) and [Python.org](http://docs.python.org/2/distutils/setupscript.html#additional-meta-data). Avazea has another, very helpful [packaging tutorial](http://www.azavea.com/blogs/labs/2014/02/python-cicero-a-python-packaging-tutorial/). 
   * Here's a list of [classifiers](https://pypi.python.org/pypi?:action=list_classifiers)
   * The README should be in [reStructuredText](http://sphinx-doc.org/rest.html) for Pypi, and can be reStructuredText or [MarkDown](http://daringfireball.net/projects/markdown/syntax) for GitHub. We're using MarkDown for this wiki.
