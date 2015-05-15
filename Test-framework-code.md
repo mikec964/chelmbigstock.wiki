@@ -54,7 +54,7 @@ You can run all tests in this directory with:
 
     python -m unittest discover
 
-I prefer to name the tests using the form something_test.py and somethingelse_test.py so it is easier to read the list in the directory.
+I prefer to name the tests using the form something_tests.py and somethingelse_tests.py so it is easier to read the list in the directory.
 
 I've created some aliases in .bashrc:
 
