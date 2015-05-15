@@ -60,3 +60,32 @@ I've created some aliases in .bashrc:
 
     alias pytest='python -m unittest'
     alias pytests='python -m unittest discover -p "*tests.py"'
+
+# Sample test
+```python
+#!/usr/bin/env python3
+
+import unittest
+
+import os
+import sys
+sys.path.append(os.path.abspath('..'))
+
+from match import *
+
+
+class testMatch(unittest.TestCase):
+    def test_nothing0(self):
+        self.assertEqual(1, 1)
+
+    def test_nothing1(self):
+        self.assertTrue(1)
+
+    def test_nothing2(self):
+        pass
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
