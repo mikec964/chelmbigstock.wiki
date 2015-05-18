@@ -2,12 +2,12 @@ The best explanation I've found for this is on [StackOverFlow](http://stackoverf
 
 Our code is packaged like this:
 ```
-/chelmbigstock
-    __init__.py  # makes bigstock a package
+/league
+    __init__.py  # makes league a package
     program1.py
     /data
-    /chelmbigstock
-        __init__.py       # makes chelmbigstock a package
+    /code
+        __init__.py       # makes code a package
         chelmbigstock.py  # this is a module
         Stock.py          # this is a module
     /test
@@ -64,4 +64,42 @@ I've created some aliases in .bashrc:
     alias pytests='python -m unittest discover -p "*tests.py"'
 
 # Sample test
+http://stackoverflow.com/questions/1270951/python-how-to-refer-to-relative-paths-of-resources-when-working-with-code-repo
 
+```python
+#!/usr/bin/env python3
+
+import os
+import sys
+import csv
+
+
+def read_players():
+    # read ./data/players.csv
+    datadir = 'data'
+    filename = 'players.csv'
+    # Use dirname(__file__) so this runs even when called from ./tests
+    filepath = os.path.join(os.path.dirname(__file__), datadir, filename)
+    players = []
+
+    with open(filepath, newline='') as csvfile:
+            player_reader = csv.reader(csvfile, delimiter=' ')
+            for row in player_reader:
+                players.append(row)
+    return players
+
+
+def match_players():
+    # create combinations
+    pass
+
+
+def print_matches():
+    pass
+
+
+if __name__ == "__main__":
+    read_players()
+    match_players()
+    print_matches()
+```
