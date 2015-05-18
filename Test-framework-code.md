@@ -100,7 +100,7 @@ RIGHT:
 ```python
     datadir = 'data'
     filename = 'players.csv'
-    # Use dirname(__file__) so this runs even when called from ./tests
+    # Use dirname(__file__) so this runs even when called from ../tests
     filepath = os.path.join(os.path.dirname(__file__), os.pardir, datadir, filename)
 
     with open(filepath, newline='') as csvfile:
