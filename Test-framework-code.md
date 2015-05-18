@@ -1,44 +1,49 @@
 The best explanation I've found for this is on [StackOverFlow](http://stackoverflow.com/questions/1896918/running-unittest-with-typical-test-directory-structure). It's flippin' genius. 
 
-Our code is packaged like this:
+Our code is set up like this:
 ```
 /league
-    __init__.py  # makes league a package
-    program1.py
     /data
-    /code
-        __init__.py       # makes code a package
-        chelmbigstock.py  # this is a module
-        Stock.py          # this is a module
+    /league
+        __init__.py       # makes league a package
+        match.py          # this is a module
     /test
         __init__.py  # makes test a package
-        test_stock.py
+        test_match.py
 ```
 
-The challenge is to enable the code in test_stock.py to be able to call modules in chelmbigstock.py and Stock.py.
+The challenge is to enable the code in test_match.py to be able to call methods in match.py.
 
-Step 1: You have to put the `__init__.py` file into the directories so that Python will consider them modules and you can import them from the test_stock.py program.
+The code in test_match.py will import match.py as a module. Therefore, you must:
 
-Note #2: Test names must be separated by an underscore, not a dash. [Really](http://stackoverflow.com/questions/5088960/python-unittest-discovery-does-not-discover-tests?rq=1).
+* Include __init__.py in the directory to make the directory into a package
+* Test names must be separated by an underscore, not a dash. [Really](http://stackoverflow.com/questions/5088960/python-unittest-discovery-does-not-discover-tests?rq=1).
 
-## Preferred Solution
+## Sample Test Program
 file: test_stock.py
 ```python
 #!/usr/bin/env python3
 
 import unittest
 
+# These three lines enable you to run this from within the Tests directory
 import os
 import sys
 sys.path.append(os.path.abspath('..'))
 
-from Stock import *
+import league.match as match
 
 
-class testMatch(unittest.TestCase):
-    def test_loadsfile(self):
-        self.assertEqual(loadfile, 1)
+class Test_read_players(unittest.TestCase):
+    def test_loaded_some_players(self):
+        players = []
+        players = match.read_players()
+        self.assertNotEqual(players, [])
 
+
+class Test_match_players(unittest.TestCase):
+    def test_matched_players(self):
+        pass
 
 if __name__ == '__main__':
     unittest.main()
@@ -46,10 +51,12 @@ if __name__ == '__main__':
 
 You can run this test by executing it directly:
 
+    $ cd test
     $ python -m unittest mytest  # leave off the .py extension
 
 You can run all tests in this directory with:
 
+    $ cd league
     $ python -m unittest discover -p '*tests.py'
 
 **Note:** If you name the test files test_something.py and test_somethingelse.py, then you can find and run them all with just:
@@ -63,8 +70,32 @@ I've created some aliases in .bashrc:
     alias pytest='python -m unittest'
     alias pytests='python -m unittest discover -p "*tests.py"'
 
-# Sample test
-http://stackoverflow.com/questions/1270951/python-how-to-refer-to-relative-paths-of-resources-when-working-with-code-repo
+## Sample Program
+If the program method or function reads data from a file, then when you import that method from your test program, it may not be able to find the file. Here's another solution from [StackOverflow](http://stackoverflow.com/questions/1270951/python-how-to-refer-to-relative-paths-of-resources-when-working-with-code-repo
+)
+
+WRONG:
+```python
+    filepath = '../data/players.txt'
+    with open('filepath', newline='') as csvfile:
+            player_reader = csv.reader(csvfile, delimiter=' ')
+```
+
+The code below solves two problems:
+* It ensures the path to the data directory and file are relative to the module, not the calling program
+* It uses 'join' instead of '/', so the program works across Windows, Linux, and Mac OS.
+
+RIGHT:
+```python
+    datadir = 'data'
+    filename = 'players.csv'
+    # Use dirname(__file__) so this runs even when called from ./tests
+    filepath = os.path.join(os.path.dirname(__file__), os.pardir, datadir, filename)
+
+    with open(filepath, newline='') as csvfile:
+            player_reader = csv.reader(csvfile, delimiter=' ')
+```
+
 
 ```python
 #!/usr/bin/env python3
@@ -75,11 +106,11 @@ import csv
 
 
 def read_players():
-    # read ./data/players.csv
+    # read ../data/players.csv
     datadir = 'data'
     filename = 'players.csv'
     # Use dirname(__file__) so this runs even when called from ./tests
-    filepath = os.path.join(os.path.dirname(__file__), datadir, filename)
+    filepath = os.path.join(os.path.dirname(__file__), os.pardir, datadir, filename)
     players = []
 
     with open(filepath, newline='') as csvfile:
