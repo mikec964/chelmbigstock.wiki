@@ -8,7 +8,7 @@ Our code is set up like this:
         __init__.py       # makes league a package
         match.py          # this is a module
     /test
-        __init__.py  # makes test a package
+        __init__.py       # makes test a package
         test_match.py
 ```
 
@@ -16,7 +16,7 @@ The challenge is to enable the code in test_match.py to be able to call methods 
 
 The code in test_match.py will import match.py as a module. Therefore, you must:
 
-* Include __init__.py in the directory to make the directory into a package
+* Include `__init__.py` in the directory to make the directory into a package
 * Test names must be separated by an underscore, not a dash. [Really](http://stackoverflow.com/questions/5088960/python-unittest-discovery-does-not-discover-tests?rq=1).
 
 ## Sample Test Program
@@ -51,24 +51,35 @@ if __name__ == '__main__':
 
 You can run this test by executing it directly:
 
-    $ cd test
-    $ python -m unittest mytest  # leave off the .py extension
+    $ cd league/test
+    $ python3 -m unittest test_match  # leave off the .py extension
 
 You can run all tests in this directory with:
 
+    $ cd league/league
+    $ python -m unittest discover
+
+You can go up a level and run all the tests with the same command:
+
     $ cd league
-    $ python -m unittest discover -p '*tests.py'
+    $ python -m unittest discover
 
-**Note:** If you name the test files test_something.py and test_somethingelse.py, then you can find and run them all with just:
+**Note** This requires:
+* The test directory is named 'test' (not tests)
+* The test modules are named test*.py
+* The test modules use underscores, not dashes
 
-    python -m unittest discover
+I prefer a `tests` directory and to name the tests something_tests.py so it is easier to read the list in the directory.
 
-I prefer to name the tests using the form something_tests.py and somethingelse_tests.py so it is easier to read the list in the directory.
+    $ cd league
+    $ python -m unittest discover -s tests -p '*tests.py'
 
 I've created some aliases in .bashrc:
 
     alias pytest='python -m unittest'
-    alias pytests='python -m unittest discover -p "*tests.py"'
+    alias pytests='python -m unittest discover -s tests -p "*tests.py"'
+    alias py3test='python3 -m unittest'
+    alias py3tests='python3 -m unittest discover -s tests -p "*tests.py"'
 
 ## Sample Program
 If the program method or function reads data from a file, then when you import that method from your test program, it may not be able to find the file. Here's another solution from [StackOverflow](http://stackoverflow.com/questions/1270951/python-how-to-refer-to-relative-paths-of-resources-when-working-with-code-repo
