@@ -22,8 +22,10 @@ You don't have to use SSH to access your projects; you can use HTTPS. But here's
 
     cd ~/.ssh
     ssh-keygen -t rsa -C "mike@combsnet.com"  # -t is type of key,  -C is comment, use the email you use on github
+
     eval `ssh-agent -s` # starts ssh-agent, if not already running
     ssh-add id_rsa # prompts for passphrase you chose in the ssh-keygen step. Memorizes passphrase for future.
+
     pbcopy < id_rsa.pub   # copies to clipboard
 
 If you don't have pbcopy, you can use a text editor to open the public key and copy the text to your clipboard. Or, just use `cat ~/.ssh/id_rsa.pub` and then copy the output to your clipboard. Then go to Github, Account Settings, Keys, and add the key. Test your key with this:
@@ -31,6 +33,9 @@ If you don't have pbcopy, you can use a text editor to open the public key and c
     ssh -vT git@github.com   # tries to ssh to github
 
     ssh -T git@github.com   # tries to ssh to github
+
+#### Note for Mac OS
+For some reason, the ssh-agent steps don't work for me. It doesn't memorize the password and when I try to ssh into github, it prompts me for the passphrase. Simply enter the passphrase into the dialog box and check the "Add to keychain" box. From then on it will not prompt you. Test this by logging out of the terminal window, opening a new one, and trying to log into github again.
 
 ### Start project repository
 These instructions apply if you already have a project on disk and you want to start managing it in Git.
