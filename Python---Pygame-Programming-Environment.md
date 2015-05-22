@@ -54,6 +54,8 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   8. If needed, you can turn it off with `deactivate`.
   9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
 
+### Virtualenv with Git
+http://hmarr.com/2010/jan/19/making-virtualenv-play-nice-with-git/
 
 ## Git
 My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-Git)
