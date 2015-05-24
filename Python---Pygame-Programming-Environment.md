@@ -59,6 +59,25 @@ This has a good explanation of what's going on. Read the comments. http://hmarr.
 
 Then, use the code on this page. Edit the .virtualenvs/postactivate and .virtualenvs/postdeactivate files. https://gist.github.com/hmarr/1013596
 
+### Virtualenv with Pip
+You can use pip to quickly determine the requirements for your project with the command `pip freeze > requirements.txt`. The `requirements.txt` file will look something like this:
+
+```
+gnureadline==6.3.3
+ipython==3.0.0
+mercurial==3.3.3
+pbr==0.10.8
+pygame==1.9.2rc0
+six==1.9.0
+stevedore==1.4.0
+vboxapi==1.0
+virtualenv==12.1.1
+virtualenv-clone==0.2.5
+virtualenvwrapper==4.5.0
+```
+
+If you want pip to load those requirements (on another server, for example), use `pip -pip install -r requirements.txt --allow-all-external`
+
 ## Git
 My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-Git)
 
