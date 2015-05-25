@@ -5,6 +5,8 @@ I've tried to organize this guide by common tasks, more or less in the order in 
 * The *remote* repository, probably on Github
 * The local *cached* copy of the remote repository
 
+[[Configure Git]](#configure-git)
+
 ### Configure Git
 You can install Git from [Git-SCM.com](http://git-scm.com/).
 
@@ -81,7 +83,11 @@ Now, configure your local git to link to the project on Github. Name this link "
 
 `cd <project>`
 
+Use the SSH URL for the project. The SSH password should be stored using ssh-agent or the Mac OS key chain.
+
 `git remote add origin git@github.com:mikec964/chelmbigby.git # git remote add <name, usually origin> <remoteURL>`
+
+This is the HTTPS URL. If you use this, it will prompt you for your password every time you push your code into the repository. Don't use this. It prompts for your Git password, not your SSH password.
 
 `git remote add origin https://mikec964@github.com/mikec964/chelmbigpy.git # same thing, using https with my username`
 
