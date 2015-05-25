@@ -5,7 +5,9 @@ I've tried to organize this guide by common tasks, more or less in the order in 
 * The *remote* repository, probably on Github
 * The local *cached* copy of the remote repository
 
-[[Configure Git]](#configure-git)
+[Configure Git](#configure-git)
+[Start project repository](#start-project-repository)
+[Remote repository](#remote-repository)
 
 ### Configure Git
 You can install Git from [Git-SCM.com](http://git-scm.com/).
