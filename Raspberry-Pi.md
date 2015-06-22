@@ -110,7 +110,7 @@ One answer is to connect your Pi directly to your laptop with an Ethernet cable 
   * On Ubuntu, set up [Connection Sharing](https://help.ubuntu.com/community/Internet/ConnectionSharing)
     * Settings > Network > Wired. Click Options. IPv4 tab, Method=Shared to other computers.
   * `ifconfig` Note the address of the Ethernet port... probably a .1 address. On the Mac, en0 is the Ethernet port, en1 is the WAN port.
-  * `ping -t 10 <address.255>`
+  * Mac OS: `ping -t 10 <address.255>`. Ubuntu: `ping -t 10 -b <address.255>` For example: `ping -t 10 -b 10.42.0.255`. After 10 seconds or so, press control-C.
   * `arp -a`
   * Here are some other ways to [troubleshoot the network](https://github.com/mikec964/chelmbigstock/wiki/Network-troubleshooting).
   * Odds are that it will have a .2 address.
