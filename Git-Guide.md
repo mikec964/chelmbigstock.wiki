@@ -42,6 +42,8 @@ If you don't have pbcopy, you can use a text editor to open the public key and c
 #### Note for Mac OS
 For some reason, the ssh-agent steps don't work for me. It doesn't memorize the password and when I try to ssh into github, it prompts me for the passphrase. Simply enter the passphrase into the dialog box and check the "Add to keychain" box. From then on it will not prompt you. Test this by logging out of the terminal window, opening a new one, and trying to log into github again.
 
+http://www.dribin.org/dave/blog/archives/2007/11/28/ssh_agent_leopard/
+
 ### Start project repository
 These instructions apply if you already have a project on disk and you want to start managing it in Git.
 
