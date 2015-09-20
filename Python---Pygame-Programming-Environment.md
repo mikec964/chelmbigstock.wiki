@@ -85,10 +85,11 @@ You can download git from http://git-scm.com/downloads.
 
 You can update to the latest rev with `git clone https://github.com/git/git`.
 
-## Sublime Text 2
-On the Mac, I prefer Sublime Text 2. http://dbader.org/blog/setting-up-sublime-text-for-python-development
+## Sublime Text
+On the Mac, I prefer Sublime Text 3. http://dbader.org/blog/setting-up-sublime-text-for-python-development
 
 * Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
+* Install [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
 
 
 ## Gedit
