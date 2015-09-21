@@ -4,7 +4,7 @@ Let's start with setting up our programming environment. The major features are:
 * [brew](#brew): installs packages
 * [virtualenv](#virtualenv): manages different groups of python modules
 * [git](#git): version 
-* [sublime text 2](#sublime-text-2): text editor with IDE features
+* [sublime text](#sublime-text): text editor with IDE features
 * [python](#python): python tips
 * [pygame](#pygame)
 
@@ -86,10 +86,15 @@ You can download git from http://git-scm.com/downloads.
 You can update to the latest rev with `git clone https://github.com/git/git`.
 
 ## Sublime Text
-On the Mac, I prefer Sublime Text 3. http://dbader.org/blog/setting-up-sublime-text-for-python-development
+On the Mac, I prefer Sublime Text 3. From [this page](http://dbader.org/blog/setting-up-sublime-text-for-python-development), I like to install:
 
 * Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
-* Install [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
+* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
+* [GitGutter](https://github.com/jisaacks/GitGutter)
+* [SublimeLinter3](https://github.com/SublimeLinter/SublimeLinter3)
+  * 
+* [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
+
 
 
 ## Gedit
