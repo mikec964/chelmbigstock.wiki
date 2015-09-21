@@ -1,10 +1,10 @@
 I'm setting up to write games in Python using Pygame on my Mac and Raspberry Pi. Here's how I set it up, mostly on the Mac, but with some tips for Pi and Ubuntu. 
 
 Let's start with setting up our programming environment. The major features are:
+* [sublime text](#sublime-text): text editor with IDE features
 * [brew](#brew): installs packages
 * [virtualenv](#virtualenv): manages different groups of python modules
 * [git](#git): version 
-* [sublime text](#sublime-text): text editor with IDE features
 * [python](#python): python tips
 * [pygame](#pygame)
 
@@ -12,10 +12,31 @@ And a good guide to Python:
 http://docs.python-guide.org/en/latest/
 
 
+## Sublime Text
+On the Mac, I prefer Sublime Text 3. From [this page](http://dbader.org/blog/setting-up-sublime-text-for-python-development), I like to add these to Sublime Text:
+* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
+* [GitGutter](https://github.com/jisaacks/GitGutter)
+* [SublimeLinter3](https://github.com/SublimeLinter/SublimeLinter3)
+  * 
+* [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
+
+And add this to .bash_rc: 
+  `export GIT_EDITOR="subl --wait --new-window"`
+  `alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'"
+
+
+## Gedit
+On Raspberry Pi, I'm trying Gedit. Use `sudo apt-get install gedit`.
+
+
 ## Brew
 Homebrew is a package manager.
   * http://docs.python-guide.org/en/latest/starting/install/osx/
+    * Install Command Line tools (search apple dev site for 'command line tools')
   * Make yourself an Admin for the Brew install command
+    * If you get a certificate problem (on a recent Mac OS), it may be using the wrong curl. Type `which curl` and be sure it's /usr/bin/curl.
+    * run `brew update` and `brew doctor` to start troubleshooting.
+    * [Brew docs](https://github.com/Homebrew/homebrew/tree/master/share/doc/homebrew#readme)
   * This installs pip for you
   * Also use `brew install python3`
   * `brew list` to see packages
@@ -84,22 +105,6 @@ My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-
 You can download git from http://git-scm.com/downloads.
 
 You can update to the latest rev with `git clone https://github.com/git/git`.
-
-## Sublime Text
-On the Mac, I prefer Sublime Text 3. From [this page](http://dbader.org/blog/setting-up-sublime-text-for-python-development), I like to install:
-
-* Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
-* [SideBarEnhancements](https://github.com/titoBouzout/SideBarEnhancements)
-* [GitGutter](https://github.com/jisaacks/GitGutter)
-* [SublimeLinter3](https://github.com/SublimeLinter/SublimeLinter3)
-  * 
-* [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
-
-
-
-## Gedit
-On Raspberry Pi, I'm trying Gedit. Use `sudo apt-get install gedit`.
-
 
 ## Python
 You can always run programs with `python <program>` or `python3 <program>`. But you can make Python programs executable from the command line with three steps:
