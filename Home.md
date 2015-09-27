@@ -18,7 +18,7 @@ will be in the first 3 weeks of lectures.
 * [[Learning Testing]]
 * [[Learning Hadoop]]
 * [[Raspberry Pi]]
-* [[Python---Pygame Programming Environment]]
+* [[Mac Python Environment]]
 
 ## Other
 * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
