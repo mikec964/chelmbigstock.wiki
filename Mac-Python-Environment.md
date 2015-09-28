@@ -47,9 +47,8 @@ Homebrew is a package manager.
 ## Virtualenv
 [Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
 
-(If you have a Mac, skip the Pip part, it's already been installed by Brew.)
-
 ### Pip
+(If you have a Mac, skip setuptools and pip; they've already been installed by Brew.)
   * `sudo apt-get install python-setuptools`
   * `sudo easy_install pip`
 
@@ -57,11 +56,12 @@ VirtualEnv creates a sandbox for each project where you can have a unique set of
 
 In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
 
-2. Install virtualenv with `sudo pip -U install virtualenv`
-3. Install virtualenvwrapper with `sudo pip install -U virtualenvwrapper`
+You do not need 'sudo' on these commands because you are using Brew. Brew installs into /usr/local, no sudo needed.
+1. Install virtualenv with `pip install -U virtualenv`
+3. Install virtualenvwrapper with `pip install -U virtualenvwrapper`
   1. cd $HOME
   2. mkdir .virtualenvs
-4. Add `source /usr/local/bin/virtualenvwrapper.sh` to ~/.bash_rc.
+4. Add `source /usr/local/bin/virtualenvwrapper.sh` to ~/.bashrc.
 5. You might want to create a virtualenv for Hadoop and one for Pygame, for example.
   1. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
   2. And some [usage tips with autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
