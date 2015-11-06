@@ -20,7 +20,8 @@ On the Mac, I prefer Sublime Text 3. From [this page](http://dbader.org/blog/set
   * 
 * [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing)
 
-And add this to .bash_rc: 
+And add this to .bash_rc:
+
     export GIT_EDITOR="subl --wait --new-window"
     alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'"
 
@@ -62,18 +63,20 @@ You do not need 'sudo' on these commands because you are using Brew. Brew instal
   1. cd $HOME
   2. mkdir .virtualenvs
 4. Add `source /usr/local/bin/virtualenvwrapper.sh` to ~/.bashrc.
-5. You might want to create a virtualenv for Hadoop and one for Pygame, for example.
-  1. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
-  2. And some [usage tips with autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
-  3. `mkvirtualenv bigdata`
-    1. `mkvirtualenv -p /usr/local/bin/python bigdata` will use the brew installed python
-    2. `mkvirtualenv -p /usr/local/bin/python3 bigdata` will use the brew installed python3
-  4. `lssitepackages`
-  5. `mkvirtualenv -p /usr/local/bin/python pygames279`
-  6. `ls $WORKON_HOME`
-  7. `workon bigdata`
-  8. If needed, you can turn it off with `deactivate`.
-  9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
+5. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
+6. Set up [autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
+  1. git clone git://github.com/kennethreitz/autoenv.git ~/.autoenv
+  2. Add this to .bashrc: source ~/.autoenv/activate.sh
+
+```
+$ cd myproject
+$ mkvirtualenv -p /usr/local/bin/python myproject # use brew installed python
+$ lssitepackages
+(myproject)$ deactivate
+$ cd ..
+```
+
+7. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
 
 ### Virtualenv with Git
 This has a good explanation of what's going on. Read the comments. http://hmarr.com/2010/jan/19/making-virtualenv-play-nice-with-git/
