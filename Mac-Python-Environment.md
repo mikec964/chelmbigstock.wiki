@@ -22,7 +22,7 @@ On the Mac, I prefer Sublime Text 3. From [this page](http://dbader.org/blog/set
 
 And add this to .bash_rc: 
   `export GIT_EDITOR="subl --wait --new-window"`
-  `alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'"
+  `alias subl="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'`
 
 
 ## Gedit
