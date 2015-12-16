@@ -2,7 +2,7 @@
 
 We meet during the TSSG general meeting every Wednesday at the Acton or Chelmsford (3rd Wends of month) Library for a status meeting. The project overview slides are [here] (https://secure.sourcehosting.net/ChelmsfordSkillsSh/trac/attachment/wiki/DataAnalytics/TSSG%20Data%20Analytics%20SubgroupPublished_03_26_2015.pptx). We have working meetings every Friday, 1:00 PM - 3:00 PM, at the Acton library and Saturday, 10:00 AM—12:00 PM, at the Chelmsford library (which opens at 9:30 AM) Check in advance to confirm that the meeting is on. ... Updated December 2015.
 
-You could join our google groups [chelmbigstock] (https://groups.google.com/forum/?hl=en#!members/chelmbigstock). Send an email to [Norm Heckman] (neheckman@verizon.net).
+You could join our google groups [chelmbigstock] (https://groups.google.com/forum/?hl=en#!members/chelmbigstock). Send an email to [Norm Heckman] <neheckman@verizon.net>.
 
 We have studied Natural Language Processing and have a github project and [NLP wiki](https://github.com/andygwebber/chelmnlp/wiki).
 
