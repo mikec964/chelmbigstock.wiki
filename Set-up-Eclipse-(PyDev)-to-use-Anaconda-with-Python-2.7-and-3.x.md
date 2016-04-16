@@ -1,7 +1,7 @@
 ### Prerequisite
-* PyDev is already installed on Eclipse
-* Anaconda is installed with Python 2.7
-* Python 3.3 env is also installed on Anaconda
+* [PyDev](http://www.pydev.org/) is already installed on Eclipse
+* [Anaconda](https://www.continuum.io/downloads) is installed with Python 2.7
+* Python 3.x env is also installed on Anaconda
 
 ### Configure python interpreters
 1. Choose `Preferences` from the `Window` menu  
@@ -16,9 +16,9 @@
 6. Hit the `OK` button.  
    Make sure the interpreter name appears.  
 7. Click the `New...` button again.  
-8. In the Interpreter Name field, enter whatever you like for python 3.3  
+8. In the Interpreter Name field, enter whatever you like for python 3.5  
    ex) anaconda 3  
-9. In the Interpreter Executable field, enter the path to the python 3.3 executable  
-   ex) /home/hideki/anaconda/envs/py3k/bin/python  
+9. In the Interpreter Executable field, enter the path to the python 3.5 executable  
+   ex) /home/hideki/anaconda/envs/py35/bin/python  
 10. Hit the `OK` button.  
 11. Hit the `OK` button on the Preference dialog box.  
