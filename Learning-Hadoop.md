@@ -58,7 +58,7 @@ Type `jps` from the terminal, you should see something like `5350 jps`. (The num
 [[Sample jps output]]
 
 ### Setup SSH
-Setup SSH so it can log in to localhost without a password prompt. (Read his notes for this.)
+Setup SSH so it can log in to localhost without a password prompt. (Read [his notes](https://docs.google.com/document/d/1WPNcY6aY_DcAQZth5XnT4nVgIOdCV2DiXkaBkD6SYhQ/) for this.)
 
 Test it by typing `ssh localhost`. It should give you a prompt without asking for a password. It *might* ask you to add a new address to your host list. Go ahead and do that.
 
