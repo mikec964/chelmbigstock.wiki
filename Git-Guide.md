@@ -44,6 +44,9 @@ For some reason, the ssh-agent steps don't work for me. It doesn't memorize the 
 
 http://www.dribin.org/dave/blog/archives/2007/11/28/ssh_agent_leopard/
 
+I don't have the definitive answer yet, but this page seems to get at it:
+https://superuser.com/questions/88470/how-to-use-mac-os-x-keychain-with-ssh-keys#269570
+
 ### Start project repository
 These instructions apply if you already have a project on disk and you want to start managing it in Git.
 
