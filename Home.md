@@ -21,7 +21,7 @@ will be in the first 3 weeks of lectures.
 * [[Learning Hadoop]]
 * [[Raspberry Pi]]
 * [[Mac Python Environment]]
-* [Learning on Kaggle.com and Twitter project] (https://github.com/NormHeckman/tssg-data-analytics/blob/master/README.md)
+* [Learning on Kaggle](https://www.kaggle.com/) and [Jupyter and Twitter project](https://github.com/NormHeckman/tssg-data-analytics/blob/master/README.md)
 
 ## Other
 * Here's a set of [keyboard shortcuts for Bash](http://www.howtogeek.com/howto/ubuntu/keyboard-shortcuts-for-bash-command-shell-for-ubuntu-debian-suse-redhat-linux-etc/)
