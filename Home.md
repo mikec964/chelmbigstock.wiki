@@ -2,8 +2,6 @@
 
 We meet during the TSSG general meeting every Wednesday at the Acton or Chelmsford (3rd Wends of month) Library for a status meeting. We have working meetings every Friday, 1:00 PM - 3:00 PM, at the Acton library. ... Updated October 2017.
 
-If you have an interest in our group, send an email to [Norm Heckman](mailto:neheckman@verizon.net).
-
 We have studied Natural Language Processing and have a github project and [NLP wiki](https://github.com/andygwebber/chelmnlp/wiki).
 
 ## Things We've Learned
